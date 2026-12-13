@@ -1,0 +1,13 @@
+---
+layout: layouts/base.njk
+title: Blog
+permalink: /blog/
+description: Erin Robinson's blog on research, data, coaching and leadership.
+---
+{% include "pagehead.njk" %}
+<div class="wrap">
+  {% set list = collections.blog %}
+  {% set filters = [{slug: "blog", name: "Notes"}, {slug: "coaching", name: "Coaching"}] %}
+  {% include "filtered-posts.njk" %}
+  <p class="more">Posts are also in the <a href="/feed.xml">feed</a>.</p>
+</div>

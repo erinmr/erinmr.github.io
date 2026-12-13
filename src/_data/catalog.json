@@ -1,0 +1,32 @@
+[
+  {
+    "slug": "blog",
+    "name": "Notes",
+    "page": "/blog/"
+  },
+  {
+    "slug": "coaching",
+    "name": "Coaching",
+    "page": "/blog/"
+  },
+  {
+    "slug": "projects",
+    "name": "Projects",
+    "page": "/projects/posts/"
+  },
+  {
+    "slug": "talks",
+    "name": "Talks",
+    "page": "/projects/posts/"
+  },
+  {
+    "slug": "coursework",
+    "name": "Coursework",
+    "page": "/projects/posts/"
+  },
+  {
+    "slug": "art",
+    "name": "Art",
+    "page": "/projects/art/"
+  }
+]

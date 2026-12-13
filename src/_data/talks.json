@@ -1,0 +1,533 @@
+[
+ {
+  "date": "Upcoming",
+  "title": "Rori (sea cucumber) as a model science-culture creature",
+  "authors": "with Adrienne Correa",
+  "venue": "Reef Futures, session: Community engagement through science-based decision-making",
+  "kind": "Talk",
+  "link": null,
+  "post": null
+ },
+ {
+  "date": "2026-11",
+  "title": "iPlaces launch and live submission demo",
+  "authors": "Robinson, E.",
+  "venue": "Island Health & Sustainability Conference 2026, Mo'orea",
+  "kind": "Demo",
+  "link": null,
+  "post": null
+ },
+ {
+  "date": "2026-11",
+  "title": "Infrastructure workshop (organizer)",
+  "authors": null,
+  "venue": "CSCW 2026, Salt Lake City",
+  "kind": "Workshop",
+  "link": null,
+  "post": null
+ },
+ {
+  "date": "2026-09",
+  "title": "Standing Apart to Standing Together: data workshop",
+  "authors": "Robinson, E.",
+  "venue": "OBFS 2026 Annual Meeting, Schoodic Institute",
+  "kind": "Workshop",
+  "link": null,
+  "post": null
+ },
+ {
+  "date": "2025-12",
+  "title": "An overview of iPlaces for the LTER Information Managers",
+  "authors": "Robinson, E.",
+  "venue": "LTER Information Management Committee",
+  "kind": "Invited webinar",
+  "link": "https://doi.org/10.5281/zenodo.17860880",
+  "post": null
+ },
+ {
+  "date": "2025",
+  "title": "iPlaces: Operationalizing FAIR and CARE data principles in coastal communities worldwide",
+  "authors": "Robinson, E., & Davies, N.",
+  "venue": "One Ocean Science Congress 2025",
+  "kind": "Talk",
+  "link": "https://doi.org/10.5194/oos2025-939",
+  "post": null
+ },
+ {
+  "date": "2025",
+  "title": "Biocode 2.0 Mo'orea Coral Reef Hologenome Sequencing Project: A model for legal and ethical marine genetic research",
+  "authors": "Davies, N., Robinson, E., & Davies, M. W.",
+  "venue": "One Ocean Science Congress 2025",
+  "kind": "Talk",
+  "link": "https://doi.org/10.5194/oos2025-1034",
+  "post": null
+ },
+ {
+  "date": "2025",
+  "title": "From standing apart to standing together: A decolonial approach to place-based research using DataCite metadata",
+  "authors": "Robinson, E.",
+  "venue": "International Digital Curation Conference (IDCC), British Library",
+  "kind": "Talk",
+  "link": "https://doi.org/10.23636/5h15-2814",
+  "post": null
+ },
+ {
+  "date": "2025-01",
+  "title": "Connecting PIDs",
+  "authors": "Habermann, T., & Robinson, E.",
+  "venue": "ESIP January 2025 Meeting",
+  "kind": "Talk",
+  "link": "https://doi.org/10.6084/m9.figshare.28598225.v1",
+  "post": null
+ },
+ {
+  "date": "2025",
+  "title": "Including more solutions and more solvers via actionable open science",
+  "authors": "Lowndes, J., Robinson, E., Lopez, L., Fenwick, I., & Holmes, E.",
+  "venue": "ESIP",
+  "kind": "Talk",
+  "link": "https://doi.org/10.6084/m9.figshare.28208174.v1",
+  "post": null
+ },
+ {
+  "date": "2024-12",
+  "title": "Resisting contextual collapse: How an Internet of Places (iPlaces) can help field stations and marine labs operationalize FAIR and CARE principles for environmental sustainability and social justice",
+  "authors": "Davies, N., & Robinson, E.",
+  "venue": "AGU Fall Meeting, IN42A-07",
+  "kind": "Talk",
+  "link": null,
+  "post": null
+ },
+ {
+  "date": "2024-12",
+  "title": "Improving practices for persistently recording the CARE principles for collections of place-based research samples, observations and instrument measurements",
+  "authors": "Wyborn, L. A., Robinson, E., Farrington, R., & Rawling, T.",
+  "venue": "AGU Fall Meeting, IN42A-08",
+  "kind": "Talk",
+  "link": null,
+  "post": null
+ },
+ {
+  "date": "2024-12",
+  "title": "Sampling nature: Looking to the future for AI-ready samples",
+  "authors": "Robinson, E., Anderson, J., Buttigieg, P. L., Choe, S., Davies, N., Kansa, E. C., … Lehnert, K.",
+  "venue": "AGU Fall Meeting, IN42A-04",
+  "kind": "Talk",
+  "link": null,
+  "post": null
+ },
+ {
+  "date": "2024-12",
+  "title": "Curating and interconnecting persistent identifiers for better research and funder mandates",
+  "authors": "Jenkyns, R., Chodacki, J., & Robinson, E.",
+  "venue": "AGU Fall Meeting",
+  "kind": "Talk",
+  "link": null,
+  "post": null
+ },
+ {
+  "date": "2024-12",
+  "title": "Including more solutions and more solvers via actionable open science",
+  "authors": "Lowndes, J. S. S., Lopez, L. A., Holmes, E. E., Fenwick, I. F., & Robinson, E.",
+  "venue": "AGU Fall Meeting, IN13A-2147",
+  "kind": "Poster",
+  "link": null,
+  "post": null
+ },
+ {
+  "date": "2024-10",
+  "title": "Resisting contextual collapse: Grounding the dialogue in real-world use cases",
+  "authors": "Robinson, E.",
+  "venue": "Projects@DataCite",
+  "kind": "Talk",
+  "link": "https://doi.org/10.5281/zenodo.13968294",
+  "post": null
+ },
+ {
+  "date": "2024-10",
+  "title": "Instruments @ DataCite",
+  "authors": "Robinson, E., & Habermann, T.",
+  "venue": "DataCite webinar",
+  "kind": "Webinar",
+  "link": "https://doi.org/10.5281/zenodo.13910878",
+  "post": null
+ },
+ {
+  "date": "2024-09",
+  "title": "Finding DataCite BrightSpots",
+  "authors": "Robinson, E., & Habermann, T.",
+  "venue": "DataCite webinar",
+  "kind": "Webinar",
+  "link": "https://doi.org/10.5281/zenodo.13828120",
+  "post": null
+ },
+ {
+  "date": "2024-09",
+  "title": "Resisting contextual collapse: How an Internet of Places (iPlaces) supports research stations operationalize FAIR and CARE",
+  "authors": "Robinson, E.",
+  "venue": "Zenodo",
+  "kind": "Talk",
+  "link": "https://doi.org/10.5281/zenodo.13824582",
+  "post": null
+ },
+ {
+  "date": "2024-08",
+  "title": "Connecting to downstream outputs: Field station experiences self-publishing project applications",
+  "authors": "Robinson, E.",
+  "venue": "Zenodo",
+  "kind": "Talk",
+  "link": "https://doi.org/10.5281/zenodo.13207272",
+  "post": null
+ },
+ {
+  "date": "2024",
+  "title": "Sampling Nature RCN",
+  "authors": "Robinson, E.",
+  "venue": "ESIP",
+  "kind": "Poster",
+  "link": "https://doi.org/10.6084/m9.figshare.25049909",
+  "post": null
+ },
+ {
+  "date": "2024",
+  "title": "WhatCameFirst: The paper or the data",
+  "authors": "Habermann, T., & Robinson, E.",
+  "venue": "ESIP",
+  "kind": "Talk",
+  "link": "https://doi.org/10.6084/m9.figshare.25139354",
+  "post": null
+ },
+ {
+  "date": "2024-01",
+  "title": "FAIR Island: Planning for FAIR & CARE data before the field work begins",
+  "authors": "Robinson, E., Buys, M., Chodacki, J., Davies, N., Meyer, C., Praetzellis, M., & Wimalaratne, S.",
+  "venue": "ESIP January 2024 Meeting",
+  "kind": "Talk",
+  "link": null,
+  "post": null
+ },
+ {
+  "date": "2023-12",
+  "title": "Exploring the hidden afterlives of material samples: How the Internet of Samples (iSamples) and transdisciplinary collaboration across the material sample community enables open science with samples",
+  "authors": "Robinson, E., Anderson, J., Buys, M., Chodacki, J., Choe, S., Davies, N., Kansa, S., Lehnert, K., Meyer, C., Praetzellis, M., Thomer, A., Vieglais, D., Walls, R., & Wimalaratne, S.",
+  "venue": "AGU Fall Meeting",
+  "kind": "Invited Union Session",
+  "link": "https://doi.org/10.5281/zenodo.10381317",
+  "post": null
+ },
+ {
+  "date": "2023-12",
+  "title": "NASA Openscapes approaches and stories of kinder, open science in the Cloud",
+  "authors": "Lowndes, J. S. S., Robinson, E., Lind, B. M., Steiker, A. E., Lopez, L. A., Friesz, A., et al.",
+  "venue": "AGU Fall Meeting, SH51A-04",
+  "kind": "Talk",
+  "link": null,
+  "post": null
+ },
+ {
+  "date": "2023-12",
+  "title": "Community building across government and responding to researcher needs with the NASA Openscapes framework",
+  "authors": "Friesz, A. M., Virdi, M., Lind, B. M., Lowndes, J. S. S., & Robinson, E.",
+  "venue": "AGU Fall Meeting, INV51D-11",
+  "kind": "Talk",
+  "link": null,
+  "post": null
+ },
+ {
+  "date": "2023-12",
+  "title": "Accessing NASA Earthdata in the cloud: Experiences using MATLAB on NASA Openscapes' 2i2c JupyterHub",
+  "authors": "Kempler, L. A., Lopez, L. A., Wen, Y., Cornillon, P., Lowndes, J. S. S., Robinson, E., & Hepplewhite, C. L.",
+  "venue": "AGU Fall Meeting, IN21A-02",
+  "kind": "Talk",
+  "link": null,
+  "post": null
+ },
+ {
+  "date": "2023-12",
+  "title": "Enabling analysis in the cloud using NASA Earth science data",
+  "authors": "Lind, B. M., Taglialatela, C. M. O., Nickles, C., Friesz, A. M., Hunzinger, A., Thornton, M., … Robinson, E., & Lowndes, J. S. S.",
+  "venue": "AGU Fall Meeting",
+  "kind": "Talk",
+  "link": null,
+  "post": null
+ },
+ {
+  "date": "2023-11",
+  "title": "Autoethnographic anecdotes on scientific caregiving with environmental data: A way toward data-enabled sustainability?",
+  "authors": "Robinson, E.",
+  "venue": "CSCW 2023",
+  "kind": "Workshop paper",
+  "link": null,
+  "post": null
+ },
+ {
+  "date": "2023-11",
+  "title": "Making the invisible visible: What kind of credit do field stations need for their contributions to the scientific enterprise?",
+  "authors": "Robinson, E., & Palen, L.",
+  "venue": "OBFS 2023 Meeting",
+  "kind": "Poster",
+  "link": null,
+  "post": null
+ },
+ {
+  "date": "2023-11",
+  "title": "Invisible coordination work: Field stations as scientific caregivers",
+  "authors": "Robinson, E., & Palen, L.",
+  "venue": "OBFS 2023 Meeting",
+  "kind": "Lightning talk",
+  "link": null,
+  "post": null
+ },
+ {
+  "date": "2023-07",
+  "title": "Project metadata and ongoing re-curation: Tracking the impact of field station research",
+  "authors": "Robinson, E., Buys, M., Chodacki, J., Davies, N., Meyer, C., Praetzellis, M., & Wimalaratne, S.",
+  "venue": "ESIP July Meeting",
+  "kind": "Talk",
+  "link": null,
+  "post": null
+ },
+ {
+  "date": "2023-03",
+  "title": "Island sampling: Applying the FAIR and CARE principles to material samples in support of place-based sustainability science",
+  "authors": "Robinson, E., Anderson, J., Hudson, M., Meyer, C., & Davies, N.",
+  "venue": "Australian Research Data Commons Sample Community of Practice Kick-off Webinar",
+  "kind": "Webinar",
+  "link": null,
+  "post": null
+ },
+ {
+  "date": "2023-01",
+  "title": "NASA Openscapes Project: Efforts to support end users in the journey to the cloud",
+  "authors": "Lopez, L. A., Robinson, E., & Lowndes, J.",
+  "venue": "103rd American Meteorological Society Annual Meeting",
+  "kind": "Talk",
+  "link": null,
+  "post": null
+ },
+ {
+  "date": "2022-12",
+  "title": "A Python package to search and access NASA Earth science data",
+  "authors": "Lopez, L., Barrett, A., Steiker, A. E., Scheick, J., Lowndes, J. S. S., & Robinson, E.",
+  "venue": "AGU Fall Meeting, IN22C-0318",
+  "kind": "Poster",
+  "link": null,
+  "post": null
+ },
+ {
+  "date": "2022-12",
+  "title": "Island sampling: Applying the FAIR and CARE principles to material samples in support of place-based sustainability science",
+  "authors": "Robinson, E., Anderson, J., Hudson, M., Meyer, C., & Davies, N.",
+  "venue": "AGU Fall Meeting, IN55A-07",
+  "kind": "Talk",
+  "link": null,
+  "post": null
+ },
+ {
+  "date": "2022-12",
+  "title": "NASA Openscapes: Lessons learned supporting cross-DAAC user services to migrate to the cloud",
+  "authors": "Friesz, A. M., Hunzinger, A., Lowndes, J. S. S., & Robinson, E.",
+  "venue": "AGU Fall Meeting, IN22C-0321",
+  "kind": "Poster",
+  "link": null,
+  "post": null
+ },
+ {
+  "date": "2022-10",
+  "title": "The FAIR Island Project: Tracking the impact of field station research",
+  "authors": "Robinson, E., Chodacki, J., Davies, N., Buys, M., Nancarrow, C., Praetzellis, M., Garza, K., Wimalaratne, S., & Habermann, T.",
+  "venue": "",
+  "kind": "Talk",
+  "link": "https://doi.org/10.5281/zenodo.7308803",
+  "post": null
+ },
+ {
+  "date": "2022-02",
+  "title": "FAIR Island presentation to INFO 6500 seminar",
+  "authors": "Robinson, E.",
+  "venue": "CU Boulder INFO 6500 seminar",
+  "kind": "Talk",
+  "link": null,
+  "post": "/2022/02/fair-island-presentation-to-info-6500-seminar-spring-2022/"
+ },
+ {
+  "date": "2021-12",
+  "title": "Open project design: Lessons from the NASA Openscapes framework",
+  "authors": "Lowndes, J., & Robinson, E.",
+  "venue": "AGU Fall Meeting, U51B-07",
+  "kind": "Invited Union Session",
+  "link": null,
+  "post": "/2021/12/2021-agu-fall-meeting-open-project-design/"
+ },
+ {
+  "date": "2021-12",
+  "title": "NASA Earthdata access in the cloud using open-source libraries",
+  "authors": "Steiker, A., Lowndes, J., Robinson, E., Oaida, C., Lopez, L., Friesz, A., Barrett, A., et al.",
+  "venue": "AGU Fall Meeting, U51B-09",
+  "kind": "Talk",
+  "link": null,
+  "post": null
+ },
+ {
+  "date": "2021-12",
+  "title": "Enabling analysis in the cloud using NASA Earth science data",
+  "authors": "Hall, C., Virdi, M., Hunzinger, A., Steiker, A., Taglialatela, C. M. O., Friesz, A. M., … Robinson, E., et al.",
+  "venue": "AGU Fall Meeting",
+  "kind": "Talk",
+  "link": null,
+  "post": null
+ },
+ {
+  "date": "2021-12",
+  "title": "NASEM workshop: Better science for future us",
+  "authors": "Robinson, E., & Lowndes, J.",
+  "venue": "National Academies workshop",
+  "kind": "Talk",
+  "link": "https://docs.google.com/presentation/d/1i-HNx756ZsYJMYsavCwiYtp2hbQX6vNyZ6lwVdKJyzQ/edit",
+  "post": "/2021/12/nasem-workshop-better-science-for-future-us/"
+ },
+ {
+  "date": "2021-04",
+  "title": "Citation and credit: The role of researchers, journals, and repositories to ensure data, software and samples are linked to publications with proper attribution",
+  "authors": "Stall, S., Glaves, H., Hanson, B., Lehnert, K., Robinson, E., & Wyborn, L.",
+  "venue": "EGU General Assembly, EGU21-3648",
+  "kind": "Talk",
+  "link": null,
+  "post": null
+ },
+ {
+  "date": "2021",
+  "title": "FAIR Island: Networked, machine-actionable DMPs for open science",
+  "authors": "Robinson, E., Praetzellis, M., Davies, N., & Garza, K.",
+  "venue": "RDA Outputs Webinar Series",
+  "kind": "Webinar",
+  "link": null,
+  "post": "/2021/08/fair-island-networked-machine-actionable-dmps-for-open-science/"
+ },
+ {
+  "date": "2020-12",
+  "title": "Putting data to work: Moving science forward together beyond where we thought possible!",
+  "authors": "Robinson, E.",
+  "venue": "AGU Fall Meeting",
+  "kind": "Invited Leptoukh Lecture",
+  "link": "https://doi.org/10.5281/zenodo.4315008",
+  "post": "/2020/12/agu-2020-leptoukh-lecture/"
+ },
+ {
+  "date": "2020-12",
+  "title": "Putting data to work",
+  "authors": "Wyborn, L. A., & Robinson, E.",
+  "venue": "AGU Fall Meeting, IN021-01",
+  "kind": "Session",
+  "link": null,
+  "post": null
+ },
+ {
+  "date": "2020-05",
+  "title": "Putting data to work: ESIP and EarthCube working together to transform geoscience",
+  "authors": "Robinson, E.",
+  "venue": "EGU General Assembly 2020",
+  "kind": "Talk",
+  "link": null,
+  "post": null
+ },
+ {
+  "date": "2020-02",
+  "title": "Data FAIR: Ocean data viz; Ocean data integration; Planning to publish? Where is your data?",
+  "authors": "Stall, S., Robinson, E., Carter, M., & Koskela, R.",
+  "venue": "Ocean Sciences Meeting 2020",
+  "kind": "Workshop series",
+  "link": null,
+  "post": null
+ },
+ {
+  "date": "2020-02",
+  "title": "The paper and the data: Authors, reviewers, and editors workshop on updated journal practices for data (and software)",
+  "authors": "Robinson, E., et al.",
+  "venue": "",
+  "kind": "Workshop",
+  "link": "https://doi.org/10.5281/zenodo.3669441",
+  "post": null
+ },
+ {
+  "date": "2019-12",
+  "title": "Invited panelist",
+  "authors": "Robinson, E.",
+  "venue": "AGU Fall Meeting",
+  "kind": "Invited Union Session",
+  "link": null,
+  "post": null
+ },
+ {
+  "date": "2019-12",
+  "title": "Data FAIR workshop series: New author guidelines for data and software; pyOpenSci; Citations lead to credit",
+  "authors": "Stall, S., & Robinson, E.",
+  "venue": "AGU Fall Meeting",
+  "kind": "Workshop series",
+  "link": null,
+  "post": null
+ },
+ {
+  "date": "2019-12",
+  "title": "Emotional well-being and career stress in Earth science: Support to meet the needs of the next centennial",
+  "authors": "Gilford, D., Stall, S., Robinson, E., & DePodwin, B.",
+  "venue": "AGU Fall Meeting",
+  "kind": "Talk",
+  "link": null,
+  "post": null
+ },
+ {
+  "date": "2019-12",
+  "title": "Making data matter: Increasing the use and value of Earth science data & information",
+  "authors": "Robinson, E., Benedict, K. K., & Daniels, M. D.",
+  "venue": "AGU Fall Meeting, U53A-06",
+  "kind": "Talk",
+  "link": null,
+  "post": null
+ },
+ {
+  "date": "2019-12",
+  "title": "Building resilience by sharing infrastructure among data facilities: An initiative of the EarthCube Council of Data Facilities",
+  "authors": "Lehnert, K., Ahern, T., Kinkade, D., & Robinson, E.",
+  "venue": "AGU Fall Meeting, IN14B-14",
+  "kind": "Talk",
+  "link": null,
+  "post": null
+ },
+ {
+  "date": "2019-12",
+  "title": "Communities, tools, and policies that enable integration of Earth, space, and environmental science data and cyberinfrastructures",
+  "authors": "Robinson, E., Glaves, H., Murayama, Y., & Wyborn, L. A.",
+  "venue": "AGU Fall Meeting",
+  "kind": "Session",
+  "link": null,
+  "post": null
+ },
+ {
+  "date": "2019-09",
+  "title": "Earth Science Information Partners (ESIP): Optimizing collaborations to make data matter",
+  "authors": "Carter, M. R., Robinson, E., & Burgess, A.",
+  "venue": "Geological Society of America Annual Meeting",
+  "kind": "Talk",
+  "link": null,
+  "post": null
+ },
+ {
+  "date": "2019-04",
+  "title": "The Earth Science Information Partners: Globally connected networks of Earth, space and environmental science data practitioners making data matter",
+  "authors": "Robinson, E.",
+  "venue": "EGU General Assembly",
+  "kind": "Talk",
+  "link": null,
+  "post": null
+ },
+ {
+  "date": "2019-04",
+  "title": "Building Australia's 'downward looking telescope' – an opportunity to develop international collaboration through strategic integration of observational and data infrastructures",
+  "authors": "Rawling, T., Robinson, E., Harrison, M., Robida, F., Glaves, H., Evans, B., et al.",
+  "venue": "EGU General Assembly",
+  "kind": "Talk",
+  "link": null,
+  "post": null
+ }
+]

@@ -1,0 +1,29 @@
+{
+ "leadership": [
+  "Founder and Lead Organizer, Ignite@AGU (now Spark@AGU): annual science-storytelling evening event at the AGU Fall Meeting, produced with ESIP (2011–2020).",
+  "Founding Lead, Data Help Desk: informatics and data-management help desk connecting researchers with data experts, an ESIP–AGU–RDA collaboration now run at AGU Fall Meetings, EGU General Assemblies, and Ocean Sciences Meetings (2016–2020).",
+  "Co-Lead (with S. Stall, AGU), AGU Data FAIR / Data Fair workshop program: multi-session data-management workshop series at AGU Fall Meetings 2016–2019 and Ocean Sciences Meetings 2018 & 2020.",
+  "Organizer, ESIP/RDA Earth, Space, and Environmental Sciences Interest Group sessions at Research Data Alliance Plenaries (2018–present)."
+ ],
+ "workshops": [
+  "CSCW 2026 infrastructure workshop, Salt Lake City, UT (November 2026).",
+  "iSamples Workshop, Mo'orea, French Polynesia (February 2025).",
+  "SEEKCommons Annual Convening, Berkeley, CA (December 2024).",
+  "Island Health and Sustainability Conference, Mo'orea, French Polynesia (November 2024).",
+  "IMLS FAIR+CARE Workshop, Marin, CA (October 2024).",
+  "Sampling Nature Research Coordination Network Workshops: Tucson, AZ (May 2023); New York, NY (December 2023); Washington, D.C. (May 2024).",
+  "USGS Community for Data Integration Workshop, co-organized with USGS (January 2020).",
+  "The Paper and The Data: Authors, Reviewers, and Editors Workshop on Updated Journal Practices for Data and Software (February 2020).",
+  "MPS FAIR Hackathon, NSF Mathematical and Physical Sciences (February 2019)."
+ ],
+ "sessions": [
+  "Davies, N., & Robinson, E. AGU 2024: Sessions on place-based FAIR/CARE data practices for field stations and marine labs (IN42A).",
+  "Robinson, E., Adler, J., Wyborn, L. A., Smith, D. K., & Damerow, J. E. AGU 2023: Preserving our primary field data for future generations of geoscientific research.",
+  "Wyborn, L. A., & Robinson, E. AGU 2020: Putting data to work (IN021).",
+  "Robinson, E., Glaves, H., Murayama, Y., & Wyborn, L. A. AGU 2019: Communities, tools, and policies that enable integration of Earth, space, and environmental science data and cyberinfrastructures.",
+  "Wyborn, L. A., Robinson, E., Glaves, H., & Stall, S. AGU 2018: Great Debate — How to support and develop the modern digital research ecosystem.",
+  "Fontaine, K. S., Hills, D. J., Barbieri, L., & Robinson, E. AGU 2018: Data policy — much more than just the data set (eLightning).",
+  "Foster, I., Evans, B. J. K., Hnilo, J. J., & Robinson, E. AGU 2018: Scalable data management practices in Earth sciences.",
+  "Parsons, M. A., & Robinson, E. AGU 2014: Collaborative community platforms for the Earth sciences."
+ ]
+}

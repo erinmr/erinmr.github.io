@@ -1,0 +1,14 @@
+---
+section: projects
+layout: layouts/base.njk
+title: Art
+permalink: /projects/art/
+description: Research through making. Found-object, mixed media art made with Pat Chapman.
+---
+{% set headKicker %}Research through making{% endset %}
+{% set headLede %}Art as a way of thinking. Found-object, mixed media pieces made with <a href="https://thepatstudio.com/">Pat Chapman</a>.{% endset %}
+{% include "pagehead.njk" %}
+<div class="wrap">
+  {% set list = collections.posts | inCategory("art") %}
+  {% include "postlist.njk" %}
+</div>

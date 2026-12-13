@@ -1,0 +1,78 @@
+[
+  {
+    "from": "/dissesrtation/",
+    "to": "/dissertation/"
+  },
+  {
+    "from": "/author/robinson/",
+    "to": "/about/"
+  },
+  {
+    "from": "/work-together/",
+    "to": "/coaching/#work-together"
+  },
+  {
+    "from": "/contact/",
+    "to": "/coaching/#work-together"
+  },
+  {
+    "from": "/writing/",
+    "to": "/blog/"
+  },
+  {
+    "from": "/coaching/blog/",
+    "to": "/blog/#coaching"
+  },
+  {
+    "from": "/category/blog/",
+    "to": "/blog/"
+  },
+  {
+    "from": "/portfolio/",
+    "to": "/projects/posts/"
+  },
+  {
+    "from": "/category/portfolio/",
+    "to": "/projects/posts/"
+  },
+  {
+    "from": "/category/portfolio/page/2/",
+    "to": "/projects/posts/"
+  },
+  {
+    "from": "/category/past/",
+    "to": "/projects/posts/#projects"
+  },
+  {
+    "from": "/category/portfolio/projects/",
+    "to": "/projects/posts/#projects"
+  },
+  {
+    "from": "/category/portfolio/talks/",
+    "to": "/projects/posts/#talks"
+  },
+  {
+    "from": "/category/portfolio/coursework/",
+    "to": "/projects/posts/#coursework"
+  },
+  {
+    "from": "/category/portfolio/art/",
+    "to": "/projects/art/"
+  },
+  {
+    "from": "/about/projects/",
+    "to": "/projects/posts/"
+  },
+  {
+    "from": "/research/",
+    "to": "/projects/"
+  },
+  {
+    "from": "/research/art/",
+    "to": "/projects/art/"
+  },
+  {
+    "from": "/research/projects/",
+    "to": "/projects/posts/"
+  }
+]

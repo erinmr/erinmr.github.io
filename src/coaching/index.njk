@@ -1,0 +1,89 @@
+---
+layout: layouts/base.njk
+title: Leadership coaching
+permalink: /coaching/
+bodyClass: coaching
+heroImage: /assets/img/imported/c34f146e-image-asset.jpeg
+description: Leadership coaching with Erin Robinson for Open science, open software, open access and community-oriented leaders.
+---
+<section class="page-head hero">
+  {% include "decor.njk" %}
+  <div class="page-head-inner hero-grid">
+    <div class="hero-text">
+      <h1>Open, collaborative leaders rock.</h1>
+      <p>Want to work together? <a href="{{ site.callUrl }}">Set up a free 30-min exploratory call with me.</a></p>
+    </div>
+    <img class="hero-photo" src="{{ heroImage }}" alt="Aerial view of braided river channels">
+  </div>
+</section>
+
+<div class="wrap">
+  <section class="split">
+    <div>
+      <p class="kicker">You are doing great work.</p>
+      <p class="big">Leadership can be hard, lonely or intimidating, especially collaborative leadership. You’ve got things to do!</p>
+    </div>
+    <img src="/assets/img/imported/eefd056d-image-asset.jpeg" alt="">
+  </section>
+
+  <section class="split reverse">
+    <img src="/assets/img/imported/ae96f88b-ER_Leptoukh-Capture.png" alt="Erin Robinson">
+    <div>
+      <p class="kicker">Hi! I’m Erin.</p>
+      <p class="big">I work with leaders like you, to clarify their message, lead with confidence and move the Open science* community forward.</p>
+      <p class="footnote">* Open science, open software, open access and any leaders that identify as community-oriented leaders</p>
+      <p>I work at the intersection of community informatics, Earth science and non-profit management - building communities. I facilitate collaboration, build communities and coach scientific leaders, community builders and practitioners to expedite your progress. More about me is on the <a href="/about/">about page</a>.</p>
+    </div>
+  </section>
+
+  <section id="work-together" class="band-tint">
+    <h2>Let’s work together</h2>
+    <div class="prose">
+      <p>I work with clients 1-1 for four to six months, with options to extend engagements based on needs. I am a committed partner that wants you to be a confident, successful leader! During our four or six month engagement you’ll receive:</p>
+      <ul>
+        <li>Two, 60 minute calls monthly</li>
+        <li>email or text support between calls</li>
+        <li>Resources &amp; tools</li>
+      </ul>
+      <p><strong>The next step is to set up a quick, exploratory call.</strong> Email me at {{ site.email }}.</p>
+      <p><a class="button" href="{{ site.callUrl }}">Book an exploratory call</a></p>
+    </div>
+  </section>
+
+  <section class="testimonials" aria-labelledby="testimonials-h">
+    <h2 id="testimonials-h">What people are saying</h2>
+    <div class="quotes">
+      <blockquote><p>Erin has the ability to be a neutral broker, respected by all and the one seen as not taking sides: a born connector extraordinaire</p><footer>Lesley W.</footer></blockquote>
+      <blockquote><p>Erin has a tremendous talent for the required dual roles of someone in the leadership of a largely volunteer organization to: 1) remain positive and supportive, even when you have to 2) speak hard truth.</p><footer>Karl B.</footer></blockquote>
+      <blockquote><p>Erin takes her huge heart and applies that to a passion for the science and data that she knows is making a huge difference, with detail and focus!</p><footer>Marilyn W.</footer></blockquote>
+      <blockquote><p>The concept of championing community may sound trite, but I guarantee Erin’s efforts have resulted in thousands of saved work hours within the data systems community and tens of thousands of work hours for the scientists using the stewarded data.</p><footer>Annie B.</footer></blockquote>
+    </div>
+  </section>
+
+  <section class="two-col">
+    <div>
+      <h2>Awards</h2>
+      <ul>
+        <li>Leptoukh Lecture Award, ESSI Section, American Geophysical Union (2020)</li>
+        <li>Outstanding Contributions in Geoinformatics, Geological Society of America (2020)</li>
+        <li>NASA Exceptional Public Service Medal, NASA (2020)</li>
+      </ul>
+    </div>
+    <div>
+      <h2>Training</h2>
+      <ul>
+        <li>Associate Certified Coach, International Coaching Federation (2021; renewed 2024)</li>
+        <li><a href="https://marthabeck.com/find-a-coach/">Wayfinder Life Coach Training (Martha Beck)</a></li>
+        <li><a href="https://www.credly.com/badges/73432754-5e91-43ad-95f6-3a47481ef2fe/public_url">Coaching credential badge (Credly)</a></li>
+      </ul>
+    </div>
+  </section>
+
+  <section>
+    <h2>Posts on coaching</h2>
+    {% set list = collections.coachingPosts | limit(6) %}
+    {% set compact = true %}
+    {% include "postlist.njk" %}
+    <p><a href="/blog/#coaching">All coaching posts</a></p>
+  </section>
+</div>

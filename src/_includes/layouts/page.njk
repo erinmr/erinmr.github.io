@@ -1,0 +1,10 @@
+---
+layout: layouts/base.njk
+---
+{% set headLede = lede %}
+{% include "pagehead.njk" %}
+<article class="wrap page">
+  <div class="prose">
+    {{ content | safe }}
+  </div>
+</article>

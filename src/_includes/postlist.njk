@@ -1,0 +1,19 @@
+{# expects `list`; `compact` hides summaries #}
+{% if list.length %}
+<ul class="cards">
+  {%- for p in list %}
+  {% set img = p | cardImage %}
+  {% set cats = (p.data.categories or []) | join(" ") %}
+  <li class="card" data-cats="{{ cats | replace('past', 'projects') }}">
+    <a href="{{ p.url }}">
+      {% if img %}<img src="{{ img }}" alt="" loading="lazy">{% else %}<span class="card-blank" aria-hidden="true"></span>{% endif %}
+      <span class="card-date">{{ p.date | readableDate }}</span>
+      <span class="card-title">{{ p.data.title | safe }}</span>
+      {% if p.data.summary and not compact %}<span class="card-summary">{{ p.data.summary }}</span>{% endif %}
+    </a>
+  </li>
+  {%- endfor %}
+</ul>
+{% else %}
+<p class="empty">Nothing here yet.</p>
+{% endif %}

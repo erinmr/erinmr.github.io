@@ -1,0 +1,74 @@
+{
+  "title": "Erin Robinson",
+  "url": "https://erinrobinson.info",
+  "description": "A home for the many places Erin Robinson exists on the web: research, consulting, leadership coaching and art.",
+  "callUrl": "https://doodle.com/mm/1882720488/exploratory-chat",
+  "nav": [
+    {
+      "label": "About",
+      "url": "/about/",
+      "section": "about",
+      "sub": [
+        {
+          "label": "Positionality",
+          "url": "/about/positionality/"
+        },
+        {
+          "label": "CV",
+          "url": "/cv/"
+        }
+      ]
+    },
+    {
+      "label": "Projects",
+      "url": "/projects/",
+      "section": "projects",
+      "sub": [
+        {
+          "label": "Publications",
+          "url": "/publications/"
+        },
+        {
+          "label": "Talks",
+          "url": "/talks/"
+        },
+        {
+          "label": "Art",
+          "url": "/projects/art/"
+        }
+      ]
+    },
+    {
+      "label": "Work with me",
+      "url": "/work-with-me/"
+    },
+    {
+      "label": "Blog",
+      "url": "/blog/"
+    }
+  ],
+  "links": [
+    {
+      "label": "ORCID",
+      "url": "https://orcid.org/0000-0001-9998-0114"
+    },
+    {
+      "label": "LinkedIn",
+      "url": "https://www.linkedin.com/in/erinmr/"
+    },
+    {
+      "label": "Bluesky",
+      "url": "https://bsky.app/profile/erinmr.bsky.social"
+    },
+    {
+      "label": "Instagram",
+      "url": "https://www.instagram.com/erinmetadata"
+    },
+    {
+      "label": "Metadata Game Changers",
+      "url": "https://metadatagamechangers.com/"
+    }
+  ],
+  "cvUrl": "https://erinmr.github.io/automated-CV/Robinson_CV_2026_Full.pdf",
+  "email": "erin@metadatagamechangers.com"
+}

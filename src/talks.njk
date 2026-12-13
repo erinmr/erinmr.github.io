@@ -1,0 +1,41 @@
+---
+section: projects
+layout: layouts/base.njk
+title: Talks
+permalink: /talks/
+description: Talks, posters, webinars and workshops by Erin Robinson, 2019 to now.
+---
+{% set headLede %}Talks, posters, webinars and workshops from 2019 on. About 45 earlier abstracts, workshops and invited talks (2004–2018) are on my <a href="https://orcid.org/0000-0001-9998-0114">ORCID</a> and Google Scholar.{% endset %}
+{% include "pagehead.njk" %}
+<div class="wrap">
+
+  <div class="cv-list">
+  {%- for g in talks | byYear %}
+    <h2 class="year">{{ g.year }}</h2>
+    <ol class="entries">
+    {%- for t in g.items %}
+    <li class="entry">
+      <span class="entry-when">{{ t.date | cvDate }}</span>
+      <div class="entry-body">
+        <span class="entry-title">{% if t.post %}<a href="{{ t.post }}">{{ t.title }}</a>{% elif t.link %}<a href="{{ t.link }}">{{ t.title }}</a>{% else %}{{ t.title }}{% endif %}</span>
+        <span class="entry-meta">{{ t.kind }}{% if t.venue %}, {{ t.venue }}{% endif %}</span>
+        {% if t.authors and t.authors != "Robinson, E." %}<span class="entry-authors">{{ t.authors }}</span>{% endif %}
+        {% if t.post and t.link %}<span class="entry-authors"><a href="{{ t.link }}">{{ t.link | replace("https://doi.org/", "doi:") }}</a></span>{% endif %}
+      </div>
+    </li>
+    {%- endfor %}
+    </ol>
+  {%- endfor %}
+  </div>
+
+  <h2>Workshops organized</h2>
+  <ul class="plain">{% for w in events.workshops %}<li>{{ w }}</li>{% endfor %}</ul>
+
+  <h2>Community event leadership</h2>
+  <ul class="plain">{% for w in events.leadership %}<li>{{ w }}</li>{% endfor %}</ul>
+
+  <h2>Conference sessions convened</h2>
+  <ul class="plain">{% for w in events.sessions %}<li>{{ w }}</li>{% endfor %}</ul>
+
+  <p class="more">Posts about some of these talks are on the <a href="/projects/posts/#talks">Projects</a> page.</p>
+</div>

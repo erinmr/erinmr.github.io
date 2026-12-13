@@ -1,0 +1,35 @@
+---
+layout: layouts/base.njk
+title: Erin Robinson
+bodyClass: home
+heroImage: /assets/img/site/erin-headshot.jpg
+---
+<section class="page-head hero">
+  {% include "decor.njk" %}
+  <div class="page-head-inner hero-grid">
+    <div class="hero-text">
+      <h1>Hi, I am Erin Robinson!</h1>
+      <p>This site is a home for the many places I exist on the web. I wear many hats: researcher, business owner, leadership coach and Open science community builder. I work with teams to develop technical and social strategies that support collaborative information infrastructuring and empower them to do better science.</p>
+      <p><a class="button light" href="/about/">About</a></p>
+    </div>
+    <img class="hero-photo hero-portrait" src="{{ heroImage }}" alt="Erin Robinson">
+  </div>
+</section>
+
+<div class="wrap">
+  <section class="featured" aria-labelledby="featured-h">
+    <h2 id="featured-h">Featured work</h2>
+    <ul class="cards">
+      {%- for f in featured %}
+      <li class="card">
+        <a href="{{ f.url }}">
+          {% if f.image %}<img src="{{ f.image }}" alt="" loading="lazy">{% else %}<span class="card-blank" aria-hidden="true"></span>{% endif %}
+          <span class="card-date">{{ f.kind }}</span>
+          <span class="card-title">{{ f.title }}</span>
+          {% if f.text %}<span class="card-summary">{{ f.text }}</span>{% endif %}
+        </a>
+      </li>
+      {%- endfor %}
+    </ul>
+  </section>
+</div>

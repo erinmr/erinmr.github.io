@@ -1,0 +1,30 @@
+[
+  {
+    "title": "From Standing Apart to Standing Together",
+    "kind": "Dissertation, 2025",
+    "text": "The social (re)organization of biological field stations through computer-supported cooperative work.",
+    "url": "/dissertation/",
+    "image": ""
+  },
+  {
+    "title": "iPlaces",
+    "kind": "Infrastructure",
+    "text": "An Internet of Places operationalizing FAIR and CARE principles for field stations and marine labs.",
+    "url": "https://iplacesalliance.org/gumpstation/",
+    "image": "/assets/img/site/moorea-rainbow.jpg"
+  },
+  {
+    "title": "FAIR Island: Real-world examples of place-based open science",
+    "kind": "Paper, GigaScience, 2023",
+    "text": "Machine-actionable research projects and place-based data policies for the Gump and Tetiaroa field stations.",
+    "url": "https://doi.org/10.1093/gigascience/giad004",
+    "image": ""
+  },
+  {
+    "title": "Coral Bleaching",
+    "kind": "Research through making, 2022",
+    "text": "Clayshay on wood with disks cut from an 1893 watercolor of the Great Barrier Reef, printed with less and less contrast.",
+    "url": "/2022/09/coral-bleaching/",
+    "image": "/assets/img/imported/68636c67-2C6849E7-35BF-4CDD-8D2F-140BB824694C_1_105_c.jpeg"
+  }
+]

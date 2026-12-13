@@ -1,0 +1,24 @@
+---
+section: projects
+layout: layouts/base.njk
+title: Publications
+permalink: /publications/
+description: Publications by Erin Robinson, with links to each.
+---
+{% set headLede %}The full record is on my <a href="https://orcid.org/0000-0001-9998-0114">ORCID</a> and Google Scholar.{% endset %}
+{% include "pagehead.njk" %}
+<div class="wrap">
+  <nav class="filters-nav" aria-label="Publication types">
+    <ul class="filters">{% for g in publications %}<li><a href="#{{ g.group | slugify }}">{{ g.group }}</a></li>{% endfor %}</ul>
+  </nav>
+  {% for g in publications %}
+  <section id="{{ g.group | slugify }}">
+    <h2>{{ g.group }}</h2>
+    <ol class="refs">
+      {% for p in g.items %}
+      <li>{{ p.text }}{% if p.link %} <a href="{{ p.link }}">{{ p.link | replace("https://doi.org/", "doi:") }}</a>{% endif %}</li>
+      {% endfor %}
+    </ol>
+  </section>
+  {% endfor %}
+</div>

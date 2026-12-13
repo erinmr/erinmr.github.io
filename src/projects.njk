@@ -1,0 +1,14 @@
+---
+section: projects
+layout: layouts/base.njk
+title: Project posts
+permalink: /projects/posts/
+description: Posts about Erin Robinson's projects, talks and coursework.
+---
+{% set headLede %}Posts about projects, talks and coursework. For an overview, see <a href="/projects/">Projects</a>.{% endset %}
+{% include "pagehead.njk" %}
+<div class="wrap">
+  {% set list = collections.projectPosts %}
+  {% set filters = [{slug: "projects", name: "Projects"}, {slug: "talks", name: "Talks"}, {slug: "coursework", name: "Coursework"}] %}
+  {% include "filtered-posts.njk" %}
+</div>

@@ -1,0 +1,9 @@
+{# expects title; optional headKicker, headLede #}
+<section class="page-head">
+  {% include "decor.njk" %}
+  <div class="page-head-inner">
+    {% if headKicker %}<p class="page-kicker">{{ headKicker | safe }}</p>{% endif %}
+    <h1>{{ (headTitle or title) | safe }}</h1>
+    {% if headLede %}<p class="page-lede">{{ headLede | safe }}</p>{% endif %}
+  </div>
+</section>

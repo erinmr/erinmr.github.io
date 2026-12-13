@@ -1,0 +1,18 @@
+---
+layout: layouts/base.njk
+---
+{% set isCoaching = page.url.startsWith('/coaching/') %}
+{% set headKicker %}
+    <time datetime="{{ page.date | isoDate }}">{{ page.date | readableDate }}</time>
+    {%- set shown = [] %}
+    {%- for d in catalog %}{% if d.slug in (categories or []) or (d.slug == 'projects' and 'past' in (categories or [])) %}{% set shown = (shown.push(d), shown) %}{% endif %}{% endfor %}
+    {%- if shown.length %} in {% for d in shown %}<a href="{{ d.page }}#{{ d.anchor or d.slug }}">{{ d.name }}</a>{% if not loop.last %}, {% endif %}{% endfor %}{% endif %}{% endset %}
+{% include "pagehead.njk" %}
+<article class="wrap post">
+  <div class="prose">
+    {{ content | safe }}
+  </div>
+  {% if original_url %}
+  <p class="provenance">First published at <a href="{{ original_url }}">{{ original_url | replace('https://', '') }}</a>.</p>
+  {% endif %}
+</article>

@@ -1,0 +1,21 @@
+{
+ "items": [
+  {
+   "title": "Journaling",
+   "urlId": "journaling",
+   "fullUrl": "/blog/journaling",
+   "publishOn": 1613155800509,
+   "addedOn": 1613155800509,
+   "body": "<div class=\"sqs-layout sqs-grid-12 columns-12\" data-type=\"item\"><div class=\"row sqs-row\"><div class=\"col sqs-col-12 span-12\"><div class=\"sqs-block html-block sqs-block-html\" data-block-type=\"2\"><div class=\"sqs-block-content\"><div class=\"sqs-html-content\"><p class=\"\" style=\"white-space:pre-wrap;\">There is no right or wrong way to journal, it is just finding what works for you.</p><h3>Morning pages</h3><ul data-rte-list=\"default\"><li><p class=\"\">Write three pages</p></li><li><p class=\"\">By hand</p></li></ul></div></div></div><div class=\"sqs-block image-block sqs-block-image\" data-block-type=\"5\"><div class=\"sqs-block-content\"><div class=\"image-block-outer-wrapper layout-caption-below design-layout-inline\"><figure class=\"sqs-block-image-figure intrinsic\"><div class=\"image-block-wrapper\" data-animation-role=\"image\"><div class=\"sqs-image-shape-container-element has-aspect-ratio\"><noscript><img src=\"https://images.squarespace-cdn.com/content/v1/5f7e/123/journal.jpg\" alt=\"journal\"></noscript><img class=\"thumb-image\" data-src=\"https://images.squarespace-cdn.com/content/v1/5f7e/123/journal.jpg\" data-image=\"https://images.squarespace-cdn.com/content/v1/5f7e/123/journal.jpg\" data-image-dimensions=\"2500x1667\" alt=\"A journal on a desk\" data-load=\"false\" src=\"https://images.squarespace-cdn.com/content/v1/5f7e/123/journal.jpg\" srcset=\"x 100w\" /></div></div><figcaption class=\"image-caption-wrapper\"><div class=\"image-caption\"><p>Photo by <a href=\"https://unsplash.com/@x\">Someone</a></p></div></figcaption></figure></div></div></div><div class=\"sqs-block video-block sqs-block-video\" data-block-type=\"32\"><div class=\"sqs-block-content\"><div class=\"intrinsic\"><div class=\"sqs-video-wrapper\" data-html=\"&lt;iframe src=&quot;https://www.youtube.com/embed/q1w2e3?feature=oembed&quot; width=&quot;854&quot;&gt;&lt;/iframe&gt;\"></div></div></div></div></div></div></div>",
+   "excerpt": "<p>There is no right or wrong way to journal.</p>",
+   "assetUrl": "https://images.squarespace-cdn.com/content/v1/5f7e/999/hero.jpeg",
+   "categories": [
+    "Tools"
+   ],
+   "tags": []
+  }
+ ],
+ "pagination": {
+  "nextPage": false
+ }
+}
