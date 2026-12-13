@@ -344,3 +344,6 @@ a.r-title:hover { color: var(--teal); text-decoration: underline; }
   .masthead nav .dropdown { display: flex !important; position: static; background: transparent; box-shadow: none; padding: 0 0 .6rem; min-width: 0; }
   .masthead nav .dropdown a { padding: .45rem 0 .45rem 1rem; font-size: .98rem; opacity: .9; }
 }
+
+/* Work with me: the notice opens the page */
+.wrap > .notice:first-child { margin-top: 0; margin-bottom: 3rem; }

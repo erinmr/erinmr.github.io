@@ -14,44 +14,36 @@
           "url": "/about/positionality/"
         },
         {
-          "label": "CV",
-          "url": "/cv/"
-        },
-        {
           "label": "Publications",
           "url": "/publications/"
         },
         {
+          "label": "Talks",
+          "url": "/talks/"
+        },
+        {
+          "label": "Teaching",
+          "url": "/teaching/"
+        },
+        {
           "label": "Art",
           "url": "/projects/art/"
+        },
+        {
+          "label": "CV",
+          "url": "/cv/"
         }
       ]
     },
     {
       "label": "Projects",
       "url": "/projects/",
-      "section": "projects",
-      "sub": [
-        {
-          "label": "Talks",
-          "url": "/talks/"
-        }
-      ]
+      "section": "projects"
     },
     {
       "label": "Work with me",
       "url": "/work-with-me/",
-      "section": "work",
-      "sub": [
-        {
-          "label": "Coaching",
-          "url": "/coaching/"
-        },
-        {
-          "label": "Teaching",
-          "url": "/teaching/"
-        }
-      ]
+      "section": "work"
     },
     {
       "label": "Blog",

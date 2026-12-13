@@ -1,5 +1,5 @@
 ---
-section: work
+section: about
 layout: layouts/page.njk
 title: Teaching
 permalink: /teaching/
