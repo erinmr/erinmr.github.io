@@ -1,7 +1,7 @@
 {
   "title": "Erin Robinson",
   "url": "https://erinrobinson.info",
-  "description": "A home for the many places Erin Robinson exists on the web: research, consulting, leadership coaching and art.",
+  "description": "Erin Robinson studies the social side of research infrastructure and designs ways to repair it for unintended users.",
   "callUrl": "https://doodle.com/mm/1882720488/exploratory-chat",
   "nav": [
     {
@@ -20,14 +20,10 @@
       ]
     },
     {
-      "label": "Projects",
+      "label": "Research",
       "url": "/projects/",
       "section": "projects",
       "sub": [
-        {
-          "label": "Publications",
-          "url": "/publications/"
-        },
         {
           "label": "Talks",
           "url": "/talks/"
@@ -39,8 +35,18 @@
       ]
     },
     {
+      "label": "Publications",
+      "url": "/publications/",
+      "section": "publications"
+    },
+    {
       "label": "Work with me",
       "url": "/work-with-me/"
+    },
+    {
+      "label": "Teaching",
+      "url": "/teaching/",
+      "section": "teaching"
     },
     {
       "label": "Blog",
@@ -62,7 +68,7 @@
     },
     {
       "label": "Instagram",
-      "url": "https://www.instagram.com/erinmetadata"
+      "url": "https://www.instagram.com/erin.m.r"
     },
     {
       "label": "Metadata Game Changers",

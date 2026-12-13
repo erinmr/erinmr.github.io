@@ -6,30 +6,79 @@ heroImage: /assets/img/site/erin-headshot.jpg
 ---
 <section class="page-head hero">
   {% include "decor.njk" %}
-  <div class="page-head-inner hero-grid">
+  <div class="page-head-inner hero-academic">
+    <img class="hero-headshot" src="{{ heroImage }}" alt="Erin Robinson">
     <div class="hero-text">
-      <h1>Hi, I am Erin Robinson!</h1>
-      <p>This site is a home for the many places I exist on the web. I wear many hats: researcher, business owner, leadership coach and Open science community builder. I work with teams to develop technical and social strategies that support collaborative information infrastructuring and empower them to do better science.</p>
-      <p><a class="button light" href="/about/">About</a></p>
+      <h1>Erin Robinson, PhD</h1>
+      <p class="hero-roles">Visiting Scholar, Information Science, CU Boulder<br>Fellow, NYU Indigenous Data Law Lab<br>CEO, Metadata Game Changers</p>
+      <p class="hero-claim">Studying the social side of research infrastructure and designing ways to repair it for unintended users.</p>
+      <p><a class="button light" href="{{ site.cvUrl }}">CV (PDF)</a></p>
     </div>
-    <img class="hero-photo hero-portrait" src="{{ heroImage }}" alt="Erin Robinson">
   </div>
 </section>
 
-<div class="wrap">
-  <section class="featured" aria-labelledby="featured-h">
-    <h2 id="featured-h">Featured work</h2>
-    <ul class="cards">
-      {%- for f in featured %}
-      <li class="card">
-        <a href="{{ f.url }}">
-          {% if f.image %}<img src="{{ f.image }}" alt="" loading="lazy">{% else %}<span class="card-blank" aria-hidden="true"></span>{% endif %}
-          <span class="card-date">{{ f.kind }}</span>
-          <span class="card-title">{{ f.title }}</span>
-          {% if f.text %}<span class="card-summary">{{ f.text }}</span>{% endif %}
-        </a>
+<div class="wrap home-academic">
+  <section class="interests" aria-labelledby="interests-h">
+    <h2 id="interests-h">Research interests</h2>
+    <ul>
+      <li>Computer-supported cooperative work in environmental research</li>
+      <li>Making and doing as a way of understanding infrastructure</li>
+      <li>Operationalizing principles like FAIR and CARE at place-based institutions</li>
+    </ul>
+  </section>
+
+  <section aria-labelledby="projects-h">
+    <h2 id="projects-h">Current projects</h2>
+    <ul class="project-blocks">
+      <li><a href="https://iplacesalliance.org/">
+        <span class="pb-title">iPlaces Alliance</span>
+        <span class="pb-text">A publishing platform for place-based institutions to make connections between the work they support and downstream knowledge artifacts.</span>
+        <span class="pb-role">Co-founder and executive director. With Gump Station, Bamfield Marine Science Centre and WAMS.</span>
+      </a></li>
+      <li><a href="/projects/">
+        <span class="pb-title">Te Mauri Ora (Ethnocode)</span>
+        <span class="pb-text">How place, language and more-than-human time shape what counts as data, from fieldwork in Mo'orea. Includes Local Contexts Notices on 50,000 Mo'orea samples in GEOME and iSamples.</span>
+        <span class="pb-role">Coordinator. With NYU, UPF and Te Pū Atitia.</span>
+      </a></li>
+      <li><a href="/projects/">
+        <span class="pb-title">Open Science Coalition</span>
+        <span class="pb-text">The Carpentries, pyOpenSci, rOpenSci, PREreview and OLS working as one coalition.</span>
+        <span class="pb-role">Interim director.</span>
+      </a></li>
+    </ul>
+  </section>
+
+  <section aria-labelledby="recent-h">
+    <div class="section-head">
+      <h2 id="recent-h">Recent work</h2>
+      <a href="/publications/">All publications</a>
+    </div>
+    <ul class="recent">
+      <li>
+        <span class="r-when">Dec 2026</span>
+        <span class="r-what"><span class="r-title">Rori as a model science-culture creature</span>With Adrienne Correa. Reef Futures, Community engagement through science-based decision-making.</span>
+        <span class="r-kind">Talk</span>
       </li>
-      {%- endfor %}
+      <li>
+        <span class="r-when">Nov 2026</span>
+        <span class="r-what"><span class="r-title">iPlaces launch and live submission demo</span>Island Health and Sustainability Conference 2026, Mo'orea.</span>
+        <span class="r-kind">Demo</span>
+      </li>
+      <li>
+        <span class="r-when">2026</span>
+        <span class="r-what"><a class="r-title" href="https://doi.org/10.60872/recurationwatch">Re-Curation Watch</a>With Ted Habermann. Metadata Game Changers.</span>
+        <span class="r-kind">Software</span>
+      </li>
+      <li>
+        <span class="r-when">2025</span>
+        <span class="r-what"><a class="r-title" href="/dissertation/">From Standing Apart to Standing Together</a>PhD dissertation, Information Science, CU Boulder. Advised by Leysia Palen.</span>
+        <span class="r-kind">Dissertation</span>
+      </li>
+      <li>
+        <span class="r-when">2023</span>
+        <span class="r-what"><a class="r-title" href="https://doi.org/10.1093/gigascience/giad004">FAIR Island: Real-world examples of place-based open science</a>GigaScience. With Buys, Chodacki, Garza, Monfort, Nancarrow, Praetzellis, Riley, Wimalaratne and Davies.</span>
+        <span class="r-kind">Article</span>
+      </li>
     </ul>
   </section>
 </div>
