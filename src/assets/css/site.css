@@ -299,7 +299,7 @@ div.filters { margin: 0 0 2rem; }
 .home-academic h2 { font-size: 1.85rem; margin: 0 0 1.1rem; }
 .home-academic > section + section { margin-top: 3.5rem; }
 .interests { display: flex; flex-wrap: wrap; gap: .5rem 3.5rem; }
-.interests h2 { flex: 0 0 16rem; }
+.interests h2 { flex: 0 0 auto; white-space: nowrap; }
 .interests ul { flex: 1 1 30rem; min-width: 0; margin: 0; padding-left: 1.2rem; display: grid; gap: .4rem; }
 .project-blocks { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(15rem, 1fr)); gap: 1.25rem; }
 .project-blocks a { display: flex; flex-direction: column; gap: .5rem; height: 100%; padding: 1.4rem; background: var(--tint); border: 1px solid var(--line); border-radius: 12px; color: var(--ink); text-decoration: none; }
@@ -319,4 +319,28 @@ a.r-title:hover { color: var(--teal); text-decoration: underline; }
 @media (max-width: 600px) {
   .recent li { grid-template-columns: minmax(0, 1fr); }
   .hero-headshot { flex-basis: 160px; width: 160px; height: 190px; }
+}
+
+/* Dropdowns: items left-aligned */
+.masthead nav .dropdown { align-items: stretch; text-align: left; }
+
+/* Mobile menu: hamburger */
+.nav-toggle { display: none; align-items: center; gap: .55rem; background: transparent; color: inherit; border: 1px solid rgba(255,255,255,.55); border-radius: 8px; padding: .45rem .75rem; font: 500 .95rem/1 var(--ui); cursor: pointer; min-height: 44px; }
+.nav-toggle-bars, .nav-toggle-bars::before, .nav-toggle-bars::after { display: block; width: 18px; height: 2px; background: currentColor; border-radius: 1px; position: relative; }
+.nav-toggle-bars::before, .nav-toggle-bars::after { content: ""; position: absolute; left: 0; }
+.nav-toggle-bars::before { top: -6px; }
+.nav-toggle-bars::after { top: 6px; }
+.nav-toggle[aria-expanded="true"] .nav-toggle-bars { background: transparent; }
+.nav-toggle[aria-expanded="true"] .nav-toggle-bars::before { top: 0; transform: rotate(45deg); }
+.nav-toggle[aria-expanded="true"] .nav-toggle-bars::after { top: 0; transform: rotate(-45deg); }
+@media (max-width: 700px) {
+  .masthead { flex-wrap: wrap; align-items: center; }
+  .nav-toggle { display: inline-flex; }
+  .masthead nav { display: none; flex: 1 0 100%; }
+  .masthead nav.open { display: block; }
+  .masthead nav > ul { flex-direction: column; align-items: stretch; gap: 0; padding-top: .5rem; }
+  .masthead nav > ul > li { border-top: 1px solid rgba(255,255,255,.18); }
+  .masthead nav > ul > li > a { display: block; padding: .8rem 0; border-bottom: 0; font-size: 1.05rem; }
+  .masthead nav .dropdown { display: flex !important; position: static; background: transparent; box-shadow: none; padding: 0 0 .6rem; min-width: 0; }
+  .masthead nav .dropdown a { padding: .45rem 0 .45rem 1rem; font-size: .98rem; opacity: .9; }
 }

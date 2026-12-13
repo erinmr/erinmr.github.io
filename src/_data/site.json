@@ -16,17 +16,10 @@
         {
           "label": "CV",
           "url": "/cv/"
-        }
-      ]
-    },
-    {
-      "label": "Research",
-      "url": "/projects/",
-      "section": "projects",
-      "sub": [
+        },
         {
-          "label": "Talks",
-          "url": "/talks/"
+          "label": "Publications",
+          "url": "/publications/"
         },
         {
           "label": "Art",
@@ -35,18 +28,30 @@
       ]
     },
     {
-      "label": "Publications",
-      "url": "/publications/",
-      "section": "publications"
+      "label": "Projects",
+      "url": "/projects/",
+      "section": "projects",
+      "sub": [
+        {
+          "label": "Talks",
+          "url": "/talks/"
+        }
+      ]
     },
     {
       "label": "Work with me",
-      "url": "/work-with-me/"
-    },
-    {
-      "label": "Teaching",
-      "url": "/teaching/",
-      "section": "teaching"
+      "url": "/work-with-me/",
+      "section": "work",
+      "sub": [
+        {
+          "label": "Coaching",
+          "url": "/coaching/"
+        },
+        {
+          "label": "Teaching",
+          "url": "/teaching/"
+        }
+      ]
     },
     {
       "label": "Blog",

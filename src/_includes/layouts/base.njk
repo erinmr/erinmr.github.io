@@ -21,7 +21,8 @@
   <div class="topbar">
   <header class="masthead">
     <a class="wordmark" href="/">Erin Robinson</a>
-    <nav aria-label="Main">
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav"><span class="nav-toggle-bars" aria-hidden="true"></span><span class="nav-toggle-label">Menu</span></button>
+    <nav aria-label="Main" id="site-nav">
       <ul>
         {%- for item in site.nav %}
         {%- set current = page.url.startsWith(item.url) or (item.section and section == item.section) %}
@@ -63,5 +64,9 @@
     </div>
   </footer>
 
+<script>
+{const b=document.querySelector('.nav-toggle'),n=document.getElementById('site-nav');
+if(b&&n){b.addEventListener('click',()=>{const o=b.getAttribute('aria-expanded')==='true';b.setAttribute('aria-expanded',String(!o));n.classList.toggle('open',!o);});}}
+</script>
 </body>
 </html>
