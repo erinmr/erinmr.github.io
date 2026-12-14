@@ -15,19 +15,19 @@ Figure 1. Screencast of DMP page on DataCite Commons for the FAIR Island EAGER.
 
 We primarily made this connection in Zenodo which allows for including related identifiers seen in Figure 2 below.
 
-![](https://fairisland.org/wp-content/uploads/2024/06/Screenshot-2024-06-27-at-11.00.19%E2%80%AFAM.png)
+![](/assets/xposts/fairisland.org/wp-content/uploads/2024/06/Screenshot-2024-06-27-at-11.00.19-AM.png)
 
 Figure 2. Additional details screenshot from [Zenodo page](https://zenodo.org/records/6536701) that shows the link between the resource, a project output and the DMP.
 
 We also updated the [DMP metadata manually](https://dmphub.uc3prd.cdlib.net/dmps/10.48321/D17598) with links to publications, where journals didn't establish this link, as seen below in Figure 3.
 
-![](https://fairisland.org/wp-content/uploads/2024/06/Screenshot-2024-06-27-at-11.03.16%E2%80%AFAM-1024x432.png)
+![](/assets/xposts/fairisland.org/wp-content/uploads/2024/06/Screenshot-2024-06-27-at-11.03.16-AM-1024x432.png)
 
 Figure 3. Additional links to outputs added to the DMP metadata directly.
 
 Together, this begins to show the power of machine actionable DMPs to track and connect research outputs back to funded proposals. In two journal articles published with support from this EAGER, we included funding information, seen below in Figure 4, but could not establish the link to the DMP DOI.
 
-![](https://fairisland.org/wp-content/uploads/2024/06/Screenshot-2024-06-27-at-11.08.50%E2%80%AFAM-1024x382.png)
+![](/assets/xposts/fairisland.org/wp-content/uploads/2024/06/Screenshot-2024-06-27-at-11.08.50-AM-1024x382.png)
 
 Figure 4. [Gigascience example](https://academic.oup.com/gigascience/article/doi/10.1093/gigascience/giad004/7080816) showing the funding reference.
 

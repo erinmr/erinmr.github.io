@@ -9,7 +9,7 @@ original_url: "https://fairisland.org/2023/08/25/new-publication-a-programmatic-
 
 *Cross-posted from the [FAIR Island Project blog](https://fairisland.org/2023/08/25/new-publication-a-programmatic-and-scalable-approach-to-making-data-management-machine-actionable/).*
 
-![](https://fairisland.org/wp-content/uploads/2024/06/Screenshot-2024-06-27-at-11.27.13%E2%80%AFAM-1024x902.png)
+![](/assets/xposts/fairisland.org/wp-content/uploads/2024/06/Screenshot-2024-06-27-at-11.27.13-AM-1024x902.png)
 
 Praetzellis, M., Buys, M., Chen, X., Chodacki, J., Davies, N., Garza, K., Nancarrow, C., Riley, B. and Robinson, E. (2023) ‘A Programmatic and Scalable Approach to making Data Management Machine-Actionable’, *Data Science Journal*, 22(1), p. 26. Available at: https://doi.org/10.5334/dsj-2023-026.
 
