@@ -10,6 +10,16 @@
     "page": "/blog/"
   },
   {
+    "slug": "esip",
+    "name": "ESIP archive",
+    "page": "/blog/"
+  },
+  {
+    "slug": "openscapes",
+    "name": "Openscapes",
+    "page": "/blog/"
+  },
+  {
     "slug": "projects",
     "name": "Projects",
     "page": "/projects/posts/"

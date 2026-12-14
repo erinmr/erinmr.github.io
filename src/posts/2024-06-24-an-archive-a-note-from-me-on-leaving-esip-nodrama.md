@@ -2,7 +2,7 @@
 title: "An Archive: A note from me on leaving ESIP #NoDrama"
 date: "2024-06-24"
 permalink: "/2024/06/an-archive-a-note-from-me-on-leaving-esip-nodrama/"
-categories: ["blog"]
+categories: ["blog", "esip"]
 summary: "Note to the reader: Facebook reminded me that I had a memory earlier last week from four years ago, 6/22/20. A friend shared a note I wrote to the community on leaving ESIP, which at that point was imminently happening…"
 original_url: "https://erinrobinson.info/2024/06/an-archive-a-note-from-me-on-leaving-esip-nodrama/"
 ---
