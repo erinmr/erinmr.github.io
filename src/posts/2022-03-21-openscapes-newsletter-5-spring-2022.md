@@ -47,4 +47,4 @@ Now, the Mentors are assisting the first [NASA Champions Cohort](https://nasa-op
 
 **RStudio Conference Keynote.** We’re so excited to be sharing about NASA Openscapes and our work with Quarto at the RStudio Conference this summer! [Registration is open](https://www.rstudio.com/blog/rstudio-conf-2022-is-open-for-registration/) with diversity scholarships available!
 
-<br> <img src="https://openscapes.org/img/blog/ocean-square.jpg" width="300px"> <br>
+<br> <img src="/assets/xposts/openscapes.org/img/blog/ocean-square.jpg" width="300px"> <br>

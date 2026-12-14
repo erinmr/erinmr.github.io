@@ -18,7 +18,7 @@ Together with the National Center for Ecological Analysis and Synthesis ([NCEAS]
 <br>
 
 <center>
-<a><img src="https://openscapes.org/img/blog/nasa-logo.png" width="300px"></a>
+<a><img src="/assets/xposts/openscapes.org/img/blog/nasa-logo.png" width="300px"></a>
 </center>
 
 <br>
@@ -80,7 +80,7 @@ NASA Earth Science Data Systems missions collect Earth data, including sea ice, 
 Openscapes’ long-term goal is to enable robust, inclusive, and enduring science- and data-driven solutions to global and time-sensitive challenges. We [approach](https://www.openscapes.org/approach/) open science as a spectrum, as a behavior change, and as a movement. We see data analysis and stewardship as entryways to meet scientists where they are, helping them develop new skill sets and mindsets while empowering them as leaders. With NASA support, the project team and the partners, the Openscapes Framework fundamentally changes the paradigm for supporting research teams and DAAC mentors, first to work more openly with their teams on the cloud, and ultimately to advance open science!
 
 <center>
-<a><img src="https://openscapes.org/img/blog/nasa-worm.jpeg" width="300px"></a>
+<a><img src="/assets/xposts/openscapes.org/img/blog/nasa-worm.jpeg" width="300px"></a>
 </center>
 
 ### Get Involved!

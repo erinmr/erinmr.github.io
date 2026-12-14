@@ -23,11 +23,11 @@ As a last step, we used Github pages to create human-readable websites for each 
 
 We also took advantage of Github Issues to begin tracking feedback. The Generic Policy had an informal review recently. I migrated the comments from the review into individual issues linked to lines of the RMD file.
 
-![](https://fairisland.org/wp-content/uploads/2022/05/Screen-Shot-2022-05-18-at-10.34.48-AM.png)
+![](/assets/xposts/fairisland.org/wp-content/uploads/2022/05/Screen-Shot-2022-05-18-at-10.34.48-AM.png)
 
 Then as these items are addressed, the commit message for the change is used to link to the issue and the issue is closed.
 
-![](https://fairisland.org/wp-content/uploads/2022/05/Screen-Shot-2022-05-18-at-10.36.30-AM-1024x102.png)
+![](/assets/xposts/fairisland.org/wp-content/uploads/2022/05/Screen-Shot-2022-05-18-at-10.36.30-AM-1024x102.png)
 
 ## Pros & Cons
 

@@ -35,6 +35,6 @@ Some final thoughts: Be sure to join us for [MozFest 2022](https://mozillafestiv
 
 Thank you Abby, Chad, and all open leaders and supporters! See the full conversation recording on [Openscapes YouTube](https://www.youtube.com/watch?v=rsd4z8kXJgo). Also of interest could be this article co-written by Abby, Chad, and Julie: [lessons from remote work that we’re taking back to the office](https://opensource.com/article/20/6/remote-meetings).
 
-<br> <img src="https://openscapes.org/img/blog/moz-movement-building-square.png" width="250px">
+<br> <img src="/assets/xposts/openscapes.org/img/blog/moz-movement-building-square.png" width="250px">
 
 <br>

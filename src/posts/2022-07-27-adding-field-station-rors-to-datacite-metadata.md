@@ -15,8 +15,8 @@ During the ESIP July 2022 meeting a few weeks ago there was a session on ['Givin
 
 They highlighted our recent, experimental approach of linking the field station to data management plans was highlighted. In the figure below, you can see that Tetiaroa Society is included, and while the name is displayed visibly, the ROR, or the organizational persistent identifier is included.
 
-![](https://fairisland.org/wp-content/uploads/2022/08/Screen-Shot-2022-08-03-at-1.42.40-PM.png)
+![](/assets/xposts/fairisland.org/wp-content/uploads/2022/08/Screen-Shot-2022-08-03-at-1.42.40-PM.png)
 
 The Tetiaroa Society link in the figure above is to the [ROR search in the DataCite Commons](https://commons.datacite.org/ror.org/04p8xrf95). When we go to that page we see all the works begin to accumulate. So far there are two items that have listed the Tetiaroa Society - a dataset, hosted in Dryad and the DMP that is shown in the figure above. As more works are connected through this contributor type relationship this will expand into a more useful resource for the field station staff.
 
-![](https://fairisland.org/wp-content/uploads/2022/08/Screen-Shot-2022-08-03-at-1.51.41-PM.png)
+![](/assets/xposts/fairisland.org/wp-content/uploads/2022/08/Screen-Shot-2022-08-03-at-1.51.41-PM.png)

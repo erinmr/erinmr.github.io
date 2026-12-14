@@ -28,4 +28,4 @@ Along with the above upcoming events, here are a few summary blogs of recent eve
 - [Identifying common approaches and needs for fisheries dependent data](https://www.openscapes.org/blog/2021/11/12/fdd-champions/) - Fisheries Dependent Data Users Champions Cohort, October-November 2021
 - [NASA Open Source Science Workshop](https://www.openscapes.org/blog/2021/10/18/nasa-open-source-science/) - October 2021
 
-<br> <img src="https://openscapes.org/img/blog/bristol-snow-square.JPG" width="300px"> <br>
+<br> <img src="/assets/xposts/openscapes.org/img/blog/bristol-snow-square.JPG" width="300px"> <br>

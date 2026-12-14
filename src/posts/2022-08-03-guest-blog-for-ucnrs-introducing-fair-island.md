@@ -15,4 +15,4 @@ As part of that collaboration we introduced our project on their blog last week.
 
 We now hope to engage with field stations in the NRS and elsewhere to provide additional use cases for the FAIR Island Project infrastructure. The NRS’s Santa Cruz Island Reserve is an early adopter. Reserve director Jay Reti has been exploring the use of the data policy and also serves on the FAIR Island Project Advisory Committee. Interested field station staff should visit our website ([fairisland.org](https://fairisland.org/)) or email us ([info@fairisland.org](mailto:info@fairisland.org)) to learn more about our project and get involved.
 
-![](https://fairisland.org/wp-content/uploads/2022/08/Screen-Shot-2022-08-03-at-11.31.38-AM.png)
+![](/assets/xposts/fairisland.org/wp-content/uploads/2022/08/Screen-Shot-2022-08-03-at-11.31.38-AM.png)

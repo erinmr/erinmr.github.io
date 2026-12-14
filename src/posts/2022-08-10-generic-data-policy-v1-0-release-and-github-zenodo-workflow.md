@@ -31,4 +31,4 @@ We have described our approach using [Github for version control](https://fairis
 
 6. Publish to Zenodo.
 
-![](https://fairisland.org/wp-content/uploads/2023/06/Screenshot-2023-06-02-at-1.44.03-PM.png)
+![](/assets/xposts/fairisland.org/wp-content/uploads/2023/06/Screenshot-2023-06-02-at-1.44.03-PM.png)

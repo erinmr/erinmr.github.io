@@ -31,7 +31,7 @@ Over the Summer we invested what we had learned from Spring cohorts back into th
 
 It’s always great to see what topics resonate with different teams, and how they focus efforts in the interplay of software and culture; for example by using GitHub Projects as a way to strengthen collaborations between colleagues who are and aren’t yet coders, and provide a way to onboard folks if they’d like to learn more. Stay tuned for blogs sharing more details about the Fall Cohorts, and we’ll be iterating further in 2022, building from what works and experimenting further!
 
-<br> <a> <img src="https://openscapes.org/img/blog/mr-lowndesDSCF1746.jpg" width="500px"></a>
+<br> <a> <img src="/assets/xposts/openscapes.org/img/blog/mr-lowndesDSCF1746.jpg" width="500px"></a>
 <figcaption>
 Photo by Elliot Lowndes
 </figcaption>

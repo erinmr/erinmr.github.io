@@ -26,7 +26,7 @@ original_url: "https://openscapes.org/blog/2021-08-01-sortee-plenary/"
 <br>
 
 <center>
-<a><img src="https://openscapes.org/img/blog/sortee-title-slide.jpg" width="500px"></a>
+<a><img src="/assets/xposts/openscapes.org/img/blog/sortee-title-slide.jpg" width="500px"></a>
 <figcaption>
 Remote plenary at the SORTEE inaugural conference, all artwork by [@allison_horst](https://twitter.com/allison_horst)
 </figcaption>
@@ -38,7 +38,7 @@ Our plenary talk was called “Openscapes: Better Science for Future Us”. We s
 
 <br>
 <center>
-<a><img src="https://openscapes.org/img/blog/sortee-betterscience-slide.jpg" width="500px"></a>
+<a><img src="/assets/xposts/openscapes.org/img/blog/sortee-betterscience-slide.jpg" width="500px"></a>
 </center>
 
 <br>
@@ -50,7 +50,7 @@ Openscapes is designed to empower other researcher teams do this too, no matter 
 <br>
 
 <center>
-<a><img src="https://openscapes.org/img/blog/sortee-champions-design-slide.jpg" width="500px"></a>
+<a><img src="/assets/xposts/openscapes.org/img/blog/sortee-champions-design-slide.jpg" width="500px"></a>
 </center>
 
 <br>
@@ -60,7 +60,7 @@ In the Champions Program we help teams focus on the common. This means helping n
 <br>
 
 <center>
-<a><img src="https://openscapes.org/img/blog/sortee-nasa-openscapes-slide.jpg" width="500px"></a>
+<a><img src="/assets/xposts/openscapes.org/img/blog/sortee-nasa-openscapes-slide.jpg" width="500px"></a>
 </center>
 
 <br>
@@ -70,7 +70,7 @@ Some really exciting work we’re doing is working with folks with NASA to help 
 <br>
 
 <center>
-<a><img src="https://openscapes.org/img/blog/sortee-investing-slide.jpg" width="600px"></a>
+<a><img src="/assets/xposts/openscapes.org/img/blog/sortee-investing-slide.jpg" width="600px"></a>
 </center>
 
 <br>

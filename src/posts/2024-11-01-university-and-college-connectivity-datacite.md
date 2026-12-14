@@ -29,11 +29,11 @@ Connectivity can be quantified for any item or collection of items that can have
 
 The example Figure 2 shows a resource that has two authors. In this case the identifiers are ORCIDs, and connectivity can be 0 (no ORCIDs), 0.5 (1 ORCID), or 1 (2 ORCIDs).
 
-![](https://images.squarespace-cdn.com/content/v1/52ffa419e4b05b374032e6d9/1611773675264-Z5S0DF4GVC5L3642TMEE/Slide1.png)
+![](/assets/xposts/images.squarespace-cdn.com/content/v1/52ffa419e4b05b374032e6d9/1611773675264-Z5S0DF4GVC5L3642TMEE/Slide1.png)
 
 The calculation is similar for a resource that has two affiliations (Figure 2). In this case, the identifiers are RORs and the connectivity can be 0 (no RORs), 0.5 (1 ROR), or 1 (2 RORs).
 
-![](https://images.squarespace-cdn.com/content/v1/52ffa419e4b05b374032e6d9/1611773765220-OE35QRWMD1D0JSKPR3D0/Slide2.png)
+![](/assets/xposts/images.squarespace-cdn.com/content/v1/52ffa419e4b05b374032e6d9/1611773765220-OE35QRWMD1D0JSKPR3D0/Slide2.png)
 
 These calculations scale up easily to complete collections of resources, i.e. repositories. In those cases, the total number of possible person identifiers is generally the total number of authors across all resources and the total number of possible organizational identifiers is the total number of author affiliations which is typically greater than the number of authors because of multiple affiliations per author.
 
@@ -45,7 +45,7 @@ The repositories included in this sample provide a global sample of DataCite rep
 
 Current connectivity (October 2024) for authors and affiliations varies across the spectrum from zero to 100% with the most common connectivity being between 0 and 10% for authors and affiliations (Figure 3).
 
-![](https://images.squarespace-cdn.com/content/v1/52ffa419e4b05b374032e6d9/3bf8e656-748f-4433-9953-6ee06d1e8ec4/RepositoryConnectivityDistribution_202410.png)
+![](/assets/xposts/images.squarespace-cdn.com/content/v1/52ffa419e4b05b374032e6d9/3bf8e656-748f-4433-9953-6ee06d1e8ec4/RepositoryConnectivityDistribution_202410.png)
 
 The average connectivity, shown in Table 1, is very consistent across time and identifier types. The percent of resources in the repositories that have all author identifiers, i.e. complete, is between 10 and 11% and consistently higher for organizational identifiers (23 to 24%). The percent of resources that are missing all identifiers is between 73 and 83%. It is interesting to note that the complete affiliation connectivity is two times greater than the party identifier connectivity, likely reflecting the pattern that affiliation identifiers are generally more common and easier to find than author identifiers.
 
@@ -59,7 +59,7 @@ Table 1. Average connectivity for samples during January and October 2024.
 
 The similarity for the two types of identifiers is also evident in the graphical representation, described by Habermann, 2023, shown in Figure 4. The green portions of these bars show the % of resources with complete connectivity with partial and missing being yellow and red. This part of each bar expands to the right with the missing and partial portions getting smaller as improvements are made to the repository metadata.
 
-![](https://images.squarespace-cdn.com/content/v1/52ffa419e4b05b374032e6d9/e57d5a19-0818-46a5-a9a8-a0eac2ddda6a/connectivityAllRepositoriesAverages_JanOct.png)
+![](/assets/xposts/images.squarespace-cdn.com/content/v1/52ffa419e4b05b374032e6d9/e57d5a19-0818-46a5-a9a8-a0eac2ddda6a/connectivityAllRepositoriesAverages_JanOct.png)
 
 *Figure 4. Visual representation of the connectivity for all authors (top) and organizations (bottom) for samples during January and October 2024. The % of resources with Complete, Partial, and Missing Connectivity are indicated by green, yellow, and red portions of the bars.*
 
@@ -119,7 +119,7 @@ The pattern of the home of the institutional repository being the most common af
 
 The connectivity results in Table 1 and Figure 4 demonstrate that we are in the early days of identifier adoption in DataCite metadata, so it is important to identify and recognize repositories that are making progress. Figure 5 shows examples of outstanding improvements in connectivity for organizations and authors at three institutional repositories. The bars compare connectivity data from January 2024 (below) to data from October 2024 (above). The increased connectivity is indicated by the increase in the size of the complete (green) portions of the bars. At the University of Bath the portion of resources with complete organizational connectivity These improvements are particularly noteworthy at University Oldenburg where connectivity increased while the number of records increase by a factor of 10 during July 2024.
 
-![](https://images.squarespace-cdn.com/content/v1/52ffa419e4b05b374032e6d9/1b40a43f-6cbc-4b13-bc78-65b949625050/BathLeedsOldenburgImprovement.png)
+![](/assets/xposts/images.squarespace-cdn.com/content/v1/52ffa419e4b05b374032e6d9/1b40a43f-6cbc-4b13-bc78-65b949625050/BathLeedsOldenburgImprovement.png)
 
 *Figure 5. Improvements in connectivity for organizations and authors made during 2024 by three institutional repositories.*
 

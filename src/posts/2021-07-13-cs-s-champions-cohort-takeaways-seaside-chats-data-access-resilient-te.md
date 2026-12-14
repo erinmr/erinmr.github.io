@@ -19,7 +19,7 @@ The CS&S Cohort was 2-months, with four sessions, like we piloted earlier this y
 
 <br>
 <center>
-<a><img src="https://openscapes.org/img/blog/tweet-og_nancy-css.png" width="400px"><img src="https://openscapes.org/img/blog/tweet-martinjeanphd-css.png" width="400px"></a>
+<a><img src="/assets/xposts/openscapes.org/img/blog/tweet-og_nancy-css.png" width="400px"><img src="/assets/xposts/openscapes.org/img/blog/tweet-martinjeanphd-css.png" width="400px"></a>
 <figcaption>
 Tweets from [@OG_Nancy](https://twitter.com/OG_Nancy/status/1408496586120957952) and [@martinjeanphd](https://twitter.com/martinjeanphd/status/1408516019967115264)
 </figcaption>
@@ -39,7 +39,7 @@ While our 2-month cohorts go by so quickly, in our final session, each team shar
 
 <br>
 <center>
-<a><img src="https://openscapes.org/img/blog/pathway-example.png" width="600px"></a>
+<a><img src="/assets/xposts/openscapes.org/img/blog/pathway-example.png" width="600px"></a>
 <figcaption>
 An example Pathway document presented by a Champions team
 </figcaption>
@@ -73,7 +73,7 @@ We loved seeing the [Nye Lab’s new website](https://nye.unc.edu/) with a state
 
 <br>
 <center>
-<a><img src="https://openscapes.org/img/blog/tweet-jackiemedusa-css.png" width="400px"><img src="https://openscapes.org/img/blog/tweet-sowasser-css.png" width="400px"></a>
+<a><img src="/assets/xposts/openscapes.org/img/blog/tweet-jackiemedusa-css.png" width="400px"><img src="/assets/xposts/openscapes.org/img/blog/tweet-sowasser-css.png" width="400px"></a>
 <figcaption>
 Tweets from [@JackieMedusa](https://twitter.com/JackieMedusa/status/1408576924595593216) and [@sowasser](https://twitter.com/sowasser/status/1408499922924670982)
 </figcaption>

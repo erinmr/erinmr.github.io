@@ -48,7 +48,7 @@ We describe these more fully below. And as we advocate for open science in this 
 
 <br>
 <center>
-<a> <img src="https://openscapes.org/img/blog/esip-2023-fenwick-cracks.png" alt="slide title Challenging my views on how to engage. Text says Exposure is not enough. Lead with listening ear, flexibility, open mind. To right of text is screenshot from website Pathways to Open Science with logos of Openscapes, BWEEMS and BIMS" width="750px"></a>
+<a> <img src="/assets/xposts/openscapes.org/img/blog/esip-2023-fenwick-cracks.png" alt="slide title Challenging my views on how to engage. Text says Exposure is not enough. Lead with listening ear, flexibility, open mind. To right of text is screenshot from website Pathways to Open Science with logos of Openscapes, BWEEMS and BIMS" width="750px"></a>
 </center>
 <figcaption>
 Slide from Ileana Fenwick’s talk on challenging her views on how to engage. Examining the cracks led Ileana to see that that exposure to information is not enough, and this influenced the design of the Pathways to Open Science program
@@ -60,7 +60,7 @@ Later, Corey Clatterbuck described the momentum at the California Water Boards f
 
 <br>
 <center>
-<a> <img src="https://openscapes.org/img/blog/esip-2023-clatterbuck-datalit-survey.png" alt="slide with 8 rows of bars filled to show percent of people not interested, somewhat, or very interested in a topic. Text says emphasize human over technical approach to open science" width="750px"></a>
+<a> <img src="/assets/xposts/openscapes.org/img/blog/esip-2023-clatterbuck-datalit-survey.png" alt="slide with 8 rows of bars filled to show percent of people not interested, somewhat, or very interested in a topic. Text says emphasize human over technical approach to open science" width="750px"></a>
 </center>
 <figcaption>
 Results from the California Water Boards internal 2019 [Data Literacy Survey](https://www.waterboards.ca.gov/resources/oima/cowi/docs/data_literacy_strategy_202011.pdf) showed that respondents were motivated by interest in particular data tasks (top half) and not in specific software or coding languages (bottom half). Examining these cracks influenced how Clatterbuck and Holder forked and designed the Champions Program at the California Water Boards. (slide from Clatterbuck)
@@ -102,7 +102,7 @@ Loneliness during the Pandemic was mentioned several times - Adyan, Cassie, Core
 
 <br>
 <center>
-<a> <img src="https://openscapes.org/img/blog/esip-2023-clatterbuck-emphasis.png" alt="slide with 3 images of round fuzzy monsters with subheading psychological safety & culture, uniting data strategies, documentation thru Pathway & GitHub" width="750px"></a>
+<a> <img src="/assets/xposts/openscapes.org/img/blog/esip-2023-clatterbuck-emphasis.png" alt="slide with 3 images of round fuzzy monsters with subheading psychological safety & culture, uniting data strategies, documentation thru Pathway & GitHub" width="750px"></a>
 </center>
 <figcaption>
 The California Water Boards Openscapes Cohort emphasized psychological safety and culture, uniting data strategies, and documentation to create a welcoming environment, build community, and reduce loneliness in learning new skills. (slide from Clatterbuck; artwork from [GitHub Illustrated Series](https://www.openscapes.org/blog/2022/05/27/github-illustrated-series/))
@@ -130,7 +130,7 @@ One of the most inspiring aspects of this panel was the mutual recognition of co
 
 **Adyan Rios** is a research ecologist at NOAA Fisheries, in the Caribbean Fisheries Branch of the Sustainable Fisheries Division at the Southeast Fisheries Science Center (SEFSC). Adyan participated in Openscapes in Fall 2021 and became an organizer and mentor in 2022; co-leading Summer and 4 Fall Cohorts with NOAA Fisheries.
 
-<br> <img src="https://openscapes.org/img/blog/esip-2023-speakers.png" alt="headshots of 6 speakers around Openscapes hex logo" width="750px">
+<br> <img src="/assets/xposts/openscapes.org/img/blog/esip-2023-speakers.png" alt="headshots of 6 speakers around Openscapes hex logo" width="750px">
 <figcaption>
 ESIP 2023 panelists
 </figcaption>

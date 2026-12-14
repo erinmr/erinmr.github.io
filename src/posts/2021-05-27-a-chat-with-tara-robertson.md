@@ -26,7 +26,7 @@ This call was meant as a way to recap a bit of our work with Tara over the last 
 
 <br>
 <center>
-<a> <img src="https://openscapes.org/img/blog/tara-julie-erin.png" width="300px"></a>
+<a> <img src="/assets/xposts/openscapes.org/img/blog/tara-julie-erin.png" width="300px"></a>
 </center>
 
 <br>
@@ -41,4 +41,4 @@ Working toward kinder science!
 
 Erin, Julie, and Tara
 
-<br> <a> <img src="https://openscapes.org/img/blog/tara-hi.png" width="300px"></a> <br>
+<br> <a> <img src="/assets/xposts/openscapes.org/img/blog/tara-hi.png" width="300px"></a> <br>

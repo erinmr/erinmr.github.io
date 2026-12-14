@@ -27,7 +27,7 @@ The ten research teams who participated were interested in a wide variety of NAS
 
 <br>
 <center>
-<img src="https://openscapes.org/img/blog/zoom-2022-nasa-champions.png" width="700px">
+<img src="/assets/xposts/openscapes.org/img/blog/zoom-2022-nasa-champions.png" width="700px">
 <figcaption>
 Class photo of NASA Champions.
 </figcaption>

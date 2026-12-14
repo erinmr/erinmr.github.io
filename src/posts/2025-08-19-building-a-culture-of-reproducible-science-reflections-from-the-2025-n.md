@@ -28,7 +28,7 @@ During the first half of the plenary session, Eli Holmes, Lead of NOAA Fisheries
 As Eli and a few initial colleagues incorporated GitHub into their own workflows for sharing models, they began to envision broad use across NMFS. Eli likened this early GitHub work to the first person who thought a wolf could be trained to herd sheep—a wild, disruptive idea at first, met with skepticism from those focused on raising sheep, not training puppies.
 
 <figure>
-<img src="https://openscapes.org/blog/2025-08-19-nmfs-mentors-workshop/chasm-puppy-to-shepherd.png" data-fig-align="center" data-fig-alt="a slide titled ‘Early adopters - take a wild idea, relentless drive to turn it into a workable product’. Left side photo of a black and white sheepdog puppy titled ‘take a puppy’. Right side photo of a mature sheepdog herding sheep titled ‘Patience and skill actually obsession, to do this’." alt="A slide from Eli Holmes’ presentation illustrating “crossing the chasm” with the metaphor of using dogs to herd sheep." />
+<img src="/assets/xposts/openscapes.org/blog/2025-08-19-nmfs-mentors-workshop/chasm-puppy-to-shepherd.png" data-fig-align="center" data-fig-alt="a slide titled ‘Early adopters - take a wild idea, relentless drive to turn it into a workable product’. Left side photo of a black and white sheepdog puppy titled ‘take a puppy’. Right side photo of a mature sheepdog herding sheep titled ‘Patience and skill actually obsession, to do this’." alt="A slide from Eli Holmes’ presentation illustrating “crossing the chasm” with the metaphor of using dogs to herd sheep." />
 <figcaption aria-hidden="true">A slide from Eli Holmes’ presentation illustrating “crossing the chasm” with the metaphor of using dogs to herd sheep.</figcaption>
 </figure>
 
@@ -41,7 +41,7 @@ Ultimately, NMFS successfully crossed the GitHub adoption chasm. The NMFS’s ea
 In the second half of the plenary, mentors used the [Moments, Memories, Meaning](https://www.liminalcreations.com/news-letter/moments-memories-meaning) approach to eliciting stories, to highlight progress through NMFS Openscapes. One mentor shared experiences of the lag between having the tools available and gaining traction with their team to use them. Another mentor described how automating stock assessment reports, one section at a time, over multiple years, eventually freed up time to focus not just on delivering outputs, but improving the workflow behind them. A third mentor knew they had reached a tipping point when it was easier to do things the new way, in Quarto, than the old PowerPoint way.
 
 <figure>
-<img src="https://openscapes.org/blog/2025-08-19-nmfs-mentors-workshop/hem-podium-kathryn-slide.png" style="width:100.0%" data-fig-align="center" data-fig-alt="2 side-by-side photos. Left: a woman stands at a podium giving a presentation. Right: Foreground view of an open laptop showing the Zoom view of a slide. Audience in the background." alt="Plenary presentations. Hem Nalini Morzaria at the podium. Kathryn Doering’s slide “How Openscapes has changed my work life for the better”." />
+<img src="/assets/xposts/openscapes.org/blog/2025-08-19-nmfs-mentors-workshop/hem-podium-kathryn-slide.png" style="width:100.0%" data-fig-align="center" data-fig-alt="2 side-by-side photos. Left: a woman stands at a podium giving a presentation. Right: Foreground view of an open laptop showing the Zoom view of a slide. Audience in the background." alt="Plenary presentations. Hem Nalini Morzaria at the podium. Kathryn Doering’s slide “How Openscapes has changed my work life for the better”." />
 <figcaption aria-hidden="true"><em>Plenary presentations. Hem Nalini Morzaria at the podium. Kathryn Doering’s slide “How Openscapes has changed my work life for the better”.</em></figcaption>
 </figure>
 
@@ -52,7 +52,7 @@ Without documentation, automation, and shared protocols, scientific work remains
 During the morning and afternoon co-creation blocks, participants worked on active projects with the support of Openscapes mentors and peers. These sessions were a twist on the agile format stand-ups. Participants shared their problems quickly, the entire audience asked clarifying questions, and then a small group had a short breakout on each problem to identify more resources, advice, or questions. With this quickly crowdsourced information, the teams interested in working on each project then split off for dedicated time to make tangible progress.
 
 <figure>
-<img src="https://openscapes.org/blog/2025-08-19-nmfs-mentors-workshop/cocreation-huddle.JPG" style="width:50.0%" data-fig-alt="4 women sit around a table, concentrating with laptops open." data-fig-align="center" alt="Working together during a co-creation block." />
+<img src="/assets/xposts/openscapes.org/blog/2025-08-19-nmfs-mentors-workshop/cocreation-huddle.JPG" style="width:50.0%" data-fig-alt="4 women sit around a table, concentrating with laptops open." data-fig-align="center" alt="Working together during a co-creation block." />
 <figcaption aria-hidden="true"><em>Working together during a co-creation block.</em></figcaption>
 </figure>
 
@@ -98,6 +98,6 @@ Key needs emerged as NOAA Fisheries looks ahead:
 From the many moments shared over the course of the day, a real shift occurs when reproducible workflows are not just better—they’re the obvious choice. The workshop highlighted how NMFS Openscapes is enabling NOAA Fisheries to lead by example—putting core scientific values into practice through open workflows, shared learning, and intentional collaboration. 
 
 <figure>
-<img src="https://openscapes.org/blog/2025-08-19-nmfs-mentors-workshop/workshop-team.jpg" style="width:70.0%" data-fig-align="center" data-fig-alt="A selfie of 5 smiling people in front of a Northwest Fisheries Science Center sign with a huge deciduous tree in the background." alt="Josh London, Eli Holmes, Jon Peake, Erin Robinson, Julie Lowndes" />
+<img src="/assets/xposts/openscapes.org/blog/2025-08-19-nmfs-mentors-workshop/workshop-team.jpg" style="width:70.0%" data-fig-align="center" data-fig-alt="A selfie of 5 smiling people in front of a Northwest Fisheries Science Center sign with a huge deciduous tree in the background." alt="Josh London, Eli Holmes, Jon Peake, Erin Robinson, Julie Lowndes" />
 <figcaption aria-hidden="true"><em>Josh London, Eli Holmes, Jon Peake, Erin Robinson, Julie Lowndes</em></figcaption>
 </figure>

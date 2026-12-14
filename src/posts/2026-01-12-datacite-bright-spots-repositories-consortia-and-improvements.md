@@ -21,7 +21,7 @@ Details of the FAIR Use Cases and the analysis methods are described [here](http
 
 Figure 1 shows the completeness combined for all four FAIR use cases of 3414 active DataCite repositories. The DataCite metadata schema includes six mandatory elements that essentially all records contain. Together these elements give FAIR completeness of 12%, so this shows as a clear minimum for all these repositories. Only 2% DataCtie repositories included here are at the absolute minimum level of completeness. The overall average completeness is 24 +- 8% indicated by the dashed line.
 
-![](https://images.squarespace-cdn.com/content/v1/52ffa419e4b05b374032e6d9/e936df87-cfbc-4f8a-9828-fa5945cc5271/Overall_2026Annotated.png)
+![](/assets/xposts/images.squarespace-cdn.com/content/v1/52ffa419e4b05b374032e6d9/e936df87-cfbc-4f8a-9828-fa5945cc5271/Overall_2026Annotated.png)
 
 *Figure 1. Total metadata completeness for all FAIR use cases and 3414 DataCite Repositories. Repositories with > 10,000 records are on the right x-axis. The mandatory fields yield an overall completeness of 12%, the clear minimum for most of these sets. The mean completeness is 24%, shown by the dashed line and two standard deviations above the mean is 40%, shown by the light box. Several repositories outstanding for their size are identified.*
 
@@ -106,7 +106,7 @@ Table 2 shows forty-six DataCite consortia with ten or more members. These conso
 
 Figure 2 shows the minimum, average, and maximum total completeness for these consortia. The shaded box shows completeness above 40%, the two standard deviation level from the overall bright spot discussion above. Twenty of these consortia include repositories with completeness over 40%, i.e. overall bright spots in Figure 1. These bright spots can function as good examples and sources of lessons learned for other repositories within the consortia groups that are working to improve their metadata. Recognizing them and taking advantage of their experience is also an important way to encourage their great work!
 
-![](https://images.squarespace-cdn.com/content/v1/52ffa419e4b05b374032e6d9/6fcfd9b2-d7ea-43e7-82f6-06f0705120a8/consortiumCompletenessAnnotated.png)
+![](/assets/xposts/images.squarespace-cdn.com/content/v1/52ffa419e4b05b374032e6d9/6fcfd9b2-d7ea-43e7-82f6-06f0705120a8/consortiumCompletenessAnnotated.png)
 
 *Figure 2. Minimum, average, and maximum total completeness for DataCite Consortia with ten or more members. The light box shows completeness > 40%, the overall bright spot level shown in Figure 1.*
 

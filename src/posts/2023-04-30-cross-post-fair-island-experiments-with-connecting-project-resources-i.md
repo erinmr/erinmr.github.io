@@ -35,7 +35,7 @@ The students took to their ORCIDs with enthusiasm. In addition to the ORCIDs bei
 
 The project records can be seen on the [Tetiaroa Society](https://commons.datacite.org/ror.org/04p8xrf95?published=2023&resource-type=other) and [Gump South Pacific Research Station](https://commons.datacite.org/ror.org/04sk0et52?published=2023&resource-type=other) DataCite Commons pages with appropriate filters (year = 2023, resource type = other). The Creators tab on the project page lists all of the students and mentors on each project with their affiliations when we could find appropriate identifiers (Figure 1).
 
-![](https://images.squarespace-cdn.com/content/v1/52ffa419e4b05b374032e6d9/b2e96cb4-7170-4fd8-85b3-17109b93e9f4/creatorList.png)
+![](/assets/xposts/images.squarespace-cdn.com/content/v1/52ffa419e4b05b374032e6d9/b2e96cb4-7170-4fd8-85b3-17109b93e9f4/creatorList.png)
 
 *FIGURE 1. CREATORS WITH AFFILIATIONS IN LIST ON DATACITE COMMONS PROJECT PAGE.*
 
@@ -85,13 +85,13 @@ These projects were done at two field stations. Finding ways to acknowledge in-k
 
 Building on [prior work from FAIR Island](https://fairisland.org/2022/07/27/1071/), both [Gump South Pacific Research Station](https://ror.org/04sk0et52) and the [Tetiaroa Ecostation](https://ror.org/04p8xrf95) have RORs. We also have established including the identifiers in the contributor type “Sponsor” in DataCite metadata records. This allows for connecting the field stations as contributors to the projects (Figure 2).
 
-![](https://images.squarespace-cdn.com/content/v1/52ffa419e4b05b374032e6d9/f767dd68-820f-4474-b54c-e418cafa7bb0/program-fieldStation-Project.png)
+![](/assets/xposts/images.squarespace-cdn.com/content/v1/52ffa419e4b05b374032e6d9/f767dd68-820f-4474-b54c-e418cafa7bb0/program-fieldStation-Project.png)
 
 *FIGURE 2. PROGRAM, PROJECT AND FIELD STATION CONNECTIONS.*
 
 The Contributors tab in the DataCite Commons pages for these projects list the field station where the work was done as contributors with the type “Sponsor”, indicating in-kind contributions. These connections are shown in Figure 3.
 
-![](https://images.squarespace-cdn.com/content/v1/52ffa419e4b05b374032e6d9/afa6ad10-2e96-4013-9a5c-826b5ba327d3/contributorList.png)
+![](/assets/xposts/images.squarespace-cdn.com/content/v1/52ffa419e4b05b374032e6d9/afa6ad10-2e96-4013-9a5c-826b5ba327d3/contributorList.png)
 
 *FIGURE 3. FIELD STATIONS AS SPONSOR TYPE CONTRIBUTORS IN PROJECT METADATA.*
 
@@ -109,7 +109,7 @@ All of the research objects described above were identified using open PIDs and 
 
 As these resources were created and identified, we connected them through related identifiers using [California Digital Library EZID](https://ezid.cdlib.org/) for metadata updates. Figure 4 shows the projects along with all current connections.
 
-![](https://images.squarespace-cdn.com/content/v1/52ffa419e4b05b374032e6d9/54eec2a3-647d-44c3-9707-f9b0fc935c47/allResearchObjects.png)
+![](/assets/xposts/images.squarespace-cdn.com/content/v1/52ffa419e4b05b374032e6d9/54eec2a3-647d-44c3-9707-f9b0fc935c47/allResearchObjects.png)
 
 *FIGURE 4. ALL CONNECTED RESEARCH OBJECTS.*
 

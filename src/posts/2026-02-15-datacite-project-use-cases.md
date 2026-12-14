@@ -183,19 +183,19 @@ Keeping this in mind, repositories with high numbers in these use cases are good
 
 Figure 1 shows the Project Team use case for the thirteen Metadata Game Changer Projects. Most of the right side of the plot shows people or organizations as Authors or Contributors to our projects. It indicates that 100% of our projects have team members with identifiers (ORCIDs), affiliations, and affiliation identifiers (RORs). Near the bottom of the Figure we can see that all of our projects have funders identified, also with identifiers. The rest of the Figure shows team member roles identified by contributor types. We have contacts (on the right), project leaders, members, researchers, and sponsors. Finally, we have described the temporal extents of many of our projects using the “Coverage” date type.
 
-![](https://images.squarespace-cdn.com/content/v1/52ffa419e4b05b374032e6d9/0ae1abd7-0770-47f3-8abf-61d1ae1a1d33/projectTeams.png)
+![](/assets/xposts/images.squarespace-cdn.com/content/v1/52ffa419e4b05b374032e6d9/0ae1abd7-0770-47f3-8abf-61d1ae1a1d33/projectTeams.png)
 
 *Figure 1. The Project Items use case for the Metadata Game Changers Projects demonstrates the capabilities of the DataCite metadata Schema for tracking the kinds of items that are connected to projects.*
 
 **Figure 2** shows the Project Items use case for the Metadata Game Changers projects. As mentioned earlier, most of or project outputs (85%) are shared as blog posts with Text resource types, although there are also a few journal articles and audiovisuals, i.e. recordings of talks. We also have recently developed and shared computationalNotebooks (see below) for a few projects.
 
-![](https://images.squarespace-cdn.com/content/v1/52ffa419e4b05b374032e6d9/96dc75f3-9edd-44a8-bcd6-9b10a23de0c6/projectItems.png)
+![](/assets/xposts/images.squarespace-cdn.com/content/v1/52ffa419e4b05b374032e6d9/96dc75f3-9edd-44a8-bcd6-9b10a23de0c6/projectItems.png)
 
 *Figure 1. The Project Items use case for the Metadata Game Changers Projects demonstrates the capabilities of the DataCite metadata Schema for tracking the kinds of items that are connected to projects.*
 
 Figure 3. shows the Project Relations use case for the Metadata Game Changers projects. Most of our related items have very complete metadata shown in the upper left part of the plot, i.e. identifiers with types, resource item types, and relation types, we currently use the simple approach of HasPart for most of the relations although one of our projects, an ORCID project with NCAR, has multiple versions.
 
-![](https://images.squarespace-cdn.com/content/v1/52ffa419e4b05b374032e6d9/b91a259f-6b17-49b7-bfbb-11bb15722869/projectRelations.png)
+![](/assets/xposts/images.squarespace-cdn.com/content/v1/52ffa419e4b05b374032e6d9/b91a259f-6b17-49b7-bfbb-11bb15722869/projectRelations.png)
 
 *Figure 3. The Project Relations use case for the Metadata Game Changers Projects demonstrates the capabilities of the DataCite metadata Schema for tracking the relation types for items that are connected to projects.*
 

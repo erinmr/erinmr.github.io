@@ -21,7 +21,7 @@ The Generalist Repository Ecosystem Initiative (GREI) recently released Version 
 
 To bridge the gap between recommendation and reality, a model for continuous enhancement was needed. That is why we are introducing the [metadata completeness notebook,](https://bit.ly/GREIRepositoryInsights) a new open-source tool designed to help repositories visualize their current standing and drive continuous enhancement.
 
-![](https://images.squarespace-cdn.com/content/v1/52ffa419e4b05b374032e6d9/ce60904e-9354-4538-92ca-6b7920dbfd8e/Figure+1+-+Continuous+Improvement.png)
+![](/assets/xposts/images.squarespace-cdn.com/content/v1/52ffa419e4b05b374032e6d9/ce60904e-9354-4538-92ca-6b7920dbfd8e/Figure-1---Continuous-Improvement.png)
 
 **Figure 1. Continuous enhancement is an iterative process of planning, action, and measurement that improves metadata over time. Recommendations play the critical role of targets for these improvement iterations.**
 
@@ -41,7 +41,7 @@ Implementing over 50 metadata elements at once can be overwhelming. To make this
 
 Figure 2 illustrates how these use cases can be used to measure and visualize completeness and track completeness changes over time.
 
-![](https://images.squarespace-cdn.com/content/v1/52ffa419e4b05b374032e6d9/f584a508-1de6-4b23-9b01-8a6ca54f07e7/figure_2-processSchematic.png)
+![](/assets/xposts/images.squarespace-cdn.com/content/v1/52ffa419e4b05b374032e6d9/f584a508-1de6-4b23-9b01-8a6ca54f07e7/figure_2-processSchematic.png)
 
 **Figure 2. Repository metadata improvement process driven by use cases and measurement. Tracking example from the Dryad repository. Large increases in FAIRness during 2019 are related to ROR adoption and launch of the “New Dryad”.**
 
@@ -51,7 +51,7 @@ To help repositories visualize their current metadata completeness, Metadata Gam
 
 The tool moves beyond simple spreadsheets, generating "radar plots" that visualize completeness from 0% (center) to 100% (edge). This visualization strategy helps identify "Bright Spots"—areas where a repository is excelling. These bright spots serve as opportunities for the community to learn from what is working well.
 
-![](https://images.squarespace-cdn.com/content/v1/52ffa419e4b05b374032e6d9/c1cdccad-52bf-4157-84b5-a4079d78c699/Figure+3+Radar+Plot.png)
+![](/assets/xposts/images.squarespace-cdn.com/content/v1/52ffa419e4b05b374032e6d9/c1cdccad-52bf-4157-84b5-a4079d78c699/Figure-3-Radar-Plot.png)
 
 **Figure 3. Completeness of metadata elements in the Text Use Case. The elements are arranged around the edge of the plot with completeness going from 0% in the middle of the plot to 100% at the edge. Elements that are complete, i.e. filled to the edge of the plot, are accomplishments. Elements that are missing, or only partially filled, are opportunities for improvement.**
 

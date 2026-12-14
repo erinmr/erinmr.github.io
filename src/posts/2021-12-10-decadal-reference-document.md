@@ -79,7 +79,7 @@ By the 2000s, we completely lost the separation of roles seen in the 1970s and m
 
 At CU, in 2001 Bill Coleman, a businessman and co\-founder of BEA, pledged $250 million to CU because in part of the work happening at the Center for L3D to support improving the quality of life for people with cognitive disabilities. Unfortunately, the stock market tech bubble burst before the pledge was realized (see Figure 2\). In the early to mid\-2000s several centers including ATLAS and the Discovery Learning Center also form on campus for CS \+ \*, where \* is creativity or engineering. Project EPIC is formed in 2009 and “Crisis informatics examines how networked digital technology—particularly the social media\-featured technologies of the 2000s and beyond ([site](https://cmci.colorado.edu/~palen/project-epic.html))” 
 
-<figure><img alt="" loading="lazy" src="https://lh5.googleusercontent.com/Chb0n77j04oVvzCJwsEKlpoIYOII9O5ETcR0-ByE2qUWMNcAsBiPX4gkFHsImRilnXykZ8nyyLfPrMvygdOXSoPNqcvtXTFBqXK1KEi7FYARDfB9K4gJumNM4F_GIIDYf3jQAHEjxbXRap9-Eq7hYg"/></figure>
+<figure><img alt="" loading="lazy" src="/assets/xposts/lh5.googleusercontent.com/Chb0n77j04oVvzCJwsEKlpoIYOII9O5ETcR0-ByE2qUWMNcAsBiPX4gkFHsImRilnXykZ8nyyLfPrMvygdOXSoPNqcvtXTFBqXK1KEi7FYARDfB9K4gJumNM4F_GIIDYf3jQAHEjxbXRap9-Eq7hYg.png"/></figure>
 
 Figure 2: Stock market index showing both the 2001 crash and the 2008 crash.
 

@@ -44,7 +44,7 @@ This year saw exciting steps forward for networked DMPs and built on a prior EAG
 
 Outputs: With the above functionality, we did a retrospective [DMP for the Moorea Biocode project](https://dmphub.cdlib.org/dmps/doi:10.48321/D1F88S). We were then able to search and identify research outputs from the project and link them to the DMP. Finally, we used DataCite’s PIDGraph notebooks to draw our first PIDGraph.Figure 1 shows the evolution at the start with no outputs, and then the second and third images show articles and datasets as they are added.
 
-![](https://lh6.googleusercontent.com/8hQnFAt7ZBL4_-hJeLZL3Nl7oS8og7NF2pkxR4rUYoUASmLmg-yDcfEJs7ButEkvutTI5g1xuMgsrttcfwqPFd0haQHoK4mmWCqRhq4nAioQwuxTw6WZ5wBJnr_0yfI4ZG3FRnIWUtSYLJnEqg)
+![](/assets/xposts/lh6.googleusercontent.com/8hQnFAt7ZBL4_-hJeLZL3Nl7oS8og7NF2pkxR4rUYoUASmLmg-yDcfEJs7ButEkvutTI5g1xuMgsrttcfwqPFd0haQHoK4mmWCqRhq4nAioQwuxTw6WZ5wBJnr_0yfI4ZG3FRnIWUtSYLJnEqg.png)
 
 Figure 1: PIDGraph for Moorea Biocode Project ([Robinson, et al., 2021](https://doi.org/10.5281/zenodo.6347677))
 

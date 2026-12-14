@@ -22,7 +22,7 @@ There was a lot conversation in the chat and also discussed out loud as a Q&A wi
 
 <br>
 <center>
-<a> <img src="https://openscapes.org/img/blog/apreshill-web.jpg" width="300px"></a>
+<a> <img src="/assets/xposts/openscapes.org/img/blog/apreshill-web.jpg" width="300px"></a>
 </center>
 
 <br>

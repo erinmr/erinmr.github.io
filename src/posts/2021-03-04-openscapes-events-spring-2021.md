@@ -32,7 +32,7 @@ Please join us for a conversation with [Dr. Dawn Wright](https://twitter.com/de
 <br>
 
 <center>
-<a><img src="https://openscapes.org/img/blog/dr-dawn-wright.jpg" width="300px"></a>
+<a><img src="/assets/xposts/openscapes.org/img/blog/dr-dawn-wright.jpg" width="300px"></a>
 </center>
 
 <br>
@@ -44,7 +44,7 @@ Announcing a new Openscapes Champions opportunity: a CSU COAST Cohort in May-Jun
 <br>
 
 <center>
-<a><img src="https://openscapes.org/img/blog/COAST.png" width="150px"></a>
+<a><img src="/assets/xposts/openscapes.org/img/blog/COAST.png" width="150px"></a>
 </center>
 
 <br>
@@ -56,7 +56,7 @@ Announcing a second Openscapes Champions opportunity: a CS&S Cohort in May-June 
 <br>
 
 <center>
-<a><img src="https://openscapes.org/img/blog/css-logo-stacked.png" width="200px"></a>
+<a><img src="/assets/xposts/openscapes.org/img/blog/css-logo-stacked.png" width="200px"></a>
 </center>
 
 <br>
@@ -72,7 +72,7 @@ Our work with Tara is supported by a grant from Code for Science and Society, an
 <br>
 
 <center>
-<a><img src="https://openscapes.org/img/blog/tara-robertson.png" width="300px"></a>
+<a><img src="/assets/xposts/openscapes.org/img/blog/tara-robertson.png" width="300px"></a>
 </center>
 
 <br>
@@ -93,5 +93,5 @@ Cheers, Julie and Erin
 
 <br>
 
-<img src="https://openscapes.org/img/blog/mrlowndes_DSCF1808-HDR.jpg" width="300px">  
+<img src="/assets/xposts/openscapes.org/img/blog/mrlowndes_DSCF1808-HDR.jpg" width="300px">  
 Photo by Elliot Lowndes

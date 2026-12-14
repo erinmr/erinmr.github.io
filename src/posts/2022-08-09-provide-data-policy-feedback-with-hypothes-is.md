@@ -17,17 +17,17 @@ That said, there is still a bit of a hurdle to learning to use Github issues. We
 
 To add Hypothes.is to our workflow it requires exactly one line of code:
 
-![Hypothes.is code snippet ](https://fairisland.org/wp-content/uploads/2022/08/Screen-Shot-2022-08-03-at-2.30.02-PM.png)
+![Hypothes.is code snippet ](/assets/xposts/fairisland.org/wp-content/uploads/2022/08/Screen-Shot-2022-08-03-at-2.30.02-PM.png)
 
 This can be added directly to the HTLM file or we were using R markdown and RStudio IDE as the visual editor. In the YAML section of the R markdown, this one line is included in a stand-alone html file seen here:
 
-![](https://fairisland.org/wp-content/uploads/2022/08/Screen-Shot-2022-08-10-at-9.45.41-AM.png)
+![](/assets/xposts/fairisland.org/wp-content/uploads/2022/08/Screen-Shot-2022-08-10-at-9.45.41-AM.png)
 
 ## Giving Feedback on the Policy
 
 With this little line, anyone [visiting the policy](https://fairislandproject.github.io/Generic-Place-based-Data-Policy/GenericPlacebasedDataPolicy.html) can highlight and annotate. This will allow us to easily capture community feedback on the policy from a variety of contributors. I am excited to see how this evolves and what the community adds.
 
-![Hypothesis integration on Github.io page. ](https://fairisland.org/wp-content/uploads/2022/08/Screen-Shot-2022-08-03-at-2.31.43-PM.png)
+![Hypothesis integration on Github.io page. ](/assets/xposts/fairisland.org/wp-content/uploads/2022/08/Screen-Shot-2022-08-03-at-2.31.43-PM.png)
 
 ## Next Steps
 

@@ -34,7 +34,7 @@ Prior [analysis](https://doi.org/10.59350/w95qm-ann38) of 387 university reposit
 
 This work has been extended to cover 3066 currently active DataCite repositories. Figure 1 shows the Total FAIRness scores for these repositories as a function of repository size. As expected by positive deviance, there are some repositories with metadata much more complete than others of similar size. These are the Bright Spots.
 
-![](https://images.squarespace-cdn.com/content/v1/52ffa419e4b05b374032e6d9/adcc08ff-6ca0-4bd8-8d2b-c7ec662a9fb2/totalCompletenessAllReposityories.png)
+![](/assets/xposts/images.squarespace-cdn.com/content/v1/52ffa419e4b05b374032e6d9/adcc08ff-6ca0-4bd8-8d2b-c7ec662a9fb2/totalCompletenessAllReposityories.png)
 
 *Figure 1. Overall FAIRness completeness scores for 3066 DataCite Repositories. Repositories in the green box are Bright Spots. The average completeness (23%) and the Bright Spot limit (2 standard deviations above mean, 38%) are shown. Random samples of 5000 were taken for repositories with > 5000 records (13% of the repositories).*
 

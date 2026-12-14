@@ -22,7 +22,7 @@ Part of this work led to partnering with Erin Robinson to grow Openscapes togeth
 <br>
 
 <center>
-<a><img src="https://openscapes.org/img/blog/zoom_erin_julie.png" width="700px"></a>
+<a><img src="/assets/xposts/openscapes.org/img/blog/zoom_erin_julie.png" width="700px"></a>
 </center>
 
 <br>
@@ -40,7 +40,7 @@ In December we participated in the Science Gateways Community Institute ([SGCI](
 <br>
 
 <center>
-<a><img src="https://openscapes.org/img/blog/horst_openscapes_rangers_2020_01_18.jpg" width="800px"></a>
+<a><img src="/assets/xposts/openscapes.org/img/blog/horst_openscapes_rangers_2020_01_18.jpg" width="800px"></a>
 <figcaption>
 Sneak-peek of Openscapes Rangers artwork in-progress by [@allison_horst](https://twitter.com/allison_horst)
 </figcaption>
@@ -68,7 +68,7 @@ Here is Dr. Gavin Fay, a Champion from the [NOAA NEFSC Openscapes Workshop](htt
 <br>
 
 <center>
-<a><img src="https://openscapes.org/img/blog/tweet-gavin_fay-open-fisheries.png" width="500px"></a>
+<a><img src="/assets/xposts/openscapes.org/img/blog/tweet-gavin_fay-open-fisheries.png" width="500px"></a>
 <figcaption>
 Tweet from [@gavin_fay](https://twitter.com/gavin_fay/status/1349816037366243342)
 </figcaption>

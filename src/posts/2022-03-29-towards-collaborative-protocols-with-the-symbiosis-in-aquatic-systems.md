@@ -24,7 +24,7 @@ For this Champions Cohort, we worked closely with Lenny Teytelman and Emma Ganle
 The seven research teams who participated are [Symbiosis in Aquatic Systems Initiative](https://www.moore.org/initiative-strategy-detail?initiativeId=symbiosis-in-aquatic-systems-initiative) grantees, and you can learn more about their research below. Together as a Champions cohort they discussed what worked and didn’t work for their protocols workflows, with a focus on collaboration and open science. This cohort had eight cohort calls over four months - while in 2021 we started experimenting with shorter 2-month cohorts, we thought that incorporating new protocols lessons would benefit by a longer time period (the SASI Cohort had a similar timeline to the 2019 [inaugural cohort](https://openscapes.github.io/events/posts/2019-01-21-inaugural/)). Each cohort call included a welcome and code of conduct reminder, two teaching sessions with time for reflection in small groups or silent journaling and group discussion before closing with suggestions for team meeting topics before next time (“Seaside Chats”), Efficiency Tips, and Inclusion Tips.
 
 <figure>
-<img src="https://openscapes.org/img/blog/sasi-cohort.png" alt="SASI Champions during a Cohort Call" />
+<img src="/assets/xposts/openscapes.org/img/blog/sasi-cohort.png" alt="SASI Champions during a Cohort Call" />
 <figcaption aria-hidden="true">SASI Champions during a Cohort Call</figcaption>
 </figure>
 
@@ -64,6 +64,6 @@ Something that we remarked about with Lenny and Emma is that we’re seeing a sh
 
 [**The Patel Lab**](http://www.patellab.net/) at the Marine Biological Laboratory are beginning to explore the degree to which developmental pathways have been conserved or altered between various arthropods. Insights into the nature of developmental and molecular alterations will help to understand the evolutionary changes in the mechanisms of pattern formation and provide a molecular basis for analyzing the diversification of body morphologies and developmental mechanisms. The current work in the Patel Lab can be divided into three main project areas: The role of homeotic (Hox) genes in the evolution of body morphology; Germ line regeneration in Parhyale hawaiensis; and Structural color in Butterflies.
 
-<br> <img src="https://openscapes.org/img/blog/sasi-cohort-square.png" width="250px">
+<br> <img src="/assets/xposts/openscapes.org/img/blog/sasi-cohort-square.png" width="250px">
 
 <br>

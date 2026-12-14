@@ -18,7 +18,7 @@ original_url: "https://openscapes.org/blog/2021-03-25-rebel-alliance-dr-dawn-wri
 <br>
 
 <center>
-<a><img src="https://openscapes.org/img/blog/mozfest-welcome.png" width="500px"></a>
+<a><img src="/assets/xposts/openscapes.org/img/blog/mozfest-welcome.png" width="500px"></a>
 <figcaption>
 Welcome to our Openscapes session at MozFest!
 </figcaption>
@@ -35,7 +35,7 @@ Another scientist that resonates with Dawn is Dr. Jane Lubchenco. Lubchenco’s
 <br>
 
 <center>
-<a><img src="https://openscapes.org/img/blog/mozfest-dawn-lego-london.png" width="500px"></a>
+<a><img src="/assets/xposts/openscapes.org/img/blog/mozfest-dawn-lego-london.png" width="500px"></a>
 <figcaption>
 Dr. Dawn Wright at the LEGO Store in London :)
 </figcaption>
@@ -54,7 +54,7 @@ We asked Dawn her vision for the planet as she’d like it to be. She described 
 <br>
 
 <center>
-<a><img src="https://openscapes.org/img/blog/mozfest-lego-ideas.png" width="500px"></a>
+<a><img src="/assets/xposts/openscapes.org/img/blog/mozfest-lego-ideas.png" width="500px"></a>
 <figcaption>
 Expandable LEGO solar farm created by Rob Nokomis and submitted to [LEGO ideas](https://ideas.lego.com/projects/433555d1-0c81-49eb-8689-5d2d315d87d8)
 </figcaption>

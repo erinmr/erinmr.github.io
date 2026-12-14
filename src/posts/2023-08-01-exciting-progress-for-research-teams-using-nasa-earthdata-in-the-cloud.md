@@ -25,7 +25,7 @@ Cloud migration can often have a steep learning curve and feel overwhelming. The
 
 The second NASA Openscapes Champions Cohort ran formally in April-June 2023 with seven research teams interested in a wide variety of NASA Earthdata and various stages of Cloud technology familiarity. You can learn more about their research below.
 
-<img src="https://openscapes.org/blog/2023-08-01-nasa-champions/zoomie-2023-nasa-champions.png" style="width:75.0%" data-fig-alt="screenshot of 23 zoom participant faces smiling and waving" data-fig-align="center" />
+<img src="/assets/xposts/openscapes.org/blog/2023-08-01-nasa-champions/zoomie-2023-nasa-champions.png" style="width:75.0%" data-fig-alt="screenshot of 23 zoom participant faces smiling and waving" data-fig-align="center" />
 
 Zoomie (♥️) of some researchers in the 2023 NASA Openscapes Champions Cohort
 
@@ -39,7 +39,7 @@ Thanks to the NASA Openscapes Mentors for supporting the Champions and for their
 
 3.  Amy Steiker from NSIDC designed and led the **Earthdata Cloud Clinic**! This was a hands-on 1-hour clinic that allowed teams to get familiar with the 2i2c JupyterHub, and practice finding and accessing NASA Earthdata via direct access through two methods from a Jupyter Notebook: earthaccess and Harmony-py services. This material can be found in the cookbook here -\> <https://nasa-openscapes.github.io/earthdata-cloud-cookbook/examples/Earthdata-cloud-clinic.html>   
 
-<img src="https://openscapes.org/blog/2023-08-01-nasa-champions/earthdata-clinic-zoom.png" style="width:60.0%" data-fig-alt="screenshot of zoom window with left side showing screenshare of 2i2c JupyterHub and right side faces of participants, some of whom have a green checkmark with &#39;yes&#39;" data-fig-align="center" />
+<img src="/assets/xposts/openscapes.org/blog/2023-08-01-nasa-champions/earthdata-clinic-zoom.png" style="width:60.0%" data-fig-alt="screenshot of zoom window with left side showing screenshare of 2i2c JupyterHub and right side faces of participants, some of whom have a green checkmark with &#39;yes&#39;" data-fig-align="center" />
 
 Screenshot of Amy Steiker teaching the Earthdata Clinic. We used Zoom’s “green check mark” feature during pauses for people to indicate that they had completed a step.
 
@@ -51,7 +51,7 @@ The Openscapes Champions provides a space for teams to come together to learn fr
 
 **Understanding ‘When to Cloud.’** The Cloud makes some things easier and some things harder. Over the series of five synchronous cohort calls, we considered when Cloud is effective and when the download model may still be more appropriate. Andy Barrett highlighted some considerations in Call 2 on Data Strategies for Future Us.
 
-<img src="https://openscapes.org/blog/2023-08-01-nasa-champions/when-to-cloud-barrett.png" style="width:60.0%" data-fig-alt="bullet text says: When to cloud?; What is the data volume?; How long will it take to download?; Can you store all that data (cost and space)?; Do you have the computing power for processing?; Does your team need a common computing environment?; Do you need to share data at each step or just an end product?" data-fig-align="center" />
+<img src="/assets/xposts/openscapes.org/blog/2023-08-01-nasa-champions/when-to-cloud-barrett.png" style="width:60.0%" data-fig-alt="bullet text says: When to cloud?; What is the data volume?; How long will it take to download?; Can you store all that data (cost and space)?; Do you have the computing power for processing?; Does your team need a common computing environment?; Do you need to share data at each step or just an end product?" data-fig-align="center" />
 
 Figure from [Andy’s slides](https://nsidc.github.io/data_strategies_for_future_us/data_strategies_slides#/when-to-cloud).
 
@@ -59,7 +59,7 @@ Figure from [Andy’s slides](https://nsidc.github.io/data_strategies_for_future
 
 **Undifferentiated Heavy Lifting - \`earthaccess\` for the win!** [Jeff Bezos coined this term in his 2006 keynote](https://aws.amazon.com/blogs/aws/we_build_muck_s/) describing AWS doing undifferentiated heavy lifting so that everyone doesn’t have to do the mucky parts. The NASA DAAC Mentors’ work with research teams allows them to identify places of friction that, if fixed once, would benefit many users. One of the places the NASA DAAC mentors, led by Luis Lopez, have done this is with [earthaccess](https://github.com/nsidc/earthaccess), a Python library to search, download or stream NASA Earth science data with just a few lines of code. Luis described earthaccess in a [video demo](https://github.com/nsidc/earthaccess) we shared in Call 3, and the Cohort used earthaccess in Call 4. We heard over and over how useful earthaccess was to the Cohort teams. 
 
-<img src="https://openscapes.org/blog/2023-08-01-nasa-champions/zoom-chat-earthaccess.png" style="width:40.0%" data-fig-alt="screenshot of zoom chat says &#39;Earthaccess is a really nice improvement over the way we were doing S3 access&#39;" data-fig-align="center" />
+<img src="/assets/xposts/openscapes.org/blog/2023-08-01-nasa-champions/zoom-chat-earthaccess.png" style="width:40.0%" data-fig-alt="screenshot of zoom chat says &#39;Earthaccess is a really nice improvement over the way we were doing S3 access&#39;" data-fig-align="center" />
 
 Zoom chat from a researcher in the 2023 Champions Cohort, who also participated in the 2021 Cloud Hackathon which preceded \`earthaccess\` development.
 

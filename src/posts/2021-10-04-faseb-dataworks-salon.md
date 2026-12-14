@@ -25,7 +25,7 @@ We think the best part of our job is getting to know awesome researchers doing a
 
 <br>
 <center>
-<a> <img src="https://openscapes.org/img/blog/faseb.png" width="300px"></a>
+<a> <img src="/assets/xposts/openscapes.org/img/blog/faseb.png" width="300px"></a>
 </center>
 
 <br>

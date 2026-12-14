@@ -27,7 +27,7 @@ The summer was a reflective time for us. And we have been thinking about future 
 
 <br>
 <center>
-<img src="https://openscapes.org/img/blog/approach-guide-index.jpg" width="700px"></a>
+<img src="/assets/xposts/openscapes.org/img/blog/approach-guide-index.jpg" width="700px"></a>
 <figcaption>
 The Openscapes Approach Guide, v0.0.1
 </figcaption>
@@ -45,7 +45,7 @@ NASA Mentors are folks that support researchers using NASA Earthdata from Distri
 
 <br>
 <center>
-<img src="https://openscapes.org/img/blog/earthdata-cookbook-uwg-slides.jpg" width="700px"></a>
+<img src="/assets/xposts/openscapes.org/img/blog/earthdata-cookbook-uwg-slides.jpg" width="700px"></a>
 <figcaption>
 NASA Earthdata Cloud Cookbook, presenting an work-in-progress at Fall DAAC User Working Group Meetings ([slides](https://docs.google.com/presentation/d/18uj2eAgzetPoq73YnRQpcYr2Q-EPuiHNaFE0sgR1XTE/edit#slide=id.ge2b7c2f974_0_2017))
 </figcaption>
@@ -61,7 +61,7 @@ NASA Earthdata Cloud Cookbook, presenting an work-in-progress at Fall DAAC User 
 
 <br>
 <center>
-<img src="https://openscapes.org/img/blog/horst_rmarkdown_wizards.jpg" width="700px"></a>
+<img src="/assets/xposts/openscapes.org/img/blog/horst_rmarkdown_wizards.jpg" width="700px"></a>
 <figcaption>
 R Markdown illustration by Allison Horst
 </figcaption>
@@ -69,7 +69,7 @@ R Markdown illustration by Allison Horst
 
 <br>
 
-<br> <a> <img src="https://openscapes.org/img/blog/horst_mentors_square.png" width="300px"></a>
+<br> <a> <img src="/assets/xposts/openscapes.org/img/blog/horst_mentors_square.png" width="300px"></a>
 <figcaption>
 Openscapes Mentors by Allison Horst
 </figcaption>

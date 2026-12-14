@@ -23,7 +23,7 @@ Finally, we are practicing what we teach and had our own first Openscapes‘ ‘
 
 <br>
 <center>
-<a> <img src="https://openscapes.org/img/blog/tara-robertson-psychsafety.jpg" width="600px"></a>
+<a> <img src="/assets/xposts/openscapes.org/img/blog/tara-robertson-psychsafety.jpg" width="600px"></a>
 <figcaption>
 Tara Robertson with the NOAA NWFSC Cohort discussing psychological safety for teamwork
 </figcaption>
@@ -55,7 +55,7 @@ Mentors will have further opportunities to teach and refine in August-November t
 
 <br>
 <center>
-<a> <img src="https://openscapes.org/img/blog/tweet_GISandScience_may4.jpg" width="300px"></a>
+<a> <img src="/assets/xposts/openscapes.org/img/blog/tweet_GISandScience_may4.jpg" width="300px"></a>
 <figcaption>
 Openscapes in the wild: May the Fourth be with you! See our blog post describing our [conversation with Dr. Dawn Wright at MozFest](https://www.openscapes.org/blog/2021/03/25/rebel-alliance-dr-dawn-wright/) and join the rebel alliance for kinder science
 </figcaption>
@@ -89,7 +89,7 @@ Stay tuned to learn more as we work with these exciting teams!
 
 <br>
 <center>
-<a> <img src="https://openscapes.org/img/blog/mrlowndes-DSCF5824.jpg" width="600px"></a>
+<a> <img src="/assets/xposts/openscapes.org/img/blog/mrlowndes-DSCF5824.jpg" width="600px"></a>
 <figcaption>
 Photo by Elliot Lowndes
 </figcaption>

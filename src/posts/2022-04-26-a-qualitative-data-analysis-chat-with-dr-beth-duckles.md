@@ -21,7 +21,7 @@ Our conversation was about Qualitative Data Analysis (QDA) - what it is and how 
 
 <br>
 <center>
-<a> <img src="https://openscapes.org/img/blog/beth-duckles-what-is-qda.png" width="700px"></a>
+<a> <img src="/assets/xposts/openscapes.org/img/blog/beth-duckles-what-is-qda.png" width="700px"></a>
 </center>
 
 <br>

@@ -36,7 +36,7 @@ This blog focuses on using those recent measurements to identify the repositorie
 
 Most DataCite repositories focus on the six mandatory elements and the landing page URL for the resource getting a DOI. These elements occur in the Findable Text and Findable Identifiers use cases (bold in Table 1). They are present in all repositories, so being able to recognize them in the completeness visualization is helpful.
 
-![](https://images.squarespace-cdn.com/content/v1/52ffa419e4b05b374032e6d9/4fde6de4-a1c7-4b1d-92a1-fc89ef8763e7/minimumMetadata.png)
+![](/assets/xposts/images.squarespace-cdn.com/content/v1/52ffa419e4b05b374032e6d9/4fde6de4-a1c7-4b1d-92a1-fc89ef8763e7/minimumMetadata.png)
 
 *Figure 1. Completeness visualization for four FAIR use cases and score for a repository that includes only the six mandatory elements and the resource URL.*
 
@@ -48,7 +48,7 @@ These mandatory elements are ubiquitous across almost all repositories, so the s
 
 It is also helpful to know the completeness of a typical repository when interpreting these data. Figure 2 shows the completeness visualization for the average repository including all 1.3 million records in the entire dataset. The average number of records in each repository is 3332.
 
-![](https://images.squarespace-cdn.com/content/v1/52ffa419e4b05b374032e6d9/4ad838f0-ec8c-4afd-b598-fcda0cfc3139/Average.radarPlots.png)
+![](/assets/xposts/images.squarespace-cdn.com/content/v1/52ffa419e4b05b374032e6d9/4ad838f0-ec8c-4afd-b598-fcda0cfc3139/Average.radarPlots.png)
 
 *Figure 2. Average completeness over 387 repositories for four use cases.*
 
@@ -62,7 +62,7 @@ The AIR Connections and Contacts use cases remain almost completely empty in the
 
 To find examples that others in the community can learn from and follow, termed bright spots by Heath and Heath, 2010, we can compare overall completeness scores for all repositories. These scores are shown as a function of repository size (number of records) in Figure 3.
 
-![](https://images.squarespace-cdn.com/content/v1/52ffa419e4b05b374032e6d9/3d90c11c-746e-4b03-b7b5-39a6943f1e55/overallAnnotated.png)
+![](/assets/xposts/images.squarespace-cdn.com/content/v1/52ffa419e4b05b374032e6d9/3d90c11c-746e-4b03-b7b5-39a6943f1e55/overallAnnotated.png)
 
 *Figure 3. Overall completeness scores vs. repository size for 387 university and college repositories. The line shows the average score of 23%. Repositories at 14,500 are repositories with > 14,000 records.*
 
@@ -80,7 +80,7 @@ Table 2. Bright spots identified in Figure 3.
 
 The [University of Bath Research Data Library](https://researchdata.bath.ac.uk/) is a truly outstanding bright spot among this group with 677 records and an overall score of 46% which is twice the average overall score (Figure 3). The completeness visualization for this repository, shown in Figure 4, has many outstanding features.
 
-![](https://images.squarespace-cdn.com/content/v1/52ffa419e4b05b374032e6d9/e1dae82b-9791-4fb6-b243-9d19a4440419/bl.bath.all.radarPlots.png)
+![](/assets/xposts/images.squarespace-cdn.com/content/v1/52ffa419e4b05b374032e6d9/e1dae82b-9791-4fb6-b243-9d19a4440419/bl.bath.all.radarPlots.png)
 
 *Figure 4. Completeness visualization for the University of Bath bright spot.*
 
@@ -100,11 +100,11 @@ One potential short-term win for this case is Resource Author Affiliation Identi
 
 The other two bright spots come from the group of large repositories shown with a record count of 14,500 near the right side of Figure 3. These repositories have more than 14,500 records, but a random sample of 10,000 was considered in this work. These two repositories are leading the large repositories and represent an interesting partnership between the academic and commercial sectors. The repository ids (figshare.oxford and figshare.uct) indicate that these repositories run on the Figshare repository platform. [Figshare](https://figshare.com/) is a repository product of the company [Digital Science](https://www.digital-science.com/products/) that is used as a generalist repository by many institutions, in this case, the University of Oxford and the University of Cape Town. The completeness visualizations for these two bright spots are shown in Figures 5 and 6.
 
-![](https://images.squarespace-cdn.com/content/v1/52ffa419e4b05b374032e6d9/5352a455-9973-4e81-9281-93d13a0bbe4e/figshare.oxford.all.radarPlots.png)
+![](/assets/xposts/images.squarespace-cdn.com/content/v1/52ffa419e4b05b374032e6d9/5352a455-9973-4e81-9281-93d13a0bbe4e/figshare.oxford.all.radarPlots.png)
 
 *Figure 5. Completeness visualization for the University of Oxford bright spot.*
 
-![](https://images.squarespace-cdn.com/content/v1/52ffa419e4b05b374032e6d9/20526448-a986-4cbb-a170-9fba68db007f/figshare.uct.all.radarPlots.png)
+![](/assets/xposts/images.squarespace-cdn.com/content/v1/52ffa419e4b05b374032e6d9/20526448-a986-4cbb-a170-9fba68db007f/figshare.uct.all.radarPlots.png)
 
 *Figure 6. Completeness visualization for the University of Cape Town bright spot.*
 
@@ -126,7 +126,7 @@ A recent exploration of data sharing in several large universities (Johnson et a
 
 In this blog we have demonstrated an approach to measuring progress towards this goal that shares many characteristics with the idea of continuous improvement initially popularized by Deming (Wikipedia, 2024) and applied in many contexts. Figure 7 shows a schematic model of metadata improvement cycles with three snapshots suggested by the data presented above.
 
-![](https://images.squarespace-cdn.com/content/v1/52ffa419e4b05b374032e6d9/71cb5d44-8afa-406b-b72e-e45486bbb19f/continuousImprovement.png)
+![](/assets/xposts/images.squarespace-cdn.com/content/v1/52ffa419e4b05b374032e6d9/71cb5d44-8afa-406b-b72e-e45486bbb19f/continuousImprovement.png)
 
 *Figure 7. Schematic model of metadata improvement cycles.*
 

@@ -29,7 +29,7 @@ User cloud adaption can often have a steep learning curve and feel overwhelming.
 The third NASA Openscapes Champions Cohort ran during April-May 2024 with nine research teams interested in a wide variety of NASA Earthdata and various stages of cloud technology familiarity. You can learn more about their research below.
 
 <figure>
-<img src="https://openscapes.org/blog/2024-07-24-2024-nasa-champions-cohort/zoomie-2024-nasa-champions.png" style="width:80.0%" data-fig-alt="screenshot of smiling waving people in 5 x 5 grid view of a video conference" alt="Video conference screen shot (♥) of some researchers in the 2024 NASA Openscapes Champions Cohort." />
+<img src="/assets/xposts/openscapes.org/blog/2024-07-24-2024-nasa-champions-cohort/zoomie-2024-nasa-champions.png" style="width:80.0%" data-fig-alt="screenshot of smiling waving people in 5 x 5 grid view of a video conference" alt="Video conference screen shot (♥) of some researchers in the 2024 NASA Openscapes Champions Cohort." />
 <figcaption aria-hidden="true">Video conference screen shot (♥) of some researchers in the 2024 NASA Openscapes Champions Cohort.</figcaption>
 </figure>
 
@@ -56,12 +56,12 @@ The NASA Openscapes Mentors supported the Champions and contributed to the curri
 9.  **Andy Teucher demoed data storage strategies in the Cloud,** first via a notebook tutorial about [How to store data in the Cloud](https://nasa-openscapes.github.io/earthdata-cloud-cookbook/how-tos/using-s3-storage.html) (including where to store and how to delete your intermediate & test files) and then about [storage strategies & costs](https://docs.google.com/presentation/d/1iaqP8Hc4sEYBJnwftKFRhVGTaQPu2uLvQboQB-Dbeew/edit#slide=id.p). [YouTube clip](https://www.youtube.com/watch?v=okardTHoYYM).
 
 <figure>
-<img src="https://openscapes.org/blog/2024-07-24-2024-nasa-champions-cohort/earthaccess-satellite-swath-overlaps.png" style="width:80.0%" data-fig-alt="satellite view of land and water. blue rectangle over a segment and green lines that intersect inside the blue rectangle." data-fig-align="center" alt="Luis López demonstrates new interactive features of the earthaccess Python library that enable users to identify different satellite swath overlaps in a selected area." />
+<img src="/assets/xposts/openscapes.org/blog/2024-07-24-2024-nasa-champions-cohort/earthaccess-satellite-swath-overlaps.png" style="width:80.0%" data-fig-alt="satellite view of land and water. blue rectangle over a segment and green lines that intersect inside the blue rectangle." data-fig-align="center" alt="Luis López demonstrates new interactive features of the earthaccess Python library that enable users to identify different satellite swath overlaps in a selected area." />
 <figcaption aria-hidden="true">Luis López demonstrates new interactive features of the earthaccess Python library that enable users to identify different satellite swath overlaps in a selected area.</figcaption>
 </figure>
 
 <figure>
-<img src="https://openscapes.org/blog/2024-07-24-2024-nasa-champions-cohort/storage-infrastructure.png" style="width:80.0%" data-fig-align="center" alt="Figure by Andy Teucher showing costs of compute (purple) and storage (blue and green) in the Cloud. HOME directory (Amazon calls this EFS on the backend) is far more expensive than the other options (Amazon calls these S3 buckets)." />
+<img src="/assets/xposts/openscapes.org/blog/2024-07-24-2024-nasa-champions-cohort/storage-infrastructure.png" style="width:80.0%" data-fig-align="center" alt="Figure by Andy Teucher showing costs of compute (purple) and storage (blue and green) in the Cloud. HOME directory (Amazon calls this EFS on the backend) is far more expensive than the other options (Amazon calls these S3 buckets)." />
 <figcaption aria-hidden="true">Figure by Andy Teucher showing costs of compute (purple) and storage (blue and green) in the Cloud. HOME directory (Amazon calls this EFS on the backend) is far more expensive than the other options (Amazon calls these S3 buckets).</figcaption>
 </figure>
 
@@ -102,7 +102,7 @@ The Openscapes Champions provides a space for teams to come together to learn fr
 - **Several themes/questions recurred that we have heard before and for which remain as open questions.** Importantly, Amazon Web Services (AWS) Cloud onboarding, when to use what resources, how to set them up, and how to discuss needs with organizational leadership and IT staff, often falls outside the scope of NASA DAACs, yet it’s a key element of helping users adopt the Cloud and use NASA data in the Cloud. It is encouraging to hear some of the champions starting to have conversations with their institutions, IT departments, and making their needs known, which is likely a big part of the solution, too.
 
 <figure>
-<img src="https://openscapes.org/blog/2024-07-24-2024-nasa-champions-cohort/table-cloud-for-data-storage-and-compute.png" data-fig-alt="Illustrated table. Column 1 is Data Storage. Row 1 is Compute.  Data storage Not Cloud &amp; Compute Not Cloud shows local server + local user. Data storage Cloud &amp; Compute Cloud is highlighted in pink, showing logo of Earthdata Cloud streaming, User in JupyterHub and earthaccess logo managing data between them" data-fig-align="center" alt="Figure by Alexis Hunzinger showing the focus of cloud for data storage and compute. This figure was also used to frame the EDMW-EarthData-Workshop-2024 taught by the NOAA Coastwatch Champions team." />
+<img src="/assets/xposts/openscapes.org/blog/2024-07-24-2024-nasa-champions-cohort/table-cloud-for-data-storage-and-compute.png" data-fig-alt="Illustrated table. Column 1 is Data Storage. Row 1 is Compute.  Data storage Not Cloud &amp; Compute Not Cloud shows local server + local user. Data storage Cloud &amp; Compute Cloud is highlighted in pink, showing logo of Earthdata Cloud streaming, User in JupyterHub and earthaccess logo managing data between them" data-fig-align="center" alt="Figure by Alexis Hunzinger showing the focus of cloud for data storage and compute. This figure was also used to frame the EDMW-EarthData-Workshop-2024 taught by the NOAA Coastwatch Champions team." />
 <figcaption aria-hidden="true">Figure by Alexis Hunzinger showing the focus of cloud for data storage and compute. This figure was also used to frame the EDMW-EarthData-Workshop-2024 taught by the NOAA Coastwatch Champions team.</figcaption>
 </figure>
 
@@ -127,7 +127,7 @@ Part of the Openscapes Champions approach is that teams decide what to work on. 
 - Asynchronously, **Lucas Barbedo from the Liu-Zhang team shared about using NASA PACE data** \[[comment + thread](https://github.com/NASA-Openscapes/2i2cAccessPolicies/discussions/2#discussioncomment-9335271)\] in the 2i2c JupyterHub following the Earthdata Cloud Clinic, and shared progress through a GitHub discussion: [What’s happening on the NASA Openscapes Hub!?](https://github.com/NASA-Openscapes/2i2cAccessPolicies/discussions/2) . 
 
 <figure>
-<img src="https://openscapes.org/blog/2024-07-24-2024-nasa-champions-cohort/ecograph-pathways.png" style="width:80.0%" data-fig-alt="image of a bridge below text EcoGRAPH Pathways. Below bridge are 3 columns of text in bullets labelled Current State Examples, Bridging the Gap, Potential Future Paths" data-fig-align="center" alt="Figure by Wimberly Lab (Yusuf Jamal) showing the teams’ pathway with a bridge metaphor. " />
+<img src="/assets/xposts/openscapes.org/blog/2024-07-24-2024-nasa-champions-cohort/ecograph-pathways.png" style="width:80.0%" data-fig-alt="image of a bridge below text EcoGRAPH Pathways. Below bridge are 3 columns of text in bullets labelled Current State Examples, Bridging the Gap, Potential Future Paths" data-fig-align="center" alt="Figure by Wimberly Lab (Yusuf Jamal) showing the teams’ pathway with a bridge metaphor. " />
 <figcaption aria-hidden="true">Figure by Wimberly Lab (Yusuf Jamal) showing the teams’ pathway with a bridge metaphor. </figcaption>
 </figure>
 

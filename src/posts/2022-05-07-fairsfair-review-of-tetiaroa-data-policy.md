@@ -11,7 +11,7 @@ original_url: "https://fairisland.org/2022/05/07/fairsfair-review-of-tetiaroa-da
 
 The FAIR Island Project participated in the [FAIRsFAIR Policy Enhancement Support Programme](https://fairsfair.eu/policy-recommendations-and-support-programme) in the first part of 2021 sharing the draft [Tetiaroa Data Policy](https://fairislandproject.github.io/Tetiaroa-Data-Policy/TetiaroaDataPolicy.html). The Policy Support Programme was an open call for policy enhancement support launched in late 2020. The call invited expressions of interest from policy makers at all levels to work with us to assess their current policies against our policy enhancement recommendations and to consider how the policies might be adapted to support the emergence of a FAIR ecosystem better.
 
-![](https://fairsfair.eu/sites/default/files/policy%20support_infografica_D5.8_dic2021.jpg)
+![](/assets/xposts/fairsfair.eu/sites/default/files/policy-support_infografica_D5.8_dic2021.jpg)
 
 *Source: [FAIRsFAIR website](https://fairsfair.eu/policy-recommendations-and-support-programme)*
 
@@ -27,7 +27,7 @@ From the FAIRsFAIR team:
 
 We received a review of our policy in June 2021. We requested the FAIRsFAIR team to publish this to our Zenodo Community for full transparency and you can read the full report [here](https://zenodo.org/record/6513733)*[2]*.The Tetiaroa Data Policy generally addressed each aspect of research data management and the reviewers felt that the 'scope and aims of the policy were clear.' We were even called out for good practice in the FAIRsFAIR Roadshow:
 
-![](https://fairisland.org/wp-content/uploads/2022/05/Screen-Shot-2022-05-24-at-9.54.59-AM.png)
+![](/assets/xposts/fairisland.org/wp-content/uploads/2022/05/Screen-Shot-2022-05-24-at-9.54.59-AM.png)
 
 *Source: [FAIRsFAIR Roadshow](https://fairsfair.eu/sites/default/files/2_20211126%20FAIRsFAIR_Policy_Support_Grootveld.pdf), Nov 26, 2021*
 

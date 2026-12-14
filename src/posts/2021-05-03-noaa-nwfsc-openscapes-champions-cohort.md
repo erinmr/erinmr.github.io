@@ -21,7 +21,7 @@ original_url: "https://openscapes.org/blog/2021-05-03-noaa-nwfsc-champions/"
 
 <br>
 <center>
-<a href = "https://twitter.com/ericward_/status/1370370783017504771"> <img src="https://openscapes.org/img/blog/tweet-ericward_nwfsc.png" width="500px"></a>
+<a href = "https://twitter.com/ericward_/status/1370370783017504771"> <img src="/assets/xposts/openscapes.org/img/blog/tweet-ericward_nwfsc.png" width="500px"></a>
 <figcaption>
 Tweet announcing the NWFSC Cohort by [Eric Ward](https://twitter.com/ericward_/status/1370370783017504771).
 </figcaption>
@@ -50,7 +50,7 @@ In response to questions and feedback in the second call on several participants
 
 <br>
 <center>
-<a> <img src="https://openscapes.org/img/blog/tara-robertson-psychsafety.jpg" width="600px"></a>
+<a> <img src="/assets/xposts/openscapes.org/img/blog/tara-robertson-psychsafety.jpg" width="600px"></a>
 <figcaption>
 Tara Robertson discusses how psychological safety is important for teamwork
 </figcaption>
@@ -88,7 +88,7 @@ Thank you Eric and all the NWFSC Champions!
 
 <br>
 <center>
-<a href = "https://twitter.com/ericward_/status/1385696492434825221"> <img src="https://openscapes.org/img/blog/tweet-ericward_thankyou.jpg" width="400px"></a>
+<a href = "https://twitter.com/ericward_/status/1385696492434825221"> <img src="/assets/xposts/openscapes.org/img/blog/tweet-ericward_thankyou.jpg" width="400px"></a>
 <figcaption>
 Tweet by [Eric Ward](https://twitter.com/ericward_/status/1385696492434825221) at the conclusion of the NWFSC Cohort
 </figcaption>

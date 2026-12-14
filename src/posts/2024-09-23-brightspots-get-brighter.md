@@ -23,7 +23,7 @@ After that blog was published, a research librarian at the University of Bath, A
 
 Figure 1 shows the results of the initial assessment done during January 2024 as completeness of 58 metadata elements in four FAIR use cases (Findable Text, Findable Identifiers, AIR Connections, and AIR Contacts). The scores for each use case are shown above the plots on the left and in a line plot on the right along with the total score of 46%. This was the highest total score observed in the 387 repositories studied.
 
-![](https://images.squarespace-cdn.com/content/v1/52ffa419e4b05b374032e6d9/52d7e706-7074-4416-9ed9-262a3ec20b95/UniversityOfBath-before.png)
+![](/assets/xposts/images.squarespace-cdn.com/content/v1/52ffa419e4b05b374032e6d9/52d7e706-7074-4416-9ed9-262a3ec20b95/UniversityOfBath-before.png)
 
 *Figure 1. University of Bath FAIR Assessment - January 2024. Radar plots on the left show completeness for 58 metadata elements in four FAIR use cases. Use case scores are also shown on the right. The total score of 46% was the highest observed in 387 repositories.*
 
@@ -31,13 +31,13 @@ Figure 1 shows the results of the initial assessment done during January 2024 as
 
 Figure 2 shows the same data collected during September 2024, after the University of Bath completed improvements to their people and organization identifiers and updated their metadata. Improvements of over 30% are apparent as large increases in the Findable Identifiers and AIR Contacts use cases (increases in the blue area in the radar plots and shown by arrows in the right frame).
 
-![](https://images.squarespace-cdn.com/content/v1/52ffa419e4b05b374032e6d9/97b5740e-b1cb-41be-a7a8-51943d625dd1/UniversityOfBath-after.png)
+![](/assets/xposts/images.squarespace-cdn.com/content/v1/52ffa419e4b05b374032e6d9/97b5740e-b1cb-41be-a7a8-51943d625dd1/UniversityOfBath-after.png)
 
 *Figure 2. University of Bath FAIR Assessment – September 2024. Radar plots on the left show completeness for 58 metadata elements in four FAIR use cases. Use case scores are also shown on the right. The total score increased to 59% while the use case scores for findable text and AIR contacts (green) each increased by more than 30%.*
 
 Figure 3 shows the details of the completeness improvements accomplished by this repository in the Findable Identifiers and AIR Contacts use cases (light green in Figure 2). The focus on identifiers for people (ORCIDs) and organizations (RORs) are clear along with the inclusion of the identifiers for the DataCite contributorType RightsHolder. Smaller increases also occurred in the free-text resourceType and the resourceIdentifierType elements.
 
-![](https://images.squarespace-cdn.com/content/v1/52ffa419e4b05b374032e6d9/6a0a696d-c5dd-41e4-87c3-3724d88622dc/UniversityOfBath-Details.png)
+![](/assets/xposts/images.squarespace-cdn.com/content/v1/52ffa419e4b05b374032e6d9/6a0a696d-c5dd-41e4-87c3-3724d88622dc/UniversityOfBath-Details.png)
 
 *Figure 3. Details of metadata improvements at the University of Bath.*
 

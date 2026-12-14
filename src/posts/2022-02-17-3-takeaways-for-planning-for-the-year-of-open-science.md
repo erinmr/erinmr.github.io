@@ -57,7 +57,7 @@ Silos within organizations can be dissolved by supporting early adopters that al
 
 <br>
 <center>
-<a> <img src="https://openscapes.org/img/blog/esip-holmes-innovation-adopters.png" alt="Left image showing diffusion of innovation theory shows a bell curve that is labeled left to right with innovators as the 2.5%, early adopters as 13.5%, early majority as 34%, late majority as 34%, and laggards as the final 16%. Right image showing circles full of cartoon people, some of whom are colored grey as early adopters and are isolated." width="750px"></a>
+<a> <img src="/assets/xposts/openscapes.org/img/blog/esip-holmes-innovation-adopters.png" alt="Left image showing diffusion of innovation theory shows a bell curve that is labeled left to right with innovators as the 2.5%, early adopters as 13.5%, early majority as 34%, late majority as 34%, and laggards as the final 16%. Right image showing circles full of cartoon people, some of whom are colored grey as early adopters and are isolated." width="750px"></a>
 </center>
 
 <br>
@@ -68,7 +68,7 @@ Anna Holder said of the California Water Boards, “like many complex organizati
 
 <br>
 <center>
-<a> <img src="https://openscapes.org/img/blog/esip-holder-waterboards.png" alt="Slide summarizing key moments in the California Water Boards open data journey, with text boxes and dates overlaid on an image of a road. In 2016 - The California Open and Transparent Water Data Act (AB 1755) was enacted. In 2018 - the Water Board adopted its Open Data Resolution. From 2019-2020 - California published and began to implement its Water Resiliency Portfolio. In 2019 - The Water Board's Office of Information Management and Analysis (OIMA) published its Strategic Data Action Plan. In 2020 - California published and began to implement its State Data Strategy. In 2020 - OIMA published the Water Boards Data Literacy Strategy. In 2021 - OIMA launched the Water Boards College of Water Informatics to serve as a vehicle through which data literacy training and resources are delivered throughout the Water Boards. In 2021 - Members of OIMA partnered with Openscapes to assist with Champions cohorts and began to explore how Openscapes could contribute to and advance open science within the larger Water Boards organization." width="550px"></a>
+<a> <img src="/assets/xposts/openscapes.org/img/blog/esip-holder-waterboards.png" alt="Slide summarizing key moments in the California Water Boards open data journey, with text boxes and dates overlaid on an image of a road. In 2016 - The California Open and Transparent Water Data Act (AB 1755) was enacted. In 2018 - the Water Board adopted its Open Data Resolution. From 2019-2020 - California published and began to implement its Water Resiliency Portfolio. In 2019 - The Water Board's Office of Information Management and Analysis (OIMA) published its Strategic Data Action Plan. In 2020 - California published and began to implement its State Data Strategy. In 2020 - OIMA published the Water Boards Data Literacy Strategy. In 2021 - OIMA launched the Water Boards College of Water Informatics to serve as a vehicle through which data literacy training and resources are delivered throughout the Water Boards. In 2021 - Members of OIMA partnered with Openscapes to assist with Champions cohorts and began to explore how Openscapes could contribute to and advance open science within the larger Water Boards organization." width="550px"></a>
 </center>
 
 <br>
@@ -109,7 +109,7 @@ Our team was very inspired by this session, including all of the comments and qu
 
 **Aaron Friesz** is the Science Coordination Lead at NASA’s Land Processes Distributed Active Archive Center (LP DAAC). In his role, Aaron provides user needs insights and technical support for archive and distribution, service development, and outreach activities, including developing tutorials, scripts, and presentations.
 
-<br> <img src="https://openscapes.org/img/blog/esip-holmes-earlyadopter-square.png" alt="circles full of cartoon people, some of whom are colored grey as early adopters and are isolated." width="350px">
+<br> <img src="/assets/xposts/openscapes.org/img/blog/esip-holmes-earlyadopter-square.png" alt="circles full of cartoon people, some of whom are colored grey as early adopters and are isolated." width="350px">
 <figcaption>
 “Early Adopter figure from Eli Holmes’ slides
 </figcaption>

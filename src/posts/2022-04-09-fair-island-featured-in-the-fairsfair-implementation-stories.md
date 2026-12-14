@@ -19,7 +19,7 @@ The implementation story drew from our [NSF EAGER narrative](https://zenodo.org/
 
 We were happy to be included here because it provided an outside perspective on the project. In particular, the FAIRsFAIR summary of our project's recommendations are spot on!
 
-![](https://fairisland.org/wp-content/uploads/2022/05/Screen-Shot-2022-05-24-at-10.11.22-AM.png)
+![](/assets/xposts/fairisland.org/wp-content/uploads/2022/05/Screen-Shot-2022-05-24-at-10.11.22-AM.png)
 
 *FAIRsFAIR Implementation Story Summary Recommendations from FAIR Island ([Source](https://zenodo.org/record/6412320))*
 

@@ -37,7 +37,7 @@ A vast majority of the work that Openscapes supports is about making change. NAS
 8.  Finally, anchoring the change in the organization
 
 <figure>
-<img src="https://openscapes.org/blog/2026-09-03-getting_to_yes/landscape_boxes.png" style="width:70.0%" data-fig-alt="Figure 1: Our Openscapes landscape with the change framework overlaid" data-fig-align="center" alt="Figure 1: Our Openscapes landscape with the change framework overlaid" />
+<img src="/assets/xposts/openscapes.org/blog/2026-09-03-getting_to_yes/landscape_boxes.png" style="width:70.0%" data-fig-alt="Figure 1: Our Openscapes landscape with the change framework overlaid" data-fig-align="center" alt="Figure 1: Our Openscapes landscape with the change framework overlaid" />
 <figcaption aria-hidden="true">Figure 1: Our Openscapes landscape with the change framework overlaid</figcaption>
 </figure>
 
@@ -71,7 +71,7 @@ After each prompt, we shuffled again, so every card collected input from four di
 At the end, cards returned to their owners, and we ran a quick 1-4-All (modified [Liberating Structure](https://www.liberatingstructures.com/1-2-4-all)) to digest the input. By and large, there was something useful on every card, and people were genuinely surprised how valuable anonymous feedback from someone outside their context turned out to be.
 
 <figure>
-<img src="https://openscapes.org/blog/2026-09-03-getting_to_yes/workshop.png" style="width:70.0%" data-fig-alt="Figure 2. Folks discussing the input on their cards" data-fig-align="center" alt="Figure 2. Folks discussing the input on their cards" />
+<img src="/assets/xposts/openscapes.org/blog/2026-09-03-getting_to_yes/workshop.png" style="width:70.0%" data-fig-alt="Figure 2. Folks discussing the input on their cards" data-fig-align="center" alt="Figure 2. Folks discussing the input on their cards" />
 <figcaption aria-hidden="true">Figure 2. Folks discussing the input on their cards</figcaption>
 </figure>
 

@@ -11,4 +11,4 @@ original_url: "https://fairisland.org/2024/06/27/call-for-agu-abstracts-for-in19
 
 FAIR Island team members, John Chodacki and Erin Robinson, are excited to co-convene this upcoming session. The FAIR Island project is one example of the power of PIDs to comply with research and funder mandates. If you work in this area, please consider submitting an abstract. If you have questions, let us know!
 
-![](https://fairisland.org/wp-content/uploads/2024/06/1689508155837.pdf-2-791x1024.png)
+![](/assets/xposts/fairisland.org/wp-content/uploads/2024/06/1689508155837.pdf-2-791x1024.png)

@@ -32,13 +32,13 @@ We followed the Liberating Structures [What? So What? Now What?](https://www.lib
 
 The call started with a few demos, first from Andy Barrett and Amy Steiker from NSIDC. Andy shared a science use case based on translating photons measurements from ICESAT-2 to sea ice thickness. These data were first accessed with the [earthaccess Python library](https://earthaccess.readthedocs.io/en/latest/), then needed to be regridded over geographic areas, which Amy demoed in [this Jupyter notebook](https://github.com/nsidc/NSIDC-Data-Tutorials/blob/main/notebooks/ICESat-2_Cloud_Access/ATL10-h5coro.ipynb). Amy ran this code on her laptop and used Coiled to spin up remote virtual machines (VMs) in the cloud to run her computations.
 
-<img src="https://openscapes.org/blog/2023-12-08-coiled-community-call/coiled-steiker-demo.png" style="width:85.0%" data-fig-alt="zoom screenshot from live demo. Small image of speaker, a woman, in upper right, left side shows python code; right side shows terminal with code executing" />
+<img src="/assets/xposts/openscapes.org/blog/2023-12-08-coiled-community-call/coiled-steiker-demo.png" style="width:85.0%" data-fig-alt="zoom screenshot from live demo. Small image of speaker, a woman, in upper right, left side shows python code; right side shows terminal with code executing" />
 
 Then, James ran through two common workflows that process terabyte-scale cloud datasets. In the [first example](https://github.com/coiled/examples/blob/a69170ec8fc60a41f0d9b07fb59c89c512a20d1e/sea-level-rise.ipynb), we saw how to churn through many cloud-hosted NASA Earthdata files (~500 GB of NetCDF files) in parallel on the cloud. This involved lightly decorating an existing Python function with the [Coiled Function](https://docs.coiled.io/user_guide/usage/functions/index.html) decorator. The entire workflow ran in \<10 minutes and cost ~\$0.36.
 
 In the [next example](https://github.com/coiled/examples/blob/a69170ec8fc60a41f0d9b07fb59c89c512a20d1e/national-water-model/xarray-water-model.ipynb), we used Xarray to process 6 TB of the cloud-hosted NOAA water model where we computed the average water table depth for each county in the US for the year 2020. We parallelized and distributed the work across 50 VMs using a [Coiled cluster](https://docs.coiled.io/user_guide/usage/dask/index.html). The workflow ran in \< 5 minutes and cost ~\$1.
 
-<img src="https://openscapes.org/blog/2023-12-08-coiled-community-call/coiled-bourbeau-demo.png" style="width:85.0%" data-fig-alt="screenshot of python notebook on left and Coiled cluster information on right" />
+<img src="/assets/xposts/openscapes.org/blog/2023-12-08-coiled-community-call/coiled-bourbeau-demo.png" style="width:85.0%" data-fig-alt="screenshot of python notebook on left and Coiled cluster information on right" />
 
 Luis commented on how cloud computing is a barrier for many teams, but tools like Coiled provide options for working in the cloud easily. In fact, Coiled is just half the magic (provisioning cloud resources); the rest is the open source packages, which together help science move faster.
 
