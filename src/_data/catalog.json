@@ -20,6 +20,16 @@
     "page": "/blog/"
   },
   {
+    "slug": "fair-island",
+    "name": "FAIR Island",
+    "page": "/blog/"
+  },
+  {
+    "slug": "mgc",
+    "name": "Metadata Game Changers",
+    "page": "/blog/"
+  },
+  {
     "slug": "projects",
     "name": "Projects",
     "page": "/projects/posts/"
