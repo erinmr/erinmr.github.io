@@ -9,8 +9,6 @@ original_url: "https://fairisland.org/2023/11/10/field-station-journal-mvp/"
 
 *Cross-posted from the [FAIR Island Project blog](https://fairisland.org/2023/11/10/field-station-journal-mvp/).*
 
-[Embedded content](https://simplebooklet.com/embed.php)
-
 This is our first field station journal, iPlaces Tetiaroa and the first edition of the journal, an MVP. It brings together the tremendous effort of scientists, the Tetiaroa Ecostation staff and the Tetiaroa Society to highlight some of the incredible work happening on Tetiaroa. The purpose of the journal is to share the work of the field station in a format that is easy to consume by researchers and other field station stakeholders. The first edition highlighted new scientific reports and data, cultural notices and legal permits and use agreements. Flip through the magazine above or view it directly [here](https://simplebooklet.com/iplacestetiaroajournalmvp).
 
 Cite the journal as:

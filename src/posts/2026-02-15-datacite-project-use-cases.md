@@ -21,7 +21,7 @@ Repositories already using DataCite for projects make up a corpus that can be us
 
 ## Repositories With Projects
 
-The first step in the analysis is to find the repositories that are already taking advantage of the project resource type in DataCite metadata. These can be identified using the API query: [https://api.datacite.org/dois?resource-type-id=project](https://api.datacite.org/dois) which returns just over 100,000 records from sixty-eight different repositories. The repositories with more than ten project records are listed in Table 1. Forty-nine other repositories currently have less than ten project records. The Open Science Framework at the Center For Open Science has the most project records (104,976) while sixty-seven other repositories have a total of 1187 project records.
+The first step in the analysis is to find the repositories that are already taking advantage of the project resource type in DataCite metadata. These can be identified using the API query: [https://api.datacite.org/dois?resource-type-id=project](https://api.datacite.org/dois?resource-type-id=project) which returns just over 100,000 records from sixty-eight different repositories. The repositories with more than ten project records are listed in Table 1. Forty-nine other repositories currently have less than ten project records. The Open Science Framework at the Center For Open Science has the most project records (104,976) while sixty-seven other repositories have a total of 1187 project records.
 
 | Repository Name (ID) | # Records |
 | --- | --- |

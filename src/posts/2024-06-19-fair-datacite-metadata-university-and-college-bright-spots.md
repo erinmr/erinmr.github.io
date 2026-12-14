@@ -164,7 +164,7 @@ Habermann, T. (2022). Universities@DataCite. Front matter. https://doi.org/10.59
 
 Habermann, T. (2022b). Need help searching for RORs? Try RORRetriever! Front Matter. [https://doi.org/10.59350/4gxfz-4kb47](https://doi.org/10.59350/4gxfz-4kb47).
 
-Habermann, T., (2024a). Universities@DataCite Revisited, Webinar Recording, [https://www.youtube.com/watch?v=_jsqwK_pgeQ](https://www.youtube.com/watch).
+Habermann, T., (2024a). Universities@DataCite Revisited, Webinar Recording, [https://www.youtube.com/watch?v=_jsqwK_pgeQ](https://www.youtube.com/watch?v=_jsqwK_pgeQ).
 
 Habermann, T., (2024b). FAIR Evaluations of University and College Repositories at DataCite Using MetaDIG Mappings for Four Use Cases. [dataset], https://doi.org/10.5438/2chg-b074
 

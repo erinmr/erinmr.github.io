@@ -33,7 +33,7 @@ Our first activity with the ISP class was explaining the benefits of unambiguous
 
 The students took to their ORCIDs with enthusiasm. In addition to the ORCIDs being linked to the project metadata, the students linked their ORCIDs to the additional artifacts they created, so their ORCID profiles show a rich list of works. Now, several weeks later, the student ORCID profiles have expanded to include these works along with multiple employment and distinction records.
 
-The project records can be seen on the [Tetiaroa Society](https://commons.datacite.org/ror.org/04p8xrf95) and [Gump South Pacific Research Station](https://commons.datacite.org/ror.org/04sk0et52) DataCite Commons pages with appropriate filters (year = 2023, resource type = other). The Creators tab on the project page lists all of the students and mentors on each project with their affiliations when we could find appropriate identifiers (Figure 1).
+The project records can be seen on the [Tetiaroa Society](https://commons.datacite.org/ror.org/04p8xrf95?published=2023&resource-type=other) and [Gump South Pacific Research Station](https://commons.datacite.org/ror.org/04sk0et52?published=2023&resource-type=other) DataCite Commons pages with appropriate filters (year = 2023, resource type = other). The Creators tab on the project page lists all of the students and mentors on each project with their affiliations when we could find appropriate identifiers (Figure 1).
 
 ![](https://images.squarespace-cdn.com/content/v1/52ffa419e4b05b374032e6d9/b2e96cb4-7170-4fd8-85b3-17109b93e9f4/creatorList.png)
 
