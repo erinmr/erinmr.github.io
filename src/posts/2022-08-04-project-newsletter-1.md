@@ -9,7 +9,7 @@ original_url: "https://fairisland.org/2022/08/04/project-newsletter-1/"
 
 *Cross-posted from the [FAIR Island Project blog](https://fairisland.org/2022/08/04/project-newsletter-1/).*
 
-We just sent our first project newsletter! ![cool](https://fairisland.org/wp-content/themes/Divi/includes/builder/frontend-builder/assets/vendors/plugins/emoticons/img/smiley-cool.gif) Below is a quick blurb and to read the full thing, [check out this link](https://mailchi.mp/9870447f1106/an-update-from-the-fair-island-project). To be on the list to get these quarterly updates moving forward click subscribe at the bottom of the page. Thanks for following along!
+We just sent our first project newsletter! Below is a quick blurb and to read the full thing, [check out this link](https://mailchi.mp/9870447f1106/an-update-from-the-fair-island-project). To be on the list to get these quarterly updates moving forward click subscribe at the bottom of the page. Thanks for following along!
 
 Hello from the FAIR Island Team!
 
