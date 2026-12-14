@@ -5,6 +5,8 @@ permalink: "/2026/01/from-recommendation-to-action-a-new-tool-for-measuring-meta
 categories: ["blog", "mgc"]
 summary: "A new collaboration between GREI and Metadata Game Changers delivers an open-source tool to help any repository visualize, measure, and enhance metadata completeness."
 original_url: "https://metadatagamechangers.com/blog/2026/1/15/from-recommendation-to-action-a-new-tool-for-measuring-metadata-completeness"
+license: "CC BY 4.0"
+changes: "Images copied to this site (large ones resized). Some link query parameters removed."
 ---
 
 *Cross-posted from the [Metadata Game Changers blog](https://metadatagamechangers.com/blog/2026/1/15/from-recommendation-to-action-a-new-tool-for-measuring-metadata-completeness).*

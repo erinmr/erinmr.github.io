@@ -5,6 +5,8 @@ permalink: "/2022/05/from-downloading-data-to-cloud-access-nasa-openscapes-champ
 categories: ["blog", "openscapes"]
 summary: "In Spring 2022 we led our first NASA Openscapes Champions Cohort for research teams that work with NASA EarthData. This cohort is funded by NASA and part of our NASA Openscapes Framework project. For this Cohort, we co-l"
 original_url: "https://openscapes.org/blog/2022-05-12-nasa-2022-champions/"
+license: "CC BY 4.0"
+changes: "Images copied to this site (large ones resized)."
 ---
 
 *Co-authored with NASA Openscapes Mentors, Julie Lowndes, Andy Barrett, Aaron Friesz, Alexis Hunzinger, Luis Lopez, Catalina Oaida, Jack McNelis, Christine Smit, Amy Steiker and Makhan Virdi. Cross-posted from the [Openscapes blog](https://openscapes.org/blog/2022-05-12-nasa-2022-champions/).*

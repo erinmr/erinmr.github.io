@@ -5,6 +5,8 @@ permalink: "/2026/06/datacite-doi-re-curation-watch/"
 categories: ["blog", "mgc"]
 summary: "Need to keep track of improvements to your metadata? Try our new Re-Curation watch tool."
 original_url: "https://metadatagamechangers.com/blog/2026/6/13/datacite-doi-re-curation-watch"
+license: "CC BY 4.0"
+changes: "Reformatted for this site."
 ---
 
 *Cross-posted from the [Metadata Game Changers blog](https://metadatagamechangers.com/blog/2026/6/13/datacite-doi-re-curation-watch).*

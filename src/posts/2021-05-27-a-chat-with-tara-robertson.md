@@ -5,6 +5,8 @@ permalink: "/2021/05/a-chat-with-tara-robertson/"
 categories: ["blog", "openscapes"]
 summary: "Our 2nd Openscapes Community Call featured our chat with Tara Robertson, a diversity, equity, and inclusion consultant working with us to improve practices in Openscapes. The recording is on Openscapes YouTube (efficienc"
 original_url: "https://openscapes.org/blog/2021-05-27-tara-robertson/"
+license: "CC BY 4.0"
+changes: "Images copied to this site (large ones resized)."
 ---
 
 *Co-authored with Julie Lowndes and Tara Robertson. Cross-posted from the [Openscapes blog](https://openscapes.org/blog/2021-05-27-tara-robertson/).*

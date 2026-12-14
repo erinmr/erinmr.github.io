@@ -5,6 +5,8 @@ permalink: "/2022/08/provide-data-policy-feedback-with-hypothes-is/"
 categories: ["blog", "fair-island"]
 summary: "Several weeks ago we posted about the migration of our data policy work from Google Docs to Github."
 original_url: "https://fairisland.org/2022/08/09/provide-data-policy-feedback-with-hypothes-is/"
+license: "CC BY 4.0"
+changes: "Images copied to this site (large ones resized)."
 ---
 
 *Cross-posted from the [FAIR Island Project blog](https://fairisland.org/2022/08/09/provide-data-policy-feedback-with-hypothes-is/).*

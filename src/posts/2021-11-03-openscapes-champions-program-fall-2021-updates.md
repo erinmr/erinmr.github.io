@@ -5,6 +5,8 @@ permalink: "/2021/11/openscapes-champions-program-fall-2021-updates/"
 categories: ["blog", "openscapes"]
 summary: "This Fall we have been leading three Champions Cohorts, with Fisheries Dependent Data Users (FDD), NOAA’s National Marine Fishery Service (NMFS), and the Gordon and Betty Moore Foundation’s Symbiosis in Aquatic Systems I"
 original_url: "https://openscapes.org/blog/2021-11-03-champions-fall-cohorts-2021/"
+license: "CC BY 4.0"
+changes: "Images copied to this site (large ones resized)."
 ---
 
 *Co-authored with Julie Lowndes. Cross-posted from the [Openscapes blog](https://openscapes.org/blog/2021-11-03-champions-fall-cohorts-2021/).*

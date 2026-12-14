@@ -5,6 +5,8 @@ permalink: "/2023/03/3-approaches-for-the-year-of-open-science/"
 categories: ["blog", "openscapes"]
 summary: "At the 2023 ESIP Winter Meeting, \"Opening Doors to Open Science\", we held a session called \"Better Science for Future Us: Openscapes stories and approaches for the Year of Open Science\" with speakers from University of N"
 original_url: "https://openscapes.org/blog/2023-03-16-esip-winter-2023/"
+license: "CC BY 4.0"
+changes: "Images copied to this site (large ones resized)."
 ---
 
 *Co-authored with Corey Clatterbuck, Ileana Fenwick, Josh London, Luis Lopez, Cassie Nickles, Adyan Rios, Stefanie Butland and Julie Lowndes. Cross-posted from the [Openscapes blog](https://openscapes.org/blog/2023-03-16-esip-winter-2023/).*

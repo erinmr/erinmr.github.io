@@ -5,6 +5,8 @@ permalink: "/2023/08/exciting-progress-for-research-teams-using-nasa-earthdata-i
 categories: ["blog", "openscapes"]
 summary: "From April-June 2023, the NASA Openscapes project team co-led the second Champions Cohort with NASA Mentors who span seven Distributed Active Archive Centers (DAACs). The Cohort included seven research teams from academi"
 original_url: "https://openscapes.org/blog/2023-08-01-nasa-champions/"
+license: "CC BY 4.0"
+changes: "Images copied to this site (large ones resized)."
 ---
 
 *Co-authored with Julie Lowndes, Amy Steiker, Alexis Hunzinger, Luis Lopez, Andy Barrett, Cassie Nickles and NASA DAAC Mentors. Cross-posted from the [Openscapes blog](https://openscapes.org/blog/2023-08-01-nasa-champions/).*

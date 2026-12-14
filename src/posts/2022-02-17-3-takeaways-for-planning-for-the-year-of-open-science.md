@@ -5,6 +5,8 @@ permalink: "/2022/02/3-takeaways-for-planning-for-the-year-of-open-science/"
 categories: ["blog", "openscapes"]
 summary: "At the ESIP Winter Meeting, \"Data for All People: From Data Generation to Data Use and Understanding\", we held a session called \"Better Science for Future Us: Planning for the Year of Open Science\", with speakers from Un"
 original_url: "https://openscapes.org/blog/2022-02-17-esip-winter-2022/"
+license: "CC BY 4.0"
+changes: "Images copied to this site (large ones resized)."
 ---
 
 *Co-authored with Aaron Friesz, Ileana Fenwick, Eli Holmes, Anna Holder, Amy Steiker and Julie Lowndes. Cross-posted from the [Openscapes blog](https://openscapes.org/blog/2022-02-17-esip-winter-2022/).*

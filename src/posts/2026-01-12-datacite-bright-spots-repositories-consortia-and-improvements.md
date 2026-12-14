@@ -5,6 +5,8 @@ permalink: "/2026/01/datacite-bright-spots-repositories-consortia-and-improvemen
 categories: ["blog", "mgc"]
 summary: "The DataCite Community includes over 3000 repositories operated by over 1700 members. Bright Spots serve as examples that the entire community can learn from to overcome obstacles and develop effective processes for creating more complete metadata. It is our pleasure to identify repositories and con"
 original_url: "https://metadatagamechangers.com/blog/2026/1/9/datacite-bright-spots-repositories-consortia-and-improvements"
+license: "CC BY 4.0"
+changes: "Images copied to this site (large ones resized). Tables reformatted."
 ---
 
 *Cross-posted from the [Metadata Game Changers blog](https://metadatagamechangers.com/blog/2026/1/9/datacite-bright-spots-repositories-consortia-and-improvements).*

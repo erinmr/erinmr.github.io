@@ -5,6 +5,8 @@ permalink: "/2024/06/call-for-agu-abstracts-for-in19-curating-and-interconnectin
 categories: ["blog", "fair-island"]
 summary: "FAIR Island team members, John Chodacki and Erin Robinson, are excited to co-convene this upcoming session."
 original_url: "https://fairisland.org/2024/06/27/call-for-agu-abstracts-for-in19-curating-and-interconnecting-persistent-identifiers-for-better-research-and-funder-mandates/"
+license: "CC BY 4.0"
+changes: "Images copied to this site (large ones resized)."
 ---
 
 *Cross-posted from the [FAIR Island Project blog](https://fairisland.org/2024/06/27/call-for-agu-abstracts-for-in19-curating-and-interconnecting-persistent-identifiers-for-better-research-and-funder-mandates/).*

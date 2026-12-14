@@ -5,6 +5,8 @@ permalink: "/2021/09/better-science-for-future-us/"
 categories: ["blog", "openscapes"]
 summary: "Welcome to Openscapes’ fourth newsletter! If you’re interested in seeing these infrequent updates in your inbox, please sign up here (linked from our get involved page)."
 original_url: "https://openscapes.org/blog/2021-09-15-better-science-for-future-us/"
+license: "CC BY 4.0"
+changes: "Images copied to this site (large ones resized)."
 ---
 
 *Co-authored with Julie Lowndes. Cross-posted from the [Openscapes blog](https://openscapes.org/blog/2021-09-15-better-science-for-future-us/).*

@@ -5,6 +5,8 @@ permalink: "/2022/08/generic-data-policy-v1-0-release-and-github-zenodo-workflow
 categories: ["blog", "fair-island"]
 summary: "After more than a year of community consultation and feedback, the FAIR Island Project team published the first official release of the Generic Place-based Data Policy to Zenodo."
 original_url: "https://fairisland.org/2022/08/10/generic-data-policy-v1-0-release-and-github-zenodo-workflow/"
+license: "CC BY 4.0"
+changes: "Images copied to this site (large ones resized)."
 ---
 
 *Cross-posted from the [FAIR Island Project blog](https://fairisland.org/2022/08/10/generic-data-policy-v1-0-release-and-github-zenodo-workflow/).*

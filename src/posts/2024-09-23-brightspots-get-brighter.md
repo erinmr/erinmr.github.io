@@ -5,6 +5,8 @@ permalink: "/2024/09/brightspots-get-brighter/"
 categories: ["blog", "mgc"]
 summary: "The University of Bath Research Data Archive has added ORCIDs and RORs to their metadata. They were already a brightSpot among Universities at DataCite. Now they are even brighter!"
 original_url: "https://metadatagamechangers.com/blog/2024/9/22/brightspots-get-brighter"
+license: "CC BY 4.0"
+changes: "Images copied to this site (large ones resized)."
 ---
 
 *Cross-posted from the [Metadata Game Changers blog](https://metadatagamechangers.com/blog/2024/9/22/brightspots-get-brighter).*

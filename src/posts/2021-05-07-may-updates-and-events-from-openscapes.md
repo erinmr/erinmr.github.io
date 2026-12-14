@@ -5,6 +5,8 @@ permalink: "/2021/05/may-updates-and-events-from-openscapes/"
 categories: ["blog", "openscapes"]
 summary: "Hello! This is Openscapes’ third newsletter. If you’re interested in seeing these infrequent updates in your inbox, please sign up here (linked from our get involved page)."
 original_url: "https://openscapes.org/blog/2021-05-07-may-updates/"
+license: "CC BY 4.0"
+changes: "Images copied to this site (large ones resized)."
 ---
 
 *Co-authored with Julie Lowndes. Cross-posted from the [Openscapes blog](https://openscapes.org/blog/2021-05-07-may-updates/).*

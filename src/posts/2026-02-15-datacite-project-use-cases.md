@@ -5,6 +5,8 @@ permalink: "/2026/02/datacite-project-use-cases/"
 categories: ["blog", "mgc"]
 summary: "DataCite provides some rich capabilites for supporting three important project metadata use cases: Project Teams, Project Items, and Project Relations. Almost 70 repositories are taking advantage of these capabilities and their metadata provide a corpus that can be used to describe how they are usin"
 original_url: "https://metadatagamechangers.com/blog/2026/2/13/datacite-project-use-cases"
+license: "CC BY 4.0"
+changes: "Images copied to this site (large ones resized). Tables reformatted."
 ---
 
 *Cross-posted from the [Metadata Game Changers blog](https://metadatagamechangers.com/blog/2026/2/13/datacite-project-use-cases).*

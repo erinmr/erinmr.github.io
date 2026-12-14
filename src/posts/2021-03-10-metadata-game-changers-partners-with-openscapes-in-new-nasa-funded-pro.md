@@ -5,6 +5,8 @@ permalink: "/2021/03/metadata-game-changers-partners-with-openscapes-in-new-nasa
 categories: ["blog", "mgc"]
 summary: "We are thrilled to announce that Metadata Game Changers is partnering with Openscapes, housed at the National Center for Ecological Analysis and Synthesis on a new NASA-funded, three year project! The full announcement is posted to the Openscapes website here: https://www.openscapes.org/blog/2021/03"
 original_url: "https://metadatagamechangers.com/blog/2021/3/10/metadata-game-changers-partners-with-openscapes-in-new-nasa-funded-project"
+license: "CC BY 4.0"
+changes: "Reformatted for this site."
 ---
 
 *Cross-posted from the [Metadata Game Changers blog](https://metadatagamechangers.com/blog/2021/3/10/metadata-game-changers-partners-with-openscapes-in-new-nasa-funded-project).*

@@ -5,6 +5,8 @@ permalink: "/2023/11/field-station-journal-mvp/"
 categories: ["blog", "fair-island"]
 summary: "Embedded content This is our first field station journal, iPlaces Tetiaroa and the first edition of the journal, an MVP."
 original_url: "https://fairisland.org/2023/11/10/field-station-journal-mvp/"
+license: "CC BY 4.0"
+changes: "Embedded booklet viewer removed; the direct link in the text remains."
 ---
 
 *Cross-posted from the [FAIR Island Project blog](https://fairisland.org/2023/11/10/field-station-journal-mvp/).*

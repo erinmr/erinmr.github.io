@@ -5,6 +5,8 @@ permalink: "/2020/11/introducing-erin-robinson-new-rdm-advisor/"
 categories: ["blog", "fair-island"]
 summary: "Hello, my name is Erin Robinson and I am thrilled to join the FAIR Island team as the new Research Data Management Advisor."
 original_url: "https://fairisland.org/2020/11/13/introducing-erin-robinson-new-research-data-management-advisor/"
+license: "CC BY 4.0"
+changes: "Reformatted for this site."
 ---
 
 *Cross-posted from the [FAIR Island Project blog](https://fairisland.org/2020/11/13/introducing-erin-robinson-new-research-data-management-advisor/).*

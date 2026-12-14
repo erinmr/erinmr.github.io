@@ -5,6 +5,8 @@ permalink: "/2022/06/hello-quarto-a-chat-with-nasa-openscapes-co-hosted-with-r-l
 categories: ["blog", "openscapes"]
 summary: "Our 6th Openscapes Community Call co-hosted with R-Ladies Santa Barbara featured a \"celebrity interview\" with NASA Openscapes Mentors Amy Steiker, Catalina Oaida Taglialatela, Aaron Friesz, with J.J. Allaire, lead Quarto"
 original_url: "https://openscapes.org/blog/2022-06-22-hello-quarto/"
+license: "CC BY 4.0"
+changes: "Images copied to this site (large ones resized)."
 ---
 
 *Co-authored with Sam Csik, Julie Lowndes, Amy Steiker, Catalina Oaida Taglialatela, Aaron Friesz, J.J. Allaire and Stefanie Butland. Cross-posted from the [Openscapes blog](https://openscapes.org/blog/2022-06-22-hello-quarto/).*

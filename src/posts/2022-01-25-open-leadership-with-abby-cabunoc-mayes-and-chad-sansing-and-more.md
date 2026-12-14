@@ -5,6 +5,8 @@ permalink: "/2022/01/open-leadership-with-abby-cabunoc-mayes-and-chad-sansing-an
 categories: ["blog", "openscapes"]
 summary: "Our final Openscapes Community Call of 2021 was a very special chat about open leadership with Abby Cabunoc Mayes and Chad Sansing and others now leading their own programs modeled after Mozilla Open Leaders (OL). The re"
 original_url: "https://openscapes.org/blog/2022-01-25-open-leadership/"
+license: "CC BY 4.0"
+changes: "Images copied to this site (large ones resized)."
 ---
 
 *Co-authored with Abby Cabunoc Mayes, Chad Sansing and Julie Lowndes. Cross-posted from the [Openscapes blog](https://openscapes.org/blog/2022-01-25-open-leadership/).*

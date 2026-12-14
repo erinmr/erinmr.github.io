@@ -5,6 +5,8 @@ permalink: "/2023/12/openscapes-community-call-nasa-earthdata-cloud-with-coiled/
 categories: ["blog", "openscapes"]
 summary: "Panel discussion and demos with NSIDC and Coiled"
 original_url: "https://openscapes.org/blog/2023-12-08-coiled-community-call/"
+license: "CC BY 4.0"
+changes: "Images copied to this site (large ones resized)."
 ---
 
 *Co-authored with Amy Steiker, Luis Lopez, Andrew Barrett, Julie Lowndes and James Bourbeau. Cross-posted from the [Openscapes blog](https://openscapes.org/blog/2023-12-08-coiled-community-call/).*

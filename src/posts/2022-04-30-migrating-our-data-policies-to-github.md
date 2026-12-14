@@ -5,6 +5,8 @@ permalink: "/2022/04/migrating-our-data-policies-to-github/"
 categories: ["blog", "fair-island"]
 summary: "The Tetiaroa Data Policy and the Generic Place-based Data Policy that evolved from it, were both originally drafted in Google Documents."
 original_url: "https://fairisland.org/2022/04/30/migrating-our-data-policies-to-github/"
+license: "CC BY 4.0"
+changes: "Images copied to this site (large ones resized)."
 ---
 
 *Cross-posted from the [FAIR Island Project blog](https://fairisland.org/2022/04/30/migrating-our-data-policies-to-github/).*

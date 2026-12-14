@@ -5,6 +5,8 @@ permalink: "/2025/06/datacite-bright-spots/"
 categories: ["blog", "mgc"]
 summary: "The DataCite community includes repositories that have overcome obstacles that the whole community faces to create metadata that are very complete for four FAIR use cases. Over 3000 DataCite repositories were analyzed and ten Bright Spots are recognized for outstanding completeness above 49%. Congra"
 original_url: "https://metadatagamechangers.com/blog/2025/6/14/metadata-game-changers-datacite-bright-spots"
+license: "CC BY 4.0"
+changes: "Images copied to this site (large ones resized). Tables reformatted."
 ---
 
 *Cross-posted from the [Metadata Game Changers blog](https://metadatagamechangers.com/blog/2025/6/14/metadata-game-changers-datacite-bright-spots).*

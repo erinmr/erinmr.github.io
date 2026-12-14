@@ -5,6 +5,8 @@ permalink: "/2024/02/the-power-of-machine-actionable-dmps/"
 categories: ["blog", "fair-island"]
 summary: "The quick video above shows the DataCite Commons page for the FAIR Island EAGER Data Management Plan."
 original_url: "https://fairisland.org/2024/02/27/the-power-of-machine-actionable-dmps/"
+license: "CC BY 4.0"
+changes: "Images copied to this site (large ones resized). Some link query parameters removed."
 ---
 
 *Cross-posted from the [FAIR Island Project blog](https://fairisland.org/2024/02/27/the-power-of-machine-actionable-dmps/).*

@@ -5,6 +5,8 @@ permalink: "/2023/04/cross-post-fair-island-experiments-with-connecting-project-
 categories: ["blog", "fair-island"]
 summary: "Note: This post was first shared via the Metadata Game Changers' Blog."
 original_url: "https://fairisland.org/2023/04/30/cross-post-fair-island-experiments-with-connecting-project-resources-in-datacite/"
+license: "CC BY 4.0"
+changes: "Images copied to this site (large ones resized). Some link query parameters removed."
 ---
 
 *Cross-posted from the [FAIR Island Project blog](https://fairisland.org/2023/04/30/cross-post-fair-island-experiments-with-connecting-project-resources-in-datacite/).*

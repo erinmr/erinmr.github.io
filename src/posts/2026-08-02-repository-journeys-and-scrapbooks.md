@@ -5,6 +5,8 @@ permalink: "/2026/08/repository-journeys-and-scrapbooks/"
 categories: ["blog", "mgc"]
 summary: "Many repositories do difficult metadata work that remains invisible and many time unacknowledged by communities that depend on good metadata to discover and understand data. Our repository tools can help repositories tell their stories and make that invisible work visible. Three examples are present"
 original_url: "https://metadatagamechangers.com/blog/2026/8/2/repository-journeys-and-scrapbooks"
+license: "CC BY 4.0"
+changes: "Images copied to this site (large ones resized). Some link query parameters removed."
 ---
 
 *Cross-posted from the [Metadata Game Changers blog](https://metadatagamechangers.com/blog/2026/8/2/repository-journeys-and-scrapbooks).*

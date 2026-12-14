@@ -5,6 +5,8 @@ permalink: "/2023/04/project-output-fair-island-real-world-examples-of-place-bas
 categories: ["blog", "fair-island"]
 summary: "We are excited to announce that our first paper from the FAIR Island Project was published on March 23."
 original_url: "https://fairisland.org/2023/04/24/1138/"
+license: "CC BY 4.0"
+changes: "Images copied to this site (large ones resized)."
 ---
 
 *Cross-posted from the [FAIR Island Project blog](https://fairisland.org/2023/04/24/1138/).*

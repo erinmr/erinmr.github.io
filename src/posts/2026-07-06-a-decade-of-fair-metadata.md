@@ -5,6 +5,8 @@ permalink: "/2026/07/a-decade-of-fair-metadata/"
 categories: ["blog", "mgc"]
 summary: "It has been a decade since the creation of the FAIR Principles and DataCite Metadata Schema Version 4. Which repositories have improved their metadata to address the FAIR Principles during this decade?"
 original_url: "https://metadatagamechangers.com/blog/2026/7/6/a-decade-of-fair-metadata"
+license: "CC BY 4.0"
+changes: "Images copied to this site (large ones resized). Tables reformatted."
 ---
 
 *Cross-posted from the [Metadata Game Changers blog](https://metadatagamechangers.com/blog/2026/7/6/a-decade-of-fair-metadata).*

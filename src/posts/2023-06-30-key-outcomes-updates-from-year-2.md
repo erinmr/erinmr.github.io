@@ -5,6 +5,8 @@ permalink: "/2023/06/key-outcomes-updates-from-year-2/"
 categories: ["blog", "fair-island"]
 summary: "Summary of Highlights and Outcomes for Year 2 of the NSF Project \"EAGER: The FAIR Island Project for Place-based Open Science\" Major Goals of the Project - Develop and adopt a place-based data policy"
 original_url: "https://fairisland.org/2023/06/30/key-outcomes-updates-from-year-2/"
+license: "CC BY 4.0"
+changes: "Reformatted for this site."
 ---
 
 *Cross-posted from the [FAIR Island Project blog](https://fairisland.org/2023/06/30/key-outcomes-updates-from-year-2/).*

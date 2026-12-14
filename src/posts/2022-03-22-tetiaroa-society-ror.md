@@ -5,6 +5,8 @@ permalink: "/2022/03/tetiaroa-society-ror/"
 categories: ["blog", "fair-island"]
 summary: "We are very excited that the Tetiaroa Society application for a ROR was approved!"
 original_url: "https://fairisland.org/2022/03/22/tetiaroa-society-ror/"
+license: "CC BY 4.0"
+changes: "Images copied to this site (large ones resized)."
 ---
 
 *Cross-posted from the [FAIR Island Project blog](https://fairisland.org/2022/03/22/tetiaroa-society-ror/).*

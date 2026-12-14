@@ -5,6 +5,8 @@ permalink: "/2021/01/welcoming-erin-robinson-and-2021-momentum/"
 categories: ["blog", "openscapes"]
 summary: "Welcome! This blog post is also Openscapes’ first newsletter. If you’re interested in seeing these infrequent updates in your inbox, please sign up here (linked from the get involved page)."
 original_url: "https://openscapes.org/blog/2021-01-19-welcome-erin-2021-momentum/"
+license: "CC BY 4.0"
+changes: "Images copied to this site (large ones resized)."
 ---
 
 *Co-authored with Julie Lowndes. Cross-posted from the [Openscapes blog](https://openscapes.org/blog/2021-01-19-welcome-erin-2021-momentum/).*

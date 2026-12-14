@@ -5,6 +5,8 @@ permalink: "/2022/01/2021-fair-island-annual-report/"
 categories: ["blog", "fair-island"]
 summary: "At the beginning of 2022 we published our first annual report for the FAIR Island Project."
 original_url: "https://fairisland.org/2022/01/21/2021-fair-island-annual-report/"
+license: "CC BY 4.0"
+changes: "Images copied to this site (large ones resized). Some link query parameters removed."
 ---
 
 *Cross-posted from the [FAIR Island Project blog](https://fairisland.org/2022/01/21/2021-fair-island-annual-report/).*

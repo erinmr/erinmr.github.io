@@ -5,6 +5,8 @@ permalink: "/2021/03/data-policy-for-fair-island-project-nearing-completion/"
 categories: ["blog", "fair-island"]
 summary: "Our first focus areaof the FAIR Island Project centered on establishing a FAIR-compliant Data Policy."
 original_url: "https://fairisland.org/2021/03/17/data-policy-for-fair-island-project-nearing-completion/"
+license: "CC BY 4.0"
+changes: "Some link query parameters removed."
 ---
 
 *Cross-posted from the [FAIR Island Project blog](https://fairisland.org/2021/03/17/data-policy-for-fair-island-project-nearing-completion/).*

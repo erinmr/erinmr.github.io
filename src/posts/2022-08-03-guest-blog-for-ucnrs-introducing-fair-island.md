@@ -5,6 +5,8 @@ permalink: "/2022/08/guest-blog-for-ucnrs-introducing-fair-island/"
 categories: ["blog", "fair-island"]
 summary: "The FAIR Island Team is establishing a collaborative relationship with the University of California Natural Reserve System (UCNRS)."
 original_url: "https://fairisland.org/2022/08/03/1064/"
+license: "CC BY 4.0"
+changes: "Images copied to this site (large ones resized)."
 ---
 
 *Cross-posted from the [FAIR Island Project blog](https://fairisland.org/2022/08/03/1064/).*

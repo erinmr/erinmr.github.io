@@ -5,6 +5,8 @@ permalink: "/2025/08/building-a-culture-of-reproducible-science-reflections-from
 categories: ["blog", "openscapes"]
 summary: "------------------------------------------------------------------------"
 original_url: "https://openscapes.org/blog/2025-08-19-nmfs-mentors-workshop/"
+license: "CC BY 4.0"
+changes: "Images copied to this site (large ones resized)."
 ---
 
 *Co-authored with Eli Holmes, Jon Peake, the Openscapes Team and and the NMFS Openscapes Mentors. Cross-posted from the [Openscapes blog](https://openscapes.org/blog/2025-08-19-nmfs-mentors-workshop/).*

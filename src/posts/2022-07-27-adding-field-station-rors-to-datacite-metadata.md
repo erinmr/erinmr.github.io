@@ -5,6 +5,8 @@ permalink: "/2022/07/adding-field-station-rors-to-datacite-metadata/"
 categories: ["blog", "fair-island"]
 summary: "One thing that has become apparent in our FAIR Island Project is that there is not a standard way to acknowledge the field station where the research was done."
 original_url: "https://fairisland.org/2022/07/27/1071/"
+license: "CC BY 4.0"
+changes: "Images copied to this site (large ones resized). Some link query parameters removed."
 ---
 
 *Cross-posted from the [FAIR Island Project blog](https://fairisland.org/2022/07/27/1071/).*

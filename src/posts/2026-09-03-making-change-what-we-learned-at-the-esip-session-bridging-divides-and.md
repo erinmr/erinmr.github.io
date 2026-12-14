@@ -7,6 +7,8 @@ summary: "This is a short post about the Hackday we held at NASA User Working Gr
 (UWG) Summit, on the heels of the Hackday we led at the 2026 July Meeting! We
 were able to reuse our planning and coordinating process and infrast"
 original_url: "https://openscapes.org/blog/2026-09-03-getting_to_yes/"
+license: "CC BY 4.0"
+changes: "Images copied to this site (large ones resized)."
 ---
 
 *Co-authored with Eli Holmes, Michele Thornton, Michael Liddel and Julie Lowndes. Cross-posted from the [Openscapes blog](https://openscapes.org/blog/2026-09-03-getting_to_yes/).*

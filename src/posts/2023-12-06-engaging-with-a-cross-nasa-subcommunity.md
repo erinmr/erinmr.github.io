@@ -5,6 +5,8 @@ permalink: "/2023/12/engaging-with-a-cross-nasa-subcommunity/"
 categories: ["blog", "openscapes"]
 summary: "Recap of a Carpentries Community Session with NASA and Openscapes"
 original_url: "https://openscapes.org/blog/2023-12-07-engaging-with-a-cross-nasa-subcommunity/"
+license: "CC BY 4.0"
+changes: "Images copied to this site (large ones resized)."
 ---
 
 *Co-authored with Chris Battisto, Katherine Blanchette, Alycia Crall, Elizabeth Joyner, Julie Lowndes, Sean McCartney and Kenton Ross. Cross-posted from the [Openscapes blog](https://openscapes.org/blog/2023-12-07-engaging-with-a-cross-nasa-subcommunity/).*

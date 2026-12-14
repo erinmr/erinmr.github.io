@@ -5,6 +5,8 @@ permalink: "/2023/08/new-publication-a-programmatic-and-scalable-approach-to-mak
 categories: ["blog", "fair-island"]
 summary: "Praetzellis, M., Buys, M., Chen, X., Chodacki, J., Davies, N., Garza, K., Nancarrow, C., Riley, B."
 original_url: "https://fairisland.org/2023/08/25/new-publication-a-programmatic-and-scalable-approach-to-making-data-management-machine-actionable/"
+license: "CC BY 4.0"
+changes: "Images copied to this site (large ones resized)."
 ---
 
 *Cross-posted from the [FAIR Island Project blog](https://fairisland.org/2023/08/25/new-publication-a-programmatic-and-scalable-approach-to-making-data-management-machine-actionable/).*

@@ -5,6 +5,8 @@ permalink: "/2022/03/openscapes-newsletter-5-spring-2022/"
 categories: ["blog", "openscapes"]
 summary: "Welcome to Openscapes' fifth newsletter! If you're interested in seeing these infrequent updates in your inbox, pleasesign up here (linked from ourget involved page)."
 original_url: "https://openscapes.org/blog/2022-03-21-news-march-2022/"
+license: "CC BY 4.0"
+changes: "Images copied to this site (large ones resized)."
 ---
 
 *Co-authored with Julie Lowndes. Cross-posted from the [Openscapes blog](https://openscapes.org/blog/2022-03-21-news-march-2022/).*

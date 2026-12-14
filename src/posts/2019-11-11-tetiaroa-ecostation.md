@@ -5,6 +5,8 @@ permalink: "/2019/11/tetiaroa-ecostation/"
 categories: ["blog", "fair-island"]
 summary: "Building on the Island Digital Ecosystem Avatars (IDEA) Consortium (seeDavies et al."
 original_url: "https://fairisland.org/2019/11/11/tetiaroa-ecostation/"
+license: "CC BY 4.0"
+changes: "Automatic \"Site Updates\" list at the end removed."
 ---
 
 *Cross-posted from the [FAIR Island Project blog](https://fairisland.org/2019/11/11/tetiaroa-ecostation/).*

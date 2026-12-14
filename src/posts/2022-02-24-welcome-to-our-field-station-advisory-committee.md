@@ -5,6 +5,8 @@ permalink: "/2022/02/welcome-to-our-field-station-advisory-committee/"
 categories: ["blog", "fair-island"]
 summary: "The FAIR Island Team is excited to establish and welcome our first Field Station Advisory Committee."
 original_url: "https://fairisland.org/2022/02/24/welcome-to-our-field-station-advisory-committee/"
+license: "CC BY 4.0"
+changes: "Reformatted for this site."
 ---
 
 *Cross-posted from the [FAIR Island Project blog](https://fairisland.org/2022/02/24/welcome-to-our-field-station-advisory-committee/).*

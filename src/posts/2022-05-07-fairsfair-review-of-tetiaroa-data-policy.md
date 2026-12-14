@@ -5,6 +5,8 @@ permalink: "/2022/05/fairsfair-review-of-tetiaroa-data-policy/"
 categories: ["blog", "fair-island"]
 summary: "The FAIR Island Project participated in the FAIRsFAIR Policy Enhancement Support Programme in the first part of 2021 sharing the draft Tetiaroa Data Policy."
 original_url: "https://fairisland.org/2022/05/07/fairsfair-review-of-tetiaroa-data-policy/"
+license: "CC BY 4.0"
+changes: "Images copied to this site (large ones resized)."
 ---
 
 *Cross-posted from the [FAIR Island Project blog](https://fairisland.org/2022/05/07/fairsfair-review-of-tetiaroa-data-policy/).*

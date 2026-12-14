@@ -5,6 +5,8 @@ permalink: "/2022/04/fair-island-featured-in-the-fairsfair-implementation-storie
 categories: ["blog", "fair-island"]
 summary: "This Spring FAIRsFAIR published an implementation story [1] on FAIR Island aligned with their theme: \"Supporting Data Management Planning for FAIR.\" From the FAIRsFAIR website: FAIRsFAIR Implementatio"
 original_url: "https://fairisland.org/2022/04/09/fair-island-featured-in-the-fairsfair-implementation-stories/"
+license: "CC BY 4.0"
+changes: "Images copied to this site (large ones resized)."
 ---
 
 *Cross-posted from the [FAIR Island Project blog](https://fairisland.org/2022/04/09/fair-island-featured-in-the-fairsfair-implementation-stories/).*

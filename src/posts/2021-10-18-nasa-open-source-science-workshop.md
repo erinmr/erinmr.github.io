@@ -5,6 +5,8 @@ permalink: "/2021/10/nasa-open-source-science-workshop/"
 categories: ["blog", "openscapes"]
 summary: "Last week NASA led an Open Source Science for Data Processing and Archives Workshop, announcing new initiatives to support open science. This was very exciting to be a part of — we learned about NASA's continuing leaders"
 original_url: "https://openscapes.org/blog/2021-10-18-nasa-open-source-science/"
+license: "CC BY 4.0"
+changes: "Images copied to this site (large ones resized)."
 ---
 
 *Co-authored with Julie Lowndes. Cross-posted from the [Openscapes blog](https://openscapes.org/blog/2021-10-18-nasa-open-source-science/).*

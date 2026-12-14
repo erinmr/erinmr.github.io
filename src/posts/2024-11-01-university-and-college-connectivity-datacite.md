@@ -5,6 +5,8 @@ permalink: "/2024/11/university-and-college-connectivity-datacite/"
 categories: ["blog", "mgc"]
 summary: "Connectivity measures how well research objects or collections of research objects are identified and connected to the global research infrastructure through the PID Graph. These connections depend on identifiers for all kinds of research objects. Here I focus on people and organizations, typically "
 original_url: "https://metadatagamechangers.com/blog/2024/10/30/university-and-college-connectivity-datacite"
+license: "CC BY 4.0"
+changes: "Images copied to this site (large ones resized). Tables reformatted. Some link query parameters removed."
 ---
 
 *Cross-posted from the [Metadata Game Changers blog](https://metadatagamechangers.com/blog/2024/10/30/university-and-college-connectivity-datacite).*

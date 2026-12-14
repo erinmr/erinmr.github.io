@@ -5,6 +5,8 @@ permalink: "/2021/10/an-r-markdown-chat-with-alison-hill/"
 categories: ["blog", "openscapes"]
 summary: "Our 3rd Openscapes Community Call featured a chat with Dr. Alison Hill, product manager for data science communication at RStudio. Alison is a data scientist, behavioral scientist, and award-winning educator and we were"
 original_url: "https://openscapes.org/blog/2021-10-01-allison-hill/"
+license: "CC BY 4.0"
+changes: "Images copied to this site (large ones resized)."
 ---
 
 *Co-authored with Julie Lowndes and Alison Hill. Cross-posted from the [Openscapes blog](https://openscapes.org/blog/2021-10-01-allison-hill/).*

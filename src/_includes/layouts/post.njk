@@ -12,7 +12,9 @@ layout: layouts/base.njk
   <div class="prose">
     {{ content | safe }}
   </div>
-  {% if original_url %}
+  {% if original_url and license %}
+  <p class="provenance">First published at <a href="{{ original_url }}">{{ original_url | replace('https://', '') }}</a> under <a href="https://creativecommons.org/licenses/by/4.0/">{{ license }}</a>, which also applies to this copy.{% if changes %} Changes: {{ changes }}{% endif %}</p>
+  {% elif original_url %}
   <p class="provenance">First published at <a href="{{ original_url }}">{{ original_url | replace('https://', '') }}</a>.</p>
   {% endif %}
 </article>

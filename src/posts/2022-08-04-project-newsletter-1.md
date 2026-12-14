@@ -5,6 +5,8 @@ permalink: "/2022/08/project-newsletter-1/"
 categories: ["blog", "fair-island"]
 summary: "We just sent our first project newsletter!"
 original_url: "https://fairisland.org/2022/08/04/project-newsletter-1/"
+license: "CC BY 4.0"
+changes: "Broken emoticon image removed."
 ---
 
 *Cross-posted from the [FAIR Island Project blog](https://fairisland.org/2022/08/04/project-newsletter-1/).*

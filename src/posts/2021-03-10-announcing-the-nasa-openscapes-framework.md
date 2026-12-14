@@ -5,6 +5,8 @@ permalink: "/2021/03/announcing-the-nasa-openscapes-framework/"
 categories: ["blog", "openscapes"]
 summary: "We are thrilled to announce that we have been awarded a 3-year grant from NASA!"
 original_url: "https://openscapes.org/blog/2021-03-10-nasa-announcement/"
+license: "CC BY 4.0"
+changes: "Images copied to this site (large ones resized)."
 ---
 
 *Co-authored with Amanda Tan and Julie Lowndes. Cross-posted from the [Openscapes blog](https://openscapes.org/blog/2021-03-10-nasa-announcement/).*

@@ -5,6 +5,8 @@ permalink: "/2021/07/cs-s-champions-cohort-takeaways-seaside-chats-data-access-r
 categories: ["blog", "openscapes"]
 summary: "The last Friday of June we celebrated the completion of our Code for Science and Society (CS&S) Science Champions Cohort. This was our first open call for the Champions program, meaning that Cohort teams weren’t all part"
 original_url: "https://openscapes.org/blog/2021-07-13-css-cohort/"
+license: "CC BY 4.0"
+changes: "Images copied to this site (large ones resized)."
 ---
 
 *Co-authored with Julie Lowndes. Cross-posted from the [Openscapes blog](https://openscapes.org/blog/2021-07-13-css-cohort/).*

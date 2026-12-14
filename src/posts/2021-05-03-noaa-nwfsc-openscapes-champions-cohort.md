@@ -5,6 +5,8 @@ permalink: "/2021/05/noaa-nwfsc-openscapes-champions-cohort/"
 categories: ["blog", "openscapes"]
 summary: "Starting in March, Openscapes led a 2-month Champions Cohort with the National Oceanic and Atmospheric Administration (NOAA), working with thirty fisheries scientists from NOAA’s Northwest Fisheries Science Center (NWFSC"
 original_url: "https://openscapes.org/blog/2021-05-03-noaa-nwfsc-champions/"
+license: "CC BY 4.0"
+changes: "Images copied to this site (large ones resized)."
 ---
 
 *Co-authored with Julie Lowndes and Eric Ward. Cross-posted from the [Openscapes blog](https://openscapes.org/blog/2021-05-03-noaa-nwfsc-champions/).*

@@ -5,6 +5,8 @@ permalink: "/2024/06/fair-datacite-metadata-university-and-college-bright-spots/
 categories: ["blog", "mgc"]
 summary: "Universities with the most complete FAIR DataCite metadata are identified using a community convention for FAIR DataCite metadata that support findability with text and identifiers, connections and contacts."
 original_url: "https://metadatagamechangers.com/blog/2024/6/12/fair-metadata-university-and-college-bright-spots"
+license: "CC BY 4.0"
+changes: "Images copied to this site (large ones resized). Tables reformatted."
 ---
 
 *Cross-posted from the [Metadata Game Changers blog](https://metadatagamechangers.com/blog/2024/6/12/fair-metadata-university-and-college-bright-spots).*

@@ -5,6 +5,8 @@ permalink: "/2021/03/join-the-rebel-alliance-an-openscapes-interview-with-dr-daw
 categories: ["blog", "openscapes"]
 summary: "Openscapes had the distinct honor to introduce Dr. Dawn Wright, Chief Scientist of Esri to mozfest, Mozilla’s annual Open Festival in early March (session page, recording(https://www.youtube.com/watch?v"
 original_url: "https://openscapes.org/blog/2021-03-25-rebel-alliance-dr-dawn-wright/"
+license: "CC BY 4.0"
+changes: "Images copied to this site (large ones resized)."
 ---
 
 *Co-authored with Dawn Wright and Julie Lowndes. Cross-posted from the [Openscapes blog](https://openscapes.org/blog/2021-03-25-rebel-alliance-dr-dawn-wright/).*

@@ -5,6 +5,8 @@ permalink: "/2022/03/towards-collaborative-protocols-with-the-symbiosis-in-aquat
 categories: ["blog", "openscapes"]
 summary: "In Fall 2021 we led an Openscapes Champions Cohort for research teams part of the Symbiosis in Aquatic Systems Initiative (SASI), funded by the Gordon and Betty Moore Foundation. For this Cohort, we partnered with protoc"
 original_url: "https://openscapes.org/blog/2022-03-29-sasi-champions/"
+license: "CC BY 4.0"
+changes: "Images copied to this site (large ones resized)."
 ---
 
 *Co-authored with Julie Lowndes, Lenny Teytelman and Emma Ganley. Cross-posted from the [Openscapes blog](https://openscapes.org/blog/2022-03-29-sasi-champions/).*

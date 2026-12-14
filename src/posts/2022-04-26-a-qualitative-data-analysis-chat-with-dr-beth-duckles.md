@@ -5,6 +5,8 @@ permalink: "/2022/04/a-qualitative-data-analysis-chat-with-dr-beth-duckles/"
 categories: ["blog", "openscapes"]
 summary: "Our First 2022 Openscapes Community Call featured a chat with Beth Duckles PhD, a research consultant and social scientist. Beth helps technologists, designers and scientists gather and use human-centered data, supportin"
 original_url: "https://openscapes.org/blog/2022-04-26-beth-duckles/"
+license: "CC BY 4.0"
+changes: "Images copied to this site (large ones resized)."
 ---
 
 *Co-authored with Beth Duckles, Stefanie Butland and Julie Lowndes. Cross-posted from the [Openscapes blog](https://openscapes.org/blog/2022-04-26-beth-duckles/).*

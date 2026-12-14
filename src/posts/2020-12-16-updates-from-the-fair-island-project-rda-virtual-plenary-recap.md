@@ -5,6 +5,8 @@ permalink: "/2020/12/updates-from-the-fair-island-project-rda-virtual-plenary-re
 categories: ["blog", "fair-island"]
 summary: "The Research Data Alliance held the Virtual 16th Plenary November 9-12, 2020."
 original_url: "https://fairisland.org/2020/12/16/rda-vp16-recap/"
+license: "CC BY 4.0"
+changes: "Reformatted for this site."
 ---
 
 *Cross-posted from the [FAIR Island Project blog](https://fairisland.org/2020/12/16/rda-vp16-recap/).*

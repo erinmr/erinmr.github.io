@@ -5,6 +5,8 @@ permalink: "/2024/02/nasa-openscapes-talking-points-for-3-year-recap-vision-for-
 categories: ["blog", "openscapes"]
 summary: "This week we joined a standing meeting with NASA DAAC and ESDIS managers (DMC-ESDIS Telecon). We had 30 minutes to present the goals for the upcoming year, and describe why the increase in roles and responsibilities for"
 original_url: "https://openscapes.org/blog/2024-02-15-nasa-openscapes-talking-points/"
+license: "CC BY 4.0"
+changes: "Images copied to this site (large ones resized)."
 ---
 
 *Co-authored with Julie Lowndes and NASA Openscapes Team. Cross-posted from the [Openscapes blog](https://openscapes.org/blog/2024-02-15-nasa-openscapes-talking-points/).*

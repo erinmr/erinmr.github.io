@@ -5,6 +5,8 @@ permalink: "/2024/07/nasa-champions-2024-data-strategies-for-when-to-use-cloud-c
 categories: ["blog", "openscapes"]
 summary: "From April-May 2024, the NASA Mentors who span eleven Distributed Active Archive Centers (DAACs) co-led the third Champions Cohort with the NASA Openscapes project team, this year focusing on, teaching lessons they adapt"
 original_url: "https://openscapes.org/blog/2024-07-24-2024-nasa-champions-cohort/"
+license: "CC BY 4.0"
+changes: "Images copied to this site (large ones resized)."
 ---
 
 *Co-authored with Michele Thornton (ORNL), Catalina Taglialatela (PO.DAAC, Jet Propulsion Laboratory, California Institute of Technology), Luis Lopez (NSIDC), Matt Fisher (NSIDC), Alexis Hunzinger (GES DISC), Bri Lind (LP DAAC, KBR Inc., under contract to the U.S. Geological Survey), Mahsa Jami (LP DAAC, KBR Inc., under contract to the U.S. Geological Survey), Cassie Nickles (PO.DAAC, Jet Propulsion Laboratory, California Institute of Technology), Andy Teucher (NASA Openscapes), Aronne Merrelli (University of Michigan & 2023 Champion), Julie Lowndes and NASA Openscapes Mentors. Cross-posted from the [Openscapes blog](https://openscapes.org/blog/2024-07-24-2024-nasa-champions-cohort/).*

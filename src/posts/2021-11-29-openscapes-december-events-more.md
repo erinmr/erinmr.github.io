@@ -5,6 +5,8 @@ permalink: "/2021/11/openscapes-december-events-more/"
 categories: ["blog", "openscapes"]
 summary: "This is a brief share about some upcoming opportunities - we welcome you to join and/or share with your colleagues. More details for each are available at openscapes.org/events"
 original_url: "https://openscapes.org/blog/2021-11-29-events-december-2021/"
+license: "CC BY 4.0"
+changes: "Images copied to this site (large ones resized)."
 ---
 
 *Co-authored with Julie Lowndes. Cross-posted from the [Openscapes blog](https://openscapes.org/blog/2021-11-29-events-december-2021/).*

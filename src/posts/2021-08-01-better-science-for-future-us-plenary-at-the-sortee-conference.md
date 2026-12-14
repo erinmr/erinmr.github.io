@@ -5,6 +5,8 @@ permalink: "/2021/08/better-science-for-future-us-plenary-at-the-sortee-conferen
 categories: ["blog", "openscapes"]
 summary: "In July 2021 we gave a plenary at the inaugural Society for Open, Reliable, and Transparent Ecology and Evolutionary Biology (SORTEE) conference. SORTEE is a research community organization working to improve reliability"
 original_url: "https://openscapes.org/blog/2021-08-01-sortee-plenary/"
+license: "CC BY 4.0"
+changes: "Images copied to this site (large ones resized)."
 ---
 
 *Co-authored with Julie Lowndes. Cross-posted from the [Openscapes blog](https://openscapes.org/blog/2021-08-01-sortee-plenary/).*

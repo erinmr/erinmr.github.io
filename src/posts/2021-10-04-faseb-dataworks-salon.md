@@ -5,6 +5,8 @@ permalink: "/2021/10/faseb-dataworks-salon/"
 categories: ["blog", "openscapes"]
 summary: "Data management and sharing are not just technical issues; they are shifts in mindset and approach. Openscapes is excited to partner with Federation of American Societies for Experimental Biology (FASEB) in the inaugural"
 original_url: "https://openscapes.org/blog/2021-10-04-faseb-dataworks-salon/"
+license: "CC BY 4.0"
+changes: "Images copied to this site (large ones resized)."
 ---
 
 *Cross-posted from the [Openscapes blog](https://openscapes.org/blog/2021-10-04-faseb-dataworks-salon/).*

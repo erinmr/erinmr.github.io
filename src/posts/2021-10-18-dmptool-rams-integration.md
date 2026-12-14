@@ -5,6 +5,8 @@ permalink: "/2021/10/dmptool-rams-integration/"
 categories: ["blog", "fair-island"]
 summary: "One key integration for field stations is the link between the UC Natural Reserve System (UCNRS) Registration and Application Management System (RAMS),and the DMPTool."
 original_url: "https://fairisland.org/2021/10/18/dmptool-rams-integration/"
+license: "CC BY 4.0"
+changes: "Reformatted for this site."
 ---
 
 *Cross-posted from the [FAIR Island Project blog](https://fairisland.org/2021/10/18/dmptool-rams-integration/).*

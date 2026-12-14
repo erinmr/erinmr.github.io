@@ -5,6 +5,8 @@ permalink: "/2024/01/nasa-openscapes-approaches-and-stories-of-kinder-open-scien
 categories: ["blog", "openscapes"]
 summary: "Highlights from our talk at the AGU Fall Meeting"
 original_url: "https://openscapes.org/blog/2024-01-18-agu-talk-2023/"
+license: "CC BY 4.0"
+changes: "Images copied to this site (large ones resized)."
 ---
 
 *Co-authored with Julie Lowndes and NASA Openscapes Mentors. Cross-posted from the [Openscapes blog](https://openscapes.org/blog/2024-01-18-agu-talk-2023/).*
