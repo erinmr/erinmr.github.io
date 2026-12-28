@@ -1,0 +1,22 @@
+---
+section: about
+layout: layouts/base.njk
+title: Facilitation
+permalink: /about/facilitation/
+description: Workshops, community events and conference sessions organized by Erin Robinson.
+---
+{% set headLede %}Workshops, community events and conference sessions I have organized.{% endset %}
+{% include "pagehead.njk" %}
+<div class="wrap">
+
+  <h2>Workshops organized</h2>
+  <ul class="plain">{% for w in events.workshops %}<li>{{ w }}</li>{% endfor %}</ul>
+
+  <h2>Community event leadership</h2>
+  <ul class="plain">{% for w in events.leadership %}<li>{{ w }}</li>{% endfor %}</ul>
+
+  <h2>Conference sessions convened</h2>
+  <ul class="plain">{% for w in events.sessions %}<li>{{ w }}</li>{% endfor %}</ul>
+
+  <p class="more">Talks and posters are on the <a href="/talks/">Talks</a> page.</p>
+</div>

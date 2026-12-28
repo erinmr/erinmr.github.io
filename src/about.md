@@ -28,4 +28,4 @@ I am passionate about building and supporting collaborative communities. I recei
 - Visiting Scholar, University of Colorado Boulder
 - Instructor, ESPM 109E, Island Sustainability Program, UC Berkeley (2023–present)
 - Chair, Local Contexts Biosciences Working Group (2025–present)
-- Treasurer, OpenAQ Board of Directors (2022–present)
+- Treasurer, OpenAQ Board of Directors (2022–2026)
